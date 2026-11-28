@@ -1,6 +1,6 @@
 {
   "File0": {
-  "message": "====================manifest.json & background.js===FR=v4.18.1===================================="
+  "message": "====================manifest.json & background.js===FR=v4.18.1.1===================================="
   },
   "appName": {
     "message": "SmartCopy"
@@ -633,13 +633,13 @@
     "message": "Les lieux de sépulture sont généralement enregistrés sous le nom de lieu actuel, et non sous le nom historique en vigueur au moment du décès – ce qui est utile si vous souhaitez vous rendre sur la tombe. Cela n'affecte que la recherche du lieu de sépulture dans FamilySearch ; la date d'inhumation d'origine et la date d'inhumation estimée restent inchangées."
   },
   "Use_current_location_name_for_burial": {
-    "message": "Utiliser le nom actuel du lieu d'inhumation (par opposition au nom historique)."
+    "message": "Utiliser le nom actuel du lieu d'inhumation (au lieu du nom historique)."
   },
   "Move_cemetery_Title": {
     "message": "Certains registres indiquent le cimetière comme faisant partie du lieu du décès au lieu d'un lieu d'inhumation distinct. Lorsque cette option est activée, le nom du cimetière figurant au début du lieu du décès est automatiquement déplacé vers le lieu d'inhumation."
   },
   "Move_cemetery_info_from_death_to_burial_location": {
-    "message": "Déplacer les informations sur le cimetière du lieu de décès vers le lieu d'inhumation"
+    "message": "Déplacer les infos du cimetière du lieu de décès vers celui d'inhumation"
   },
   "Naming": {
     "message": "Noms"
@@ -780,19 +780,19 @@
     "message": "Vérifier les conflits de données en attente de résolution"
   },
   "Self_check_profile_for_inconsistent_dates_and_values": {
-    "message": "Vérifier automatiquement le profil pour détecter des dates et valeurs incohérentes."
+    "message": "Détecter automatiquement les dates et valeurs incohérentes du profil."
   },
   "Check_name_fields_for_improper_values": {
-    "message": "Vérifier les champs de nom pour détecter des valeurs incorrectes"
+    "message": "Vérifier les valeurs invalides dans les champs de nom."
   },
   "Check_name_fields_for_living_profiles": {
-    "message": "Exclure les profils de personnes vivantes de la correction rapide"
+    "message": "Exclure les vivants (correction rapide)"
   },
   "Check_profile_for_pending_data_conflicts": {
-    "message": "Vérifier le profil pour détecter des conflits de données en attente"
+    "message": "Détecter les conflits du profil"
   },
   "Check_date_values_for_irregular_formatting": {
-    "message": "Vérifier les dates pour détecter un format irrégulier"
+    "message": "Détecter les formats de date irréguliers. "
   },
   "Check_when_location_is_missing_a_country": {
     "message": "Vérifier lorsqu’un lieu ne comporte pas de pays"
@@ -810,25 +810,25 @@
     "message": "Vérifier que l’enfant est né après le mariage des parents"
   },
   "Age_the_parent_is_too_young_to_have_a_child": {
-    "message": "Âge auquel le parent est considéré comme trop jeune pour avoir un enfant"
+    "message": "Âge minimum d'un parent à la naissance."
   },
   "Age_the_mother_is_too_old_to_have_a_child": {
-    "message": "Âge auquel la mère est considérée comme trop âgée pour avoir un enfant"
+    "message": "Âge maximum de la mère à la naissance."
   },
   "Check_the_values_of_partner_spouses_against_each_other": {
     "message": "Comparer les valeurs des partenaires/conjoints entre elles."
   },
   "Identify_possible_maiden_name_copy_issues": {
-    "message": "Identifier les problèmes possibles de copie du nom de naissance"
+    "message": "Détecter les problèmes de copie du nom de naissance._"
   },
   "Age_the_spouse_is_too_young_to_be_married": {
-    "message": "Âge auquel le conjoint est considéré comme trop jeune pour être marié"
+    "message": "Âge auquel le conjoint est trop jeune pour le mariage."
   },
   "Maximum_age_difference_between_spouses": {
     "message": "Écart d’âge maximal entre conjoints"
   },
   "Check_siblings_birth_are_over_": {
-    "message": "Vérifier que les naissances des frères et sœurs sont espacées de plus de "
+    "message": "Naissances espacées de plus de "
   },
   "_months_apart_excl_twins": {
     "message": " mois (hors jumeaux)."

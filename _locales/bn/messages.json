@@ -1,0 +1,1282 @@
+{
+  "File0": {
+    "message": "====================manifest.json & background.js===BN=v4.18.1===================================="
+  },
+  "appName": {
+    "message": "SmartCopy"
+  },
+  "appShortName": {
+    "message": "SmartCopy"
+  },
+  "appDesc": {
+    "message": "Geni-তে বংশতালিকা সংক্রান্ত তথ্য কপি করার জন্য একটি টুল।"
+  },
+  "SC_Experimental": {
+    "message": "SmartCopy - সাইটের জন্য পরীক্ষামূলক সমর্থন, ফলাফল যাচাই করুন"
+  },
+  "SC_Supported": {
+    "message": "SmartCopy - সমর্থিত সাইট"
+  },
+  "File1": {
+    "message": "====================buildform.js========================================"
+  },
+  "Determining_Locations": {
+    "message": "অবস্থান নির্ধারণ করা হচ্ছে"
+  },
+  "Title": {
+    "message": "শিরোনাম"
+  },
+  "FFirst_Name": {
+    "message": "প্রথম নাম"
+  },
+  "Middle_Name": {
+    "message": "মধ্য নাম"
+  },
+  "Last_Name": {
+    "message": "পদবি"
+  },
+  "Birth_Name": {
+    "message": "জন্মগত নাম"
+  },
+  "suffix": {
+    "message": "প্রত্যয়"
+  },
+  "Display_Name": {
+    "message": "প্রদর্শিত নাম"
+  },
+  "Also_Known_As": {
+    "message": "অন্য নামেও পরিচিত"
+  },
+  "Gender": {
+    "message": "লিঙ্গ"
+  },
+  "Male": {
+    "message": "পুরুষ"
+  },
+  "Female": {
+    "message": "মহিলা"
+  },
+  "Unknown": {
+    "message": "অজানা"
+  },
+  "Deceased": {
+    "message": "মৃত"
+  },
+  "Living": {
+    "message": "জীবিত"
+  },
+  "Vital": {
+    "message": "অত্যাবশ্যক"
+  },
+  "LLiving": {
+    "message": "জীবিত"
+  },
+  "Privacy": {
+    "message": "গোপনীয়তা"
+  },
+  "City": {
+    "message": "শহর"
+  },
+  "County": {
+    "message": "কাউন্টি"
+  },
+  "State": {
+    "message": "রাজ্য/অঞ্চল"
+  },
+  "Country": {
+    "message": "দেশ"
+  },
+  "Latitude": {
+    "message": "অক্ষাংশ:"
+  },
+  "Longitude": {
+    "message": "দ্রাঘিমাংশ:"
+  },
+  "Birth": {
+    "message": "জন্ম"
+  },
+  "Death": {
+    "message": "মৃত্যু"
+  },
+  "Alias": {
+    "message": "উপনাম"
+  },
+  "names": {
+    "message": "নামসমূহ"
+  },
+  "living_status": {
+    "message": "জীবন অবস্থা"
+  },
+  "Birth_Date": {
+    "message": "জন্ম তারিখ:"
+  },
+  "Baptism_Date": {
+    "message": "খ্রিস্টধর্মে দীক্ষার তারিখ:"
+  },
+  "Death_Date": {
+    "message": "মৃত্যু তারিখ:"
+  },
+  "Burial_Date": {
+    "message": "সমাধির তারিখ:"
+  },
+  "Marriage_Date": {
+    "message": "বিবাহের তারিখ:"
+  },
+  "Divorce_Date": {
+    "message": "বিবাহবিচ্ছেদের তারিখ:"
+  },
+  "Birth_Location": {
+    "message": "জন্মস্থান:"
+  },
+  "Baptism_Location": {
+    "message": "দীক্ষার স্থান:"
+  },
+  "Death_Location": {
+    "message": "মৃত্যুর স্থান:"
+  },
+  "Burial_Location": {
+    "message": "সমাধিস্থান:"
+  },
+  "Marriage_Location": {
+    "message": "বিবাহের স্থান:"
+  },
+  "Divorce_Location": {
+    "message": "বিবাহবিচ্ছেদের স্থান:"
+  },
+  "Death_Cause": {
+    "message": "মৃত্যুর কারণ:"
+  },
+  "Hiding_Unused_Fields": {
+    "message": " ▾ অব্যবহৃত ক্ষেত্র লুকান"
+  },
+  "Showing_All_Fields": {
+    "message": " ▸ সমস্ত ক্ষেত্র দেখান"
+  },
+  "About": {
+    "message": "সম্পর্কে"
+  },
+  "Location_lookup_may_be_incorrect": {
+    "message": "অবস্থান অনুসন্ধান ভুল হতে পারে।"
+  },
+  "Location_lookup_failed": {
+    "message": "অবস্থান অনুসন্ধান ব্যর্থ হয়েছে।"
+  },
+  "Toggle_Geolocation": {
+    "message": "ভূ-অবস্থান টগল করুন"
+  },
+  "Edit_Location": {
+    "message": "অবস্থান সম্পাদনা করুন"
+  },
+  "Copy_Coordinates": {
+    "message": "স্থানাঙ্ক কপি করুন"
+  },
+  "Disabled": {
+    "message": "নিষ্ক্রিয়"
+  },
+  "Profile_Update_Disabled": {
+    "message": "প্রোফাইল আপডেট নিষ্ক্রিয়: 1600 সালের আগে বা 1000 সালের আগে (কিউরেটর)"
+  },
+  "Pre_1600": {
+    "message": "1600 সালের আগে - নিষ্ক্রিয়"
+  },
+  "Half_sibling": {
+    "message": "সৎ ভাই/বোন"
+  },
+  "Ambiguous_Date": {
+    "message": "অস্পষ্ট তারিখ"
+  },
+  "Action": {
+    "message": "ক্রিয়া:"
+  },
+  "This_profile_is_locked": {
+    "message": "এই প্রোফাইলটি লক করা আছে - আপনার সম্পাদনার অনুমতি নেই, তাই সমস্ত ক্ষেত্র নিষ্ক্রিয়"
+  },
+  "Place": {
+    "message": "স্থান"
+  },
+  "Update_location_resubmit_to_FamilySearch": {
+    "message": "অবস্থান এবং/অথবা বছর আপডেট করুন, তারপর FamilySearch-এর ঐতিহাসিক স্থান অনুসন্ধানে পুনরায় জমা দিন।"
+  },
+  "Update_location_resubmit_to_Google": {
+    "message": "অবস্থান আপডেট করুন এবং ভূ-অবস্থানের জন্য এটি আবার Google-এ জমা দিন।"
+  },
+  "PParent": {
+    "message": "পিতা-মাতা"
+  },
+  "SSibling": {
+    "message": "ভাই/বোন"
+  },
+  "Spouse": {
+    "message": "স্বামী/স্ত্রী"
+  },
+  "Child": {
+    "message": "সন্তান"
+  },
+  "FFather": {
+    "message": "পিতা"
+  },
+  "BBrother": {
+    "message": "ভাই"
+  },
+  "HHusband": {
+    "message": "স্বামী"
+  },
+  "Son": {
+    "message": "পুত্র"
+  },
+  "MMother": {
+    "message": "মাতা"
+  },
+  "Sister": {
+    "message": "বোন"
+  },
+  "WWife": {
+    "message": "স্ত্রী"
+  },
+  "Daughter": {
+    "message": "কন্যা"
+  },
+  "Update": {
+    "message": "আপডেট করুন"
+  },
+  "Add": {
+    "message": "যোগ করুন"
+  },
+  "Add_Profile": {
+    "message": "প্রোফাইল যোগ করুন"
+  },
+  "Public": {
+    "message": "সর্বজনীন"
+  },
+  "Private": {
+    "message": "ব্যক্তিগত"
+  },
+  "File2": {
+    "message": "====================content.js========================================"
+  },
+  "Add_Biography": {
+    "message": "জীবনী যোগ করুন"
+  },
+  "Actions": {
+    "message": "ক্রিয়াসমূহ"
+  },
+  "Export_Profiles": {
+    "message": "প্রোফাইল রপ্তানি করুন"
+  },
+  "numFamilyMembersBornBeforeYearAreSetAsPrivate": {
+    "message": "$count$ জন পরিবারের সদস্য যারা প্রায় $year$ সালের আগে জন্মেছেন, তাদের ব্যক্তিগত হিসেবে সেট করা হয়েছে।",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "year": {
+        "content": "$2"
+      }
+    }
+  },
+  "makePublic": {
+    "message": "সর্বজনীন করুন"
+  },
+  "personWasBornBeforeYearAndIsSetAsPrivate": {
+    "message": "$person$ প্রায় $year$ সালের আগে জন্মেছেন এবং ব্যক্তিগত হিসেবে সেট করা হয়েছে।",
+    "placeholders": {
+      "person": {
+        "content": "$1"
+      },
+      "year": {
+        "content": "$2"
+      }
+    }
+  },
+  "More_than_": {
+    "message": "এর চেয়ে বেশি "
+  },
+  "_year_age_difference_between_": {
+    "message": " বছরের বয়সের পার্থক্য এদের মধ্যে "
+  },
+  "_and_": {
+    "message": " এবং "
+  },
+  "Birth_Surname_of_": {
+    "message": "জন্মগত পদবি: "
+  },
+  "_is_the_same_as_the_last_name_of_": {
+    "message": " এর পদবির সাথে একই: "
+  },
+  "Death_date_of_": {
+    "message": "মৃত্যু তারিখ: "
+  },
+  "_is_the_same_as_the_death_date_of_": {
+    "message": " এর মৃত্যু তারিখের সাথে একই: "
+  },
+  "_is_the_same_as_": {
+    "message": " এর সাথে একই: "
+  },
+  "_marriage_date": {
+    "message": " বিবাহের তারিখ"
+  },
+  "_born_after_": {
+    "message": " এর পরে জন্ম "
+  },
+  "_died_before_": {
+    "message": " এর আগে মৃত্যু "
+  },
+  "_is_under_": {
+    "message": " এর কম "
+  },
+  "_years_old_for_": {
+    "message": " বছরের বয়সে "
+  },
+  "_marriage": {
+    "message": " বিবাহ"
+  },
+  "Birth_date_of_": {
+    "message": "জন্ম তারিখ: "
+  },
+  "_are_within_": {
+    "message": " এর মধ্যে রয়েছে "
+  },
+  "_months": {
+    "message": " মাস"
+  },
+  "_born_before_the_birth_of_": {
+    "message": " এর জন্মের আগে জন্ম: "
+  },
+  "_born_after_the_death_of_": {
+    "message": " এর মৃত্যুর পরে জন্ম: "
+  },
+  "_years_old_for_the_birth_of_": {
+    "message": " বছরের বয়সে এদের জন্মের সময়: "
+  },
+  "_is_over_": {
+    "message": " এর বেশি "
+  },
+  "_born_before_the_marriage_of_": {
+    "message": " এর বিবাহের আগে জন্ম: "
+  },
+  "_parents_": {
+    "message": " পিতা-মাতা "
+  },
+  "_has_pending_": {
+    "message": " মুলতুবি রয়েছে "
+  },
+  "data_conflicts": {
+    "message": "তথ্য দ্বন্দ্ব"
+  },
+  "The_age_of_": {
+    "message": "বয়স: "
+  },
+  "_exceeds_": {
+    "message": " এর বেশি "
+  },
+  "_years": {
+    "message": " বছর"
+  },
+  "_is_after_": {
+    "message": " এর পরে "
+  },
+  "_death_date": {
+    "message": " মৃত্যু তারিখ"
+  },
+  "Baptism_date_of_": {
+    "message": "দীক্ষার তারিখ: "
+  },
+  "_is_before_": {
+    "message": " এর আগে "
+  },
+  "_birth_date": {
+    "message": " জন্ম তারিখ"
+  },
+  "_burial_date": {
+    "message": " সমাধির তারিখ"
+  },
+  "_contains_a_double_space_in_": {
+    "message": " এ দ্বিগুণ স্পেস রয়েছে "
+  },
+  "fixSpace": {
+    "message": "স্পেস ঠিক করুন"
+  },
+  "noPermission": {
+    "message": "ঠিক করার অনুমতি নেই"
+  },
+  "_contains_a_double_or_trailing_space_in_": {
+    "message": " এ দ্বিগুণ বা শেষ স্পেস রয়েছে "
+  },
+  "_names": {
+    "message": " নামসমূহ"
+  },
+  "_contains_an_alias_in_": {
+    "message": " এ উপনাম রয়েছে "
+  },
+  "first_name": {
+    "message": "প্রথম নাম"
+  },
+  "contains_incorrect_uppercase_lowercase_in_name_default": {
+    "message": "$person$-এর $pronoun$ নামে বড়/ছোট হাতের অক্ষরের ভুল ব্যবহার রয়েছে।",
+    "placeholders": {
+      "person": {
+        "content": "$1"
+      },
+      "pronoun": {
+        "content": "$2"
+      }
+    }
+  },
+  "fixCase": {
+    "message": "হাতের অক্ষর ঠিক করুন"
+  },
+  "_appears_to_contain_a_suffix_in_": {
+    "message": " এ প্রত্যয় রয়েছে বলে মনে হচ্ছে "
+  },
+  "_first_name": {
+    "message": " প্রথম নাম"
+  },
+  "fixSuffix": {
+    "message": "প্রত্যয় ঠিক করুন"
+  },
+  "contains_improper_use_of_salutation_in_": {
+    "message": "এ সম্বোধনের অনুপযুক্ত ব্যবহার রয়েছে"
+  },
+  "_title": {
+    "message": " শিরোনাম"
+  },
+  "fixTitle": {
+    "message": "শিরোনাম ঠিক করুন"
+  },
+  "_contains_improper_use_of_relationship_in_": {
+    "message": " এ সম্পর্কের অনুপযুক্ত ব্যবহার রয়েছে "
+  },
+  "_contains_improper_use_of_a_numbering_scheme_in_": {
+    "message": " এ সংখ্যায়ন স্কিমের অনুপযুক্ত ব্যবহার রয়েছে "
+  },
+  "_birth_surname": {
+    "message": " জন্মগত পদবি"
+  },
+  "fixName": {
+    "message": "নাম ঠিক করুন"
+  },
+  "_contains_improper_use_of_salutation_in_": {
+    "message": " এ সম্বোধনের অনুপযুক্ত ব্যবহার রয়েছে "
+  },
+  "_suffix": {
+    "message": " প্রত্যয়"
+  },
+  "claimed": {
+    "message": "দাবি করা হয়েছে"
+  },
+  "consistencyCheckLiving": {
+    "message": "জীবিত"
+  },
+  "_is_in_a_relationship_cycle_within_the_immediate_family": {
+    "message": " নিকট পরিবারে সম্পর্ক চক্রে রয়েছে"
+  },
+  "_contains_an_invalid_": {
+    "message": " এ অবৈধ রয়েছে "
+  },
+  "_date_month_greater_than_12": {
+    "message": " তারিখ, মাস 12-এর বেশি।"
+  },
+  "_date_day_greater_than_31": {
+    "message": " তারিখ, দিন 31-এর বেশি।"
+  },
+  "_date": {
+    "message": " তারিখ"
+  },
+  "_contains_an_incomplete_": {
+    "message": " এ অসম্পূর্ণ রয়েছে "
+  },
+  "_date_missing_month": {
+    "message": " তারিখ, মাস অনুপস্থিত।"
+  },
+  "_date_missing_year": {
+    "message": " তারিখ, বছর অনুপস্থিত।"
+  },
+  "_contains_a_": {
+    "message": " এ রয়েছে "
+  },
+  "_location_without_a_country": {
+    "message": " দেশ ছাড়া অবস্থান"
+  },
+  "Fix_All_Case_Issues": {
+    "message": "সব ঠিক করুন"
+  },
+  "consistencyCheck": {
+    "message": "সঙ্গতি পরীক্ষা"
+  },
+  "fixed": {
+    "message": "ঠিক করা হয়েছে"
+  },
+  "her": {
+    "message": "তার"
+  },
+  "his": {
+    "message": "তার"
+  },
+  "their": {
+    "message": "তাদের"
+  },
+  "mother": {
+    "message": "মাতা"
+  },
+  "father": {
+    "message": "পিতা"
+  },
+  "parent": {
+    "message": "পিতা-মাতা"
+  },
+  "sister": {
+    "message": "বোন"
+  },
+  "brother": {
+    "message": "ভাই"
+  },
+  "sibling": {
+    "message": "ভাই/বোন"
+  },
+  "partner": {
+    "message": "সঙ্গী"
+  },
+  "wife": {
+    "message": "স্ত্রী"
+  },
+  "husband": {
+    "message": "স্বামী"
+  },
+  "File3": {
+    "message": "====================popup.html========================================"
+  },
+  "Discussion": {
+    "message": "আলোচনা"
+  },
+  "Information": {
+    "message": "তথ্য"
+  },
+  "Leaderboard": {
+    "message": "লিডারবোর্ড"
+  },
+  "HistoryLink": {
+    "message": "HistoryLink টুল"
+  },
+  "Forest_Density_Calculator": {
+    "message": "ঘনত্ব ক্যালকুলেটর"
+  },
+  "History_Search": {
+    "message": "ঐতিহাসিক অনুসন্ধান"
+  },
+  "Ancestor_Graph": {
+    "message": "পূর্বপুরুষ গ্রাফ"
+  },
+  "Descendant_Graph": {
+    "message": "বংশধর গ্রাফ"
+  },
+  "Path_To_User": {
+    "message": "ব্যবহারকারীর পথ"
+  },
+  "Configuration": {
+    "message": "কনফিগারেশন"
+  },
+  "Copy_Preferences": {
+    "message": "কপি পছন্দসমূহ"
+  },
+  "Consistency_Checks": {
+    "message": "সঙ্গতি পরীক্ষা"
+  },
+  "Geni_Customization": {
+    "message": "Geni কাস্টমাইজেশন"
+  },
+  "Selection": {
+    "message": "নির্বাচন"
+  },
+  "Simplify_form_by_hiding_unused_fields": {
+    "message": "অব্যবহৃত ক্ষেত্র লুকিয়ে ফর্ম সরল করুন"
+  },
+  "Enable_photo_checkbox_auto_selection": {
+    "message": "ছবির চেকবক্স স্বয়ংক্রিয় নির্বাচন সক্রিয় করুন"
+  },
+  "Reminder_user_responsible": {
+    "message": "মনে রাখবেন: ছবি কপি করার সময় ব্যবহারকারী<br>ফটোগ্রাফারের কাছ থেকে প্রয়োজনীয় অনুমতি<br>নিতে দায়বদ্ধ।"
+  },
+  "Exclude_private_profile_auto_select": {
+    "message": "<private> প্রোফাইল স্বয়ংক্রিয় নির্বাচন থেকে বাদ দিন"
+  },
+  "Est_burial_date_from_death_if_location": {
+    "message": "যদি অবস্থান থাকে তবে মৃত্যুর তারিখ থেকে সমাধির তারিখ অনুমান করুন"
+  },
+  "This_change_will_take_effect_at_next_use": {
+    "message": "এই পরিবর্তন পরবর্তী ব্যবহারে কার্যকর হবে।"
+  },
+  "Location": {
+    "message": "অবস্থান"
+  },
+  "Enable_Google_Geocoding": {
+    "message": "Google জিওকোডিং সক্রিয় করুন"
+  },
+  "API_key": {
+    "message": "API কী"
+  },
+  "Save": {
+    "message": "সংরক্ষণ করুন"
+  },
+  "Location_edit_Title": {
+    "message": "বন্ধ (ডিফল্ট): অবস্থান সম্পাদনা শুধুমাত্র সেই ক্ষেত্রগুলিকে আগে থেকে নির্বাচন করে যেগুলি প্রকৃতপক্ষে মানে সমাধান হয়েছে, Geni-র সমৃদ্ধ বিদ্যমান ডেটা সুরক্ষিত রাখে। চালু: প্রতিটি ক্ষেত্র আগে থেকে নির্বাচন করে, এমনকি যেগুলি খালি সমাধান হয়েছে, তাই সংশোধন সর্বদা পুরানো পূর্ববর্তী মানও মুছে দেয়।"
+  },
+  "Location_edit_pre_selects_all_fields": {
+    "message": "অবস্থান সম্পাদনা সমস্ত ক্ষেত্র আগে থেকে নির্বাচন করে"
+  },
+  "Parse_locations_Title": {
+    "message": "পরীক্ষামূলক: সমর্থনের নিশ্চয়তা ছাড়াই একটি অননুমোদিত FamilySearch বিটা এন্ডপয়েন্ট ব্যবহার করে - বিজ্ঞপ্তি ছাড়াই পরিবর্তন হতে পারে বা কাজ করা বন্ধ করতে পারে।"
+  },
+  "Parse_locations_with_FamilySearch_Places": {
+    "message": "FamilySearch Places দিয়ে অবস্থান পার্স করুন (পরীক্ষামূলক)"
+  },
+  "Burial_locations_Title": {
+    "message": "সমাধিস্থান সাধারণত আজ ব্যবহৃত স্থানের নামের অধীনে রেকর্ড করা হয়, মৃত্যুর সময়ের ঐতিহাসিক নামের অধীনে নয় - উপকারী যদি আপনি প্রকৃতপক্ষে কবর পরিদর্শন করেন। শুধুমাত্র সমাধিস্থানের জন্য FamilySearch অনুসন্ধানকে প্রভাবিত করে; উৎস সমাধির তারিখ এবং আনুমানিক সমাধির তারিখ প্রভাবিত হয় না।"
+  },
+  "Use_current_location_name_for_burial": {
+    "message": "সমাধির জন্য বর্তমান স্থানের নাম ব্যবহার করুন (ঐতিহাসিকের পরিবর্তে)"
+  },
+  "Move_cemetery_Title": {
+    "message": "কিছু রেকর্ড পৃথক সমাধিস্থানের পরিবর্তে মৃত্যুর স্থানের অংশ হিসেবে কবরস্থান তালিকাভুক্ত করে। চালু থাকলে, মৃত্যুর স্থানের শুরুতে পাওয়া কবরস্থানের নাম স্বয়ংক্রিয়ভাবে সমাধিস্থানে সরানো হয়।"
+  },
+  "Move_cemetery_info_from_death_to_burial_location": {
+    "message": "কবরস্থান মৃত্যুর স্থান থেকে সমাধিস্থানে সরান"
+  },
+  "Naming": {
+    "message": "নামকরণ"
+  },
+  "Auto_populate_empty_birth_name_fields": {
+    "message": "খালি জন্মগত নাম ক্ষেত্র স্বয়ংক্রিয়ভাবে পূরণ করুন"
+  },
+  "Auto_fill_married_last_name": {
+    "message": "বিবাহের পরে পদবি স্বয়ংক্রিয়ভাবে পূরণ করুন"
+  },
+  "Parse_for_middle_names_automatically": {
+    "message": "মধ্য নাম স্বয়ংক্রিয়ভাবে সনাক্ত করুন"
+  },
+  "Auto_adjust_the_names_for_mixed_case": {
+    "message": "নামে বড়/ছোট হাতের অক্ষর স্বয়ংক্রিয়ভাবে সামঞ্জস্য করুন"
+  },
+  "Force_compound_lastname_to_lowercase": {
+    "message": "যৌগিক পদবি ছোট হাতের অক্ষরে বাধ্য করুন"
+  },
+  "Default_children_to_likely_Geni_parent": {
+    "message": "ডিফল্টভাবে শিশুদের সবচেয়ে সম্ভাব্য Geni পিতা-মাতার সাথে সংযুক্ত করুন"
+  },
+  "Default_deceased_profiles_to_public": {
+    "message": "ডিফল্টভাবে মৃত ব্যক্তিদের প্রোফাইল সর্বজনীন করুন"
+  },
+  "Add_reference_to_Geni_s_About_section": {
+    "message": "Geni-র সম্পর্কে বিভাগে উৎস যোগ করুন"
+  },
+  "Display_the_Geni_side_data_by_default": {
+    "message": "ডিফল্টভাবে Geni পাশের ডেটা প্রদর্শন করুন"
+  },
+  "Family_Data": {
+    "message": "পারিবারিক তথ্য"
+  },
+  "Deep_Research_for_full_details_takes_longer": {
+    "message": "সম্পূর্ণ বিবরণের জন্য গভীর গবেষণা (বেশি সময় নেয়)"
+  },
+  "Estimate_birth_years": {
+    "message": "জন্ম/বিবাহ/মৃত্যু/সমাধির বছর অনুমান করুন"
+  },
+  "Average_generational_gap_years": {
+    "message": "গড় প্রজন্মগত ব্যবধান (বছর):"
+  },
+  "Average_spousal_age_gap_years": {
+    "message": "স্বামী-স্ত্রীর মধ্যে গড় বয়সের পার্থক্য (বছর):"
+  },
+  "Show_birth_death_years_in_dropdowns": {
+    "message": "ড্রপডাউনে জন্ম/মৃত্যুর বছর দেখান"
+  },
+  "Note_Dates_that_contain_Between_Before_and_After___": {
+    "message": "দ্রষ্টব্য: যে তারিখগুলিতে 'মধ্যে', 'আগে' এবং 'পরে' রয়েছে সেগুলি সঙ্গতি পরীক্ষায় তুলনা করা হয় না। 'প্রায়' চিহ্নিত তারিখগুলি সঠিক তারিখ হিসাবে বিবেচিত হয়।"
+  },
+  "Run_consistency_checks_when_viewing_Geni_profiles": {
+    "message": "Geni প্রোফাইল দেখার সময় সঙ্গতি পরীক্ষা চালান।"
+  },
+  "Consistency_Check_Information": {
+    "message": "সঙ্গতি পরীক্ষার তথ্য"
+  },
+  "Age_difference_between_partners_is_significant": {
+    "message": "সঙ্গীদের মধ্যে বয়সের পার্থক্য উল্লেখযোগ্য"
+  },
+  "Maiden_name_same_as_husbands_last_name": {
+    "message": "জন্মগত পদবি স্বামীর পদবির সমান"
+  },
+  "Husband_and_wife_death_dates_the_same": {
+    "message": "স্বামী এবং স্ত্রীর মৃত্যু তারিখ একই"
+  },
+  "Husband_death_date_same_as_marriage_date": {
+    "message": "স্বামীর মৃত্যু তারিখ বিবাহের তারিখের সমান"
+  },
+  "Wife_death_date_same_as_marriage_date": {
+    "message": "স্ত্রীর মৃত্যু তারিখ বিবাহের তারিখের সমান"
+  },
+  "Born_after_marriage": {
+    "message": "বিবাহের পরে জন্ম"
+  },
+  "Died_before_marriage": {
+    "message": "বিবাহের আগে মৃত্যু"
+  },
+  "Implausible_marriage_age_too_young": {
+    "message": "অবিশ্বাস্য বিবাহের বয়স: খুব কম"
+  },
+  "Siblings_ages_too_close_together": {
+    "message": "ভাইবোনদের বয়স খুব কাছাকাছি"
+  },
+  "Born_before_parent_birth": {
+    "message": "পিতা-মাতার জন্মের আগে জন্ম"
+  },
+  "Born_after_parent_death": {
+    "message": "পিতা-মাতার মৃত্যুর পরে জন্ম"
+  },
+  "Death_before_baptism_date": {
+    "message": "দীক্ষার তারিখের আগে মৃত্যু"
+  },
+  "Death_after_burial_date": {
+    "message": "সমাধির তারিখের পরে মৃত্যু"
+  },
+  "Parent_too_young_for_childs_birth": {
+    "message": "সন্তানের জন্মের সময় পিতা-মাতা খুব কম বয়সী ছিলেন"
+  },
+  "Mother_too_old_for_childs_birth": {
+    "message": "সন্তানের জন্মের সময় মা খুব বেশি বয়সী ছিলেন"
+  },
+  "Born_before_parent_marriage": {
+    "message": "পিতা-মাতার বিবাহের আগে জন্ম"
+  },
+  "Excessive_Age": {
+    "message": "অতিরিক্ত বয়স"
+  },
+  "Born_after_death": {
+    "message": "মৃত্যুর পরে জন্ম"
+  },
+  "Name_contains_double_space": {
+    "message": "নামে দ্বিগুণ স্পেস রয়েছে"
+  },
+  "Name_contains_alias": {
+    "message": "নামে উপনাম রয়েছে"
+  },
+  "Name_contains_improper_use_of_uppercase_lowercase": {
+    "message": "নামে বড়/ছোট হাতের অক্ষরের অনুপযুক্ত ব্যবহার রয়েছে"
+  },
+  "First_Name_ends_in_suffix_eg___": {
+    "message": "প্রথম নাম প্রত্যয় দিয়ে শেষ হয় (যেমন 'i','ii','iii','iv','jr','sr')"
+  },
+  "Salutation_or_relationship_in_title_eg___": {
+    "message": "শিরোনামে সম্বোধন বা সম্পর্ক (যেমন 'Mr', 'Mrs')"
+  },
+  "Salutation_or_relationship_in_suffix_eg___": {
+    "message": "প্রত্যয়ে সম্বোধন বা সম্পর্ক (যেমন 'Mr', 'Mrs')"
+  },
+  "Relationship_cycle_in_immediate_family": {
+    "message": "নিকট পরিবারে সম্পর্ক চক্র"
+  },
+  "Check_date_formatting_for_inconsistent_constants": {
+    "message": "অসঙ্গত মানের জন্য তারিখের বিন্যাস পরীক্ষা করুন"
+  },
+  "Check_for_pending_data_conflict_resolution": {
+    "message": "মুলতুবি তথ্য দ্বন্দ্ব সমাধানের জন্য পরীক্ষা করুন"
+  },
+  "Self_check_profile_for_inconsistent_dates_and_values": {
+    "message": "অসঙ্গত তারিখ এবং মানের জন্য প্রোফাইল স্বয়ংক্রিয়ভাবে পরীক্ষা করুন।"
+  },
+  "Check_name_fields_for_improper_values": {
+    "message": "অনুপযুক্ত মানের জন্য নামের ক্ষেত্র পরীক্ষা করুন"
+  },
+  "Check_name_fields_for_living_profiles": {
+    "message": "জীবিত ব্যক্তিদের প্রোফাইল দ্রুত সংশোধন থেকে বাদ দিন"
+  },
+  "Check_profile_for_pending_data_conflicts": {
+    "message": "মুলতুবি তথ্য দ্বন্দ্বের জন্য প্রোফাইল পরীক্ষা করুন"
+  },
+  "Check_date_values_for_irregular_formatting": {
+    "message": "অনিয়মিত বিন্যাসের জন্য তারিখের মান পরীক্ষা করুন"
+  },
+  "Check_when_location_is_missing_a_country": {
+    "message": "যখন অবস্থানে দেশ অনুপস্থিত তখন পরীক্ষা করুন"
+  },
+  "Maximum_year_to_be_private": {
+    "message": "ব্যক্তিগত হওয়ার জন্য সর্বশেষ বছর:"
+  },
+  "Maximum_age": {
+    "message": "সর্বোচ্চ বয়স:"
+  },
+  "Check_the_dates_of_children_against_their_parents": {
+    "message": "সন্তানদের তারিখ তাদের পিতা-মাতার সাথে তুলনা করুন।"
+  },
+  "Check_child_is_born_after_parent_marriage": {
+    "message": "পরীক্ষা করুন যে সন্তান পিতা-মাতার বিবাহের পরে জন্মেছে কিনা"
+  },
+  "Age_the_parent_is_too_young_to_have_a_child": {
+    "message": "যে বয়সের নিচে পিতা-মাতাকে সন্তান জন্মদানের জন্য খুব কম বয়সী বলে মনে করা হয়"
+  },
+  "Age_the_mother_is_too_old_to_have_a_child": {
+    "message": "যে বয়সের উপরে মাকে সন্তান জন্মদানের জন্য খুব বেশি বয়সী বলে মনে করা হয়"
+  },
+  "Check_the_values_of_partner_spouses_against_each_other": {
+    "message": "সঙ্গী/স্বামী-স্ত্রীর মান পরস্পরের সাথে তুলনা করুন।"
+  },
+  "Identify_possible_maiden_name_copy_issues": {
+    "message": "জন্মগত পদবি কপি করার সম্ভাব্য সমস্যাগুলি সনাক্ত করুন"
+  },
+  "Age_the_spouse_is_too_young_to_be_married": {
+    "message": "যে বয়সের নিচে স্বামী/স্ত্রীকে বিবাহের জন্য খুব কম বয়সী বলে মনে করা হয়"
+  },
+  "Maximum_age_difference_between_spouses": {
+    "message": "স্বামী-স্ত্রীর মধ্যে সর্বোচ্চ বয়সের পার্থক্য"
+  },
+  "Check_siblings_birth_are_over_": {
+    "message": "পরীক্ষা করুন যে ভাইবোনদের জন্মের মধ্যে বেশি ব্যবধান রয়েছে "
+  },
+  "_months_apart_excl_twins": {
+    "message": " মাস (যমজ ছাড়া)।"
+  },
+  "Display_Add_Biography_button_in_About": {
+    "message": "সম্পর্কে-তে 'জীবনী যোগ করুন' বোতাম প্রদর্শন করুন"
+  },
+  "Requires_a_page_refresh_to_take_effect": {
+    "message": "কার্যকর হতে পৃষ্ঠা রিফ্রেশ প্রয়োজন"
+  },
+  "Export_Profiles_button_on_Project_Actions": {
+    "message": "প্রকল্প ক্রিয়ায় 'প্রোফাইল রপ্তানি করুন' বোতাম"
+  },
+  "Developed_by": {
+    "message": "দ্বারা উন্নত"
+  },
+  "Special_Thanks": {
+    "message": "বিশেষ ধন্যবাদ:"
+  },
+  "Design": {
+    "message": "নকশা"
+  },
+  "Testing": {
+    "message": "পরীক্ষা"
+  },
+  "Documentation": {
+    "message": "ডকুমেন্টেশন"
+  },
+  "Support": {
+    "message": "সমর্থন"
+  },
+  "Infrastructure": {
+    "message": "অবকাঠামো"
+  },
+  "Geni_Curator": {
+    "message": "Geni কিউরেটর"
+  },
+  "Programming": {
+    "message": "প্রোগ্রামিং"
+  },
+  "Disclaimer": {
+    "message": "দাবিত্যাগ:"
+  },
+  "Disclaimer_text1": {
+    "message": "আপনি এই সফটওয়্যারটি কোনো অবৈধ উদ্দেশ্যে ব্যবহার করতে পারবেন না এবং বিশেষভাবে সম্মত হন যে আপনি Geni-তে কোনো কন্টেন্ট কপি/পোস্ট করবেন না যা কপিরাইট লঙ্ঘন করে, মানহানিকর, অশ্লীল, অপমানজনক, অশোভন, বা কোনো ব্যক্তির গোপনীয়তা লঙ্ঘন করে বা অন্যথায় কোনো পরিষেবার শর্তাবলী লঙ্ঘন করে।"
+  },
+  "Disclaimer_text2": {
+    "message": "বংশতালিকা সংক্রান্ত কন্টেন্ট কপি করার সময় আপনি একটি কাজের স্রষ্টা, যেমন জীবনী বা ছবি, থেকে কোনো প্রয়োজনীয় অনুমতি পেতে দায়বদ্ধ। এই সফটওয়্যারটি «যেমন আছে» ভিত্তিতে বিতরণ করা হয়, কোনো ধরনের ওয়ারেন্টি, শর্ত বা দায়বদ্ধতা ছাড়াই, প্রকাশ্য বা অন্তর্নিহিত।"
+  },
+  "Disclaimer_text3": {
+    "message": "এই সফটওয়্যারটি Geni API ব্যবহার করে কিন্তু Geni, Inc. দ্বারা পরিচালিত বা স্পনসর করা হয় না।"
+  },
+  "Help": {
+    "message": "সহায়তা"
+  },
+  "Privacy_Policy": {
+    "message": "গোপনীয়তা নীতি"
+  },
+  "Logout": {
+    "message": "লগ আউট"
+  },
+  "Set": {
+    "message": "সেট করুন"
+  },
+  "Submit": {
+    "message": "জমা দিন"
+  },
+  "Location_Update": {
+    "message": "অবস্থান আপডেট"
+  },
+  "FamilySearch_lookup_year": {
+    "message": "FamilySearch অনুসন্ধান বছর:"
+  },
+  "Pick_a_different_Geni_profile": {
+    "message": "কপি করার জন্য একটি ভিন্ন Geni প্রোফাইল চয়ন করুন"
+  },
+  "geoupdate_usingCurrentYearTitle": {
+    "message": "'সমাধির জন্য বর্তমান স্থানের নাম ব্যবহার করুন' সেটিং অনুসারে ঐতিহাসিক তারিখের পরিবর্তে বর্তমান বছর ব্যবহার করা হচ্ছে।"
+  },
+  "Suggest_a_New_Place_FamilySearch": {
+    "message": "নতুন স্থান প্রস্তাব করুন (FamilySearch)"
+  },
+  "Restore_Original_Location": {
+    "message": "মূল অবস্থান পুনরুদ্ধার করুন"
+  },
+  "Geni_is_reporting_a_pending_Tree_Match": {
+    "message": "Geni একটি মুলতুবি গাছ মিল রিপোর্ট করছে"
+  },
+  "Profile_Data": {
+    "message": "প্রোফাইল ডেটা"
+  },
+  "Update_Profile": {
+    "message": "প্রোফাইল আপডেট করুন"
+  },
+  "Geni_Data": {
+    "message": "Geni ডেটা"
+  },
+  "Warning_Geni_Data1": {
+    "message": "এই ওয়েবসাইটে SmartCopy-এর ব্যবহার পরীক্ষামূলক এবং সম্পূর্ণভাবে সমর্থিত নাও হতে পারে। অনুগ্রহ করে সতর্ক থাকুন এবং জমা দেওয়ার আগে ডেটা পুঙ্খানুপুঙ্খভাবে পর্যালোচনা করুন। সমস্যাগুলি এখানে রিপোর্ট করুন "
+  },
+  "Warning_Geni_Data2": {
+    "message": "Geni-তে SmartCopy আলোচনা"
+  },
+  "One_pending_Tree_Match": {
+    "message": "একটি মুলতুবি গাছ মিল"
+  },
+  "Family_Members": {
+    "message": "পরিবারের সদস্য"
+  },
+  "Parents": {
+    "message": "পিতা-মাতা"
+  },
+  "expand_all": {
+    "message": "সব প্রসারিত করুন"
+  },
+  "Search_Geni_for_Parents": {
+    "message": "Geni-তে পিতা-মাতা অনুসন্ধান করুন"
+  },
+  "Siblings": {
+    "message": "ভাইবোন"
+  },
+  "Partners": {
+    "message": "সঙ্গী"
+  },
+  "Children": {
+    "message": "সন্তান"
+  },
+  "Unknown_Relations": {
+    "message": "অজানা সম্পর্ক"
+  },
+  "Reading_Family_Data": {
+    "message": "পারিবারিক ডেটা পড়া হচ্ছে"
+  },
+  "Skip_Deep_Research_for_this_run": {
+    "message": "গভীর গবেষণা এড়িয়ে যান"
+  },
+  "Updating_Geni": {
+    "message": "Geni আপডেট করা হচ্ছে"
+  },
+  "Please_log": {
+    "message": "SmartCopy ব্যবহার করতে অনুগ্রহ করে আপনার Geni অ্যাকাউন্টে লগ ইন করুন।"
+  },
+  "Log_in_with_Geni": {
+    "message": "Geni দিয়ে লগ ইন করুন"
+  },
+  "A_login_window_opened": {
+    "message": "একটি লগইন উইন্ডো খোলা হয়েছে। সেখানে লগইন সম্পূর্ণ করুন, তারপর আবার SmartCopy আইকনে ক্লিক করুন।"
+  },
+  "Add_to_History": {
+    "message": "ইতিহাসে যোগ করুন"
+  },
+  "Show_History": {
+    "message": "ইতিহাস দেখান"
+  },
+  "Clear_History": {
+    "message": "ইতিহাস সাফ করুন"
+  },
+  "File4": {
+    "message": "====================popup.js ========================================"
+  },
+  "switchOn": {
+    "message": "চালু"
+  },
+  "switchOff": {
+    "message": "বন্ধ"
+  },
+  "circa": {
+    "message": "প্রায়"
+  },
+  "range": {
+    "message": "পরিসীমা"
+  },
+  "day": {
+    "message": "দিন"
+  },
+  "month": {
+    "message": "মাস"
+  },
+  "year": {
+    "message": "বছর"
+  },
+  "end_circa": {
+    "message": "শেষ প্রায়"
+  },
+  "end_day": {
+    "message": "শেষ দিন"
+  },
+  "end_month": {
+    "message": "শেষ মাস"
+  },
+  "end_year": {
+    "message": "শেষ বছর"
+  },
+  "place_name": {
+    "message": "স্থানের নাম"
+  },
+  "nicknames": {
+    "message": "ডাকনাম"
+  },
+  "maiden_name": {
+    "message": "বিবাহের আগের পদবি"
+  },
+  "is_alive": {
+    "message": "জীবিত"
+  },
+  "Notice___Please_Read": {
+    "message": "বিজ্ঞপ্তি - অনুগ্রহ করে পড়ুন"
+  },
+  "SmartCopy_will_no_longer_do_geo_location_lookups___": {
+    "message": "Google-এর পরিষেবার খরচের কারণে SmartCopy আর স্বয়ংক্রিয়ভাবে ভূ-অবস্থান অনুসন্ধান করবে না। যদিও এটি দুঃসংবাদ, Geni সম্প্রতি জমা দেওয়ার <i>পরে</i> ভূ-অবস্থান অনুসন্ধান করার সুবিধা প্রদান করেছে। যখন স্থান ফিল্ডের মাধ্যমে একটি অবস্থান জমা দেওয়া হয়, Geni ক্যোয়ারি করবে এবং ওয়েবসাইটে অবস্থান ফিল্ড পূরণ করবে। বিকল্পভাবে, আপনি কনফিগারেশনে আপনার নিজের Google API কী নির্দিষ্ট করতে পারেন। আপনি এখনও গ্লোব আইকন $globe_icon$ ক্লিক করে SmartCopy-তে অবস্থানের ডেটা ম্যানুয়ালি পূরণ করতে পারেন, এবং যদি আপনি Geni-র ভূ-অবস্থান অনুসন্ধান নিষ্ক্রিয় করতে চান, তাহলে SmartCopy কনফিগারেশনে তা করতে পারেন।",
+    "placeholders": {
+      "globe_icon": {
+        "content": "$1"
+      }
+    }
+  },
+  "Close": {
+    "message": "বন্ধ করুন"
+  },
+  "SmartCopy_does_not_currently_support_parsing": {
+    "message": "SmartCopy বর্তমানে এই পৃষ্ঠা / সাইট / সংগ্রহ পার্সিং সমর্থন করে না।"
+  },
+  "SmartCopy_was_unable_to_read": {
+    "message": "SmartCopy Geni-র অ্যাকাউন্ট-অ্যাক্সেস প্রতিক্রিয়া পড়তে পারেনি। আবার চেষ্টা করুন।"
+  },
+  "This_profile_is_not_in_the_World_Family_Tree": {
+    "message": "এই প্রোফাইলটি বিশ্ব পরিবার বৃক্ষে নেই।"
+  },
+  "Limited_Right": {
+    "message": "এই ব্যবহারকারীর SmartCopy-তে সীমিত অধিকার রয়েছে।"
+  },
+  "Grant_Tree_Building": {
+    "message": "বৃক্ষ-নির্মাণ অধিকার প্রদান করুন"
+  },
+  "Granting_tree_building_rights": {
+    "message": "বৃক্ষ-নির্মাণ অধিকার প্রদান এই ব্যবহারকারীকে SmartCopy-র মাধ্যমে Geni বৃক্ষে প্রোফাইল যোগ করার ক্ষমতা দেবে। যদি আপনি লক্ষ্য করেন যে তারা টুলের সাথে দায়িত্বশীল নয়, তাহলে আপনি অধিকার প্রত্যাহার করতে পারেন।"
+  },
+  "This_user_has_rights": {
+    "message": "এই ব্যবহারকারীর SmartCopy-তে বৃক্ষ-নির্মাণ অধিকার রয়েছে।"
+  },
+  "Revoke_Tree_Building": {
+    "message": "বৃক্ষ-নির্মাণ অধিকার প্রত্যাহার করুন"
+  },
+  "Tree_building_rights_were_granted_by": {
+    "message": "বৃক্ষ-নির্মাণ অধিকার প্রদান করেছেন: "
+  },
+  "Restore_Tree_Building": {
+    "message": "বৃক্ষ-নির্মাণ অধিকার পুনরুদ্ধার করুন"
+  },
+  "Tree_building_rights_were_revoked_by": {
+    "message": "বৃক্ষ-নির্মাণ অধিকার প্রত্যাহার করেছেন: "
+  },
+  "Continue_to_Research_this_Person": {
+    "message": "এই ব্যক্তির গবেষণা চালিয়ে যান"
+  },
+  "Invalid_Profile_Id": {
+    "message": "অবৈধ প্রোফাইল আইডি - আবার চেষ্টা করুন"
+  },
+  "Research_this_Person": {
+    "message": "এই ব্যক্তির গবেষণা করুন"
+  },
+  "Loading___": {
+    "message": "লোড হচ্ছে..."
+  },
+  "SmartCopy_is_having_difficulty_reading_the_page": {
+    "message": "SmartCopy পৃষ্ঠা পড়তে অসুবিধা হচ্ছে। পৃষ্ঠা রিফ্রেশ করার চেষ্টা করুন।"
+  },
+  "This_website_is_not_yet_supported_by_SmartCopy": {
+    "message": "এই ওয়েবসাইটটি এখনও SmartCopy দ্বারা সমর্থিত নয়।"
+  },
+  "The_URL_or_ID_entered_failed_to_resolve": {
+    "message": "প্রবেশ করা URL বা আইডি সমাধান করা যায়নি।"
+  },
+  "SmartCopy_was_unable_to_retrieve": {
+    "message": "SmartCopy Geni থেকে ফোকাস প্রোফাইল/পরিবার ডেটা পুনরুদ্ধার করতে পারেনি "
+  },
+  "Try_Again": {
+    "message": "আবার চেষ্টা করুন"
+  },
+  "Invalid_Response": {
+    "message": "(অবৈধ প্রতিক্রিয়া)।"
+  },
+  "Geni_Message": {
+    "message": "Geni বার্তা : "
+  },
+  "No_Permissions": {
+    "message": "Geni উত্তর দেয় যে আপনার ফোকাস প্রোফাইলে অনুমতি নেই। প্রোফাইলটি ব্যক্তিগত এবং দুর্গম হতে পারে বা আপনাকে Geni-তে SmartCopy পুনরায় প্রমাণীকরণ করতে হতে পারে।"
+  },
+  "Reauthenticate": {
+    "message": "আপনি পুনরায় প্রমাণীকরণ করতে পারেন "
+  },
+  "Clicking_Here": {
+    "message": "এখানে ক্লিক করে"
+  },
+  "Rerunning_SC": {
+    "message": "এবং SmartCopy আবার চালিয়ে।"
+  },
+  "Problem_with_the_collection": {
+    "message": "সংগ্রহে একটি সমস্যা হয়েছে - অনুগ্রহ করে পৃষ্ঠার লিঙ্ক সহ রিপোর্ট করুন।"
+  },
+  "Use_of_SmartCopy": {
+    "message": "Geni-তে পরিবারের সদস্যদের কপি করতে SmartCopy-এর ব্যবহার পরিচালিত হয়। আপনি "
+  },
+  "Request_for_a_Curator": {
+    "message": " কিউরেটরের কাছে এই ক্ষমতা অনুরোধ করতে পারেন"
+  },
+  "SmartCopy_was_unable_to_determine": {
+    "message": "SmartCopy কপি গন্তব্য হিসেবে ব্যবহার করার জন্য Geni প্রোফাইল নির্ধারণ করতে পারেনি।"
+  },
+  "Select_the_profile_on_Geni": {
+    "message": "Geni-তে সেই প্রোফাইল নির্বাচন করুন যা এই পৃষ্ঠার ফোকাস ব্যক্তির সাথে মেলে।"
+  },
+  "Set_Geni_Destination_Profile": {
+    "message": "Geni গন্তব্য প্রোফাইল সেট করুন"
+  },
+  "Relatives": {
+    "message": "আত্মীয়"
+  },
+  "SmartCopy": {
+    "message": "SmartCopy"
+  },
+  "History": {
+    "message": "ইতিহাস:"
+  },
+  "Error_injecting_script": {
+    "message": "স্ক্রিপ্ট ইনজেক্ট করার সময় একটি ত্রুটি ঘটেছে :"
+  },
+  "Loading_Geni_Relatives": {
+    "message": "Geni আত্মীয় লোড হচ্ছে"
+  },
+  "Geni_ID_or_URL": {
+    "message": "Geni আইডি বা URL"
+  },
+  "Set_Destination": {
+    "message": "গন্তব্য সেট করুন"
+  },
+  "Select_from_History": {
+    "message": "ইতিহাস থেকে নির্বাচন করুন"
+  },
+  "Geni_has": {
+    "message": "Geni-র আছে"
+  },
+  "HistoryLink_unreachable_message": {
+    "message": "HistoryLink-এর লগইন পরিষেবায় পৌঁছানো যায়নি। আপনার ইন্টারনেট সংযোগ পরীক্ষা করুন এবং আবার চেষ্টা করুন।"
+  },
+  "collapse_all": {
+    "message": "সব সংকুচিত করুন"
+  },
+  "Hide_History": {
+    "message": "ইতিহাস লুকান"
+  },
+  "Leaving_Window": {
+    "message": "সম্পূর্ণ হওয়ার আগে এই উইন্ডো ছেড়ে যাওয়া অসম্পূর্ণ ডেটা কপির ফলাফল হতে পারে"
+  },
+  "Geni_permission_denied_update": {
+    "message": "Geni অনুমতি প্রত্যাখ্যান করেছে - এখানে আপডেটের অনুমতি নেই: "
+  },
+  "Geni_permission_denied_add": {
+    "message": "Geni অনুমতি প্রত্যাখ্যান করেছে - এখানে যোগ করার অনুমতি নেই: "
+  },
+  "Skipped_No_Name": {
+    "message": ": এড়িয়ে যাওয়া হয়েছে, কোনো নাম নির্বাচিত হয়নি। সৎ ভাই/বোন? প্রথমে সাধারণ পিতা-মাতার অন্য সঙ্গী সিঙ্ক্রোনাইজ করুন, তারপর আবার চেষ্টা করুন।"
+  },
+  "Add_Photo_Denied": {
+    "message": "Geni এখানে ছবি যোগ করার অনুমতি প্রত্যাখ্যান করেছে: "
+  },
+  "Geni_Tree_Updated": {
+    "message": "Geni বৃক্ষ আপডেট করা হয়েছে"
+  },
+  "Reminder_Duplicate": {
+    "message": "মনে রাখবেন: সম্ভাব্য নকল"
+  },
+  "View_Profile": {
+    "message": "প্রোফাইল দেখুন"
+  },
+  "Tree_View": {
+    "message": "বৃক্ষ দৃশ্য"
+  },
+  "View_Profil": {
+    "message": "প্রোফাইল দেখুন"
+  },
+  "Invalid_ID": {
+    "message": "অবৈধ প্রোফাইল আইডি - আবার চেষ্টা করুন"
+  },
+  "This_update": {
+    "message": "এই আপডেট: "
+  },
+  "Cancel_Change": {
+    "message": "ফোকাস পরিবর্তন বাতিল করুন"
+  },
+  "Change_Focus": {
+    "message": "ফোকাস প্রোফাইল পরিবর্তন করুন"
+  },
+  "Deep_Research_skipped_for_this_run": {
+    "message": "অবশিষ্ট অনুসন্ধান এড়িয়ে যাওয়া হচ্ছে..."
+  },
+  "File5": {
+    "message": "====================research.js========================================"
+  },
+  "Other_Resources": {
+    "message": "অন্যান্য সম্পদ"
+  },
+  "Unable_to_create_research_links_on_this_profile": {
+    "message": "এই প্রোফাইলে গবেষণা লিঙ্ক তৈরি করা যায় না।"
+  },
+  "Google_Search": {
+    "message": "Google অনুসন্ধান"
+  },
+  "NewsPapers": {
+    "message": "সংবাদপত্র"
+  },
+  "Books": {
+    "message": "বই"
+  },
+  "Genealogy": {
+    "message": "বংশতালিকা"
+  },
+  "Obituaries": {
+    "message": "মৃত্যু সংবাদ"
+  },
+  "Genealogies": {
+    "message": "বংশতালিকা"
+  },
+  "MessageBoard": {
+    "message": "বার্তা বোর্ড"
+  },
+  "Geni_Search": {
+    "message": "Geni অনুসন্ধান"
+  },
+  "Collections": {
+    "message": "সংগ্রহ"
+  },
+  "Records": {
+    "message": "নথি"
+  },
+  "Gravestones": {
+    "message": "সমাধিফলক"
+  },
+  "Publications": {
+    "message": "প্রকাশনা"
+  },
+  "Name_Search": {
+    "message": "নাম অনুসন্ধান"
+  },
+  "All_Collections": {
+    "message": "সব সংগ্রহ"
+  },
+  "Holocaust": {
+    "message": "হলোকাস্ট"
+  }
+}

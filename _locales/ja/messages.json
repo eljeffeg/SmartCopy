@@ -1,761 +1,1282 @@
 {
-    "appName": {
-        "message": "SmartCopy"
-    },
-    "appShortName": {
-        "message": "SmartCopy"
-    },
-    "appDesc": {
-        "message": "系譜データを Geni にコピーするためのツールです。"
-    },
-    "switchOn": {
-        "message": "オン"
-    },
-    "switchOff": {
-        "message": "オフ"
-    },
-    "consistencyCheck": {
-        "message": "整合性チェック"
-    },
-    "contains_incorrect_uppercase_lowercase_in_name": {
-        "message": "$person$ の $pronoun$ 名前で大文字/小文字の使い方が正しくありません（$lang$）。",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            },
-            "lang": {
-                "content": "$3"
-            }
-        }
-    },
-    "contains_incorrect_uppercase_lowercase_in_name_default": {
-        "message": "$person$ の $pronoun$ 名前で大文字/小文字の使い方が正しくありません。",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            }
-        }
-    },
-    "contains_patronym_in_first_name": {
-        "message": "$person$ の $pronoun$ 名に父称/母称が含まれています（$lang$）。",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            },
-            "lang": {
-                "content": "$3"
-            }
-        }
-    },
-    "contains_patronym_in_first_name_default": {
-        "message": "$person$ の $pronoun$ 名に父称/母称が含まれています。",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            }
-        }
-    },
-    "contains_non_patronym_in_middle_name": {
-        "message": "$person$ の $pronoun$ ミドルネームに父称/母称ではない内容が含まれています（$lang$）。",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            },
-            "lang": {
-                "content": "$3"
-            }
-        }
-    },
-    "contains_non_patronym_in_middle_name_default": {
-        "message": "$person$ の $pronoun$ ミドルネームに父称/母称ではない内容が含まれています。",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            }
-        }
-    },
-    "consistencyCheckLiving": {
-        "message": "存命"
-    },
-    "claimed": {
-        "message": "登録済み"
-    },
-    "fixCase": {
-        "message": "大文字/小文字を修正"
-    },
-    "fixed": {
-        "message": "修正済み"
-    },
-    "fixName": {
-        "message": "名前を修正"
-    },
-    "fixSpace": {
-        "message": "スペースを修正"
-    },
-    "fixSuffix": {
-        "message": "接尾辞を修正"
-    },
-    "fixTitle": {
-        "message": "称号を修正"
-    },
-    "noPermission": {
-        "message": "修正する権限がありません"
-    },
-    "makePublic": {
-        "message": "公開にする"
-    },
-    "numFamilyMembersBornBeforeYearAreSetAsPrivate": {
-        "message": "$count$ 人の家族が約 $year$ 年より前に生まれており、非公開に設定されています。",
-        "placeholders": {
-            "count": {
-                "content": "$1"
-            },
-            "year": {
-                "content": "$2"
-            }
-        }
-    },
-    "personWasBornBeforeYearAndIsSetAsPrivate": {
-        "message": "$person$ は約 $year$ 年より前に生まれており、非公開に設定されています。",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "year": {
-                "content": "$2"
-            }
-        }
-    },
-    "Research_this_Person": {
-        "message": "この人物を調査"
-    },
-    "All_Collections": {
-        "message": "すべてのコレクション"
-    },
-    "Collections": {
-        "message": "コレクション"
-    },
-    "Publications": {
-        "message": "出版物"
-    },
-    "Holocaust": {
-        "message": "ホロコースト"
-    },
-    "Name_Search": {
-        "message": "名前検索"
-    },
-    "Gravestones": {
-        "message": "墓石"
-    },
-    "Genealogies": {
-        "message": "系譜"
-    },
-    "Genealogy": {
-        "message": "系譜"
-    },
-    "Geni_Search": {
-        "message": "Geni 検索"
-    },
-    "Google_Search": {
-        "message": "Google 検索"
-    },
-    "Records": {
-        "message": "記録"
-    },
-    "Messageboard": {
-        "message": "掲示板"
-    },
-    "Newspapers": {
-        "message": "新聞"
-    },
-    "Books": {
-        "message": "書籍"
-    },
-    "Obituaries": {
-        "message": "訃報"
-    },
-    "Other_Resources": {
-        "message": "その他の資料"
-    },
-    "Unable_to_create_research_links_on_this_profile": {
-        "message": "このプロフィールに調査リンクを作成できません。"
-    },
-    "Loading___": {
-        "message": "読み込み中..."
-    },
-    "HistoryLink_unreachable_message": {
-        "message": "HistoryLink のログインサービスに接続できませんでした。インターネット接続を確認して、もう一度お試しください。"
-    },
-    "HistoryLink": {
-        "message": "HistoryLink ツール"
-    },
-    "Ancestor_Graph": {
-        "message": "祖先グラフ"
-    },
-    "Descendant_Graph": {
-        "message": "子孫グラフ"
-    },
-    "History_Search": {
-        "message": "履歴検索"
-    },
-    "Forest_Density_Calculator": {
-        "message": "密度計算機"
-    },
-    "Path_To_User": {
-        "message": "ユーザーへの経路"
-    },
-    "Configuration": {
-        "message": "設定"
-    },
-    "Copy_Preferences": {
-        "message": "コピー設定"
-    },
-    "Consistency_Checks": {
-        "message": "整合性チェック"
-    },
-    "Geni_Customization": {
-        "message": "Geni のカスタマイズ"
-    },
-    "Note_Dates_that_contain_Between_Before_and_After___": {
-        "message": "注: 「Between」「Before」「After」を含む日付は整合性チェックでは比較されません。「Circa」を含む日付は正確な日付として扱われます。"
-    },
-    "Run_consistency_checks_when_viewing_Geni_profiles": {
-        "message": "Geni プロフィールを表示するときに整合性チェックを実行します。"
-    },
-    "Age_difference_between_partners_is_significant": {
-        "message": "パートナー間の年齢差が大きい"
-    },
-    "Maiden_name_same_as_husbands_last_name": {
-        "message": "出生姓が夫の姓と同じ"
-    },
-    "Husband_and_wife_death_dates_the_same": {
-        "message": "夫と妻の死亡日が同じ"
-    },
-    "Husband_death_date_same_as_marriage_date": {
-        "message": "夫の死亡日が結婚日と同じ"
-    },
-    "Wife_death_date_same_as_marriage_date": {
-        "message": "妻の死亡日が結婚日と同じ"
-    },
-    "Born_after_marriage": {
-        "message": "結婚後に出生"
-    },
-    "Died_before_marriage": {
-        "message": "結婚前に死亡"
-    },
-    "Implausible_marriage_age_too_young": {
-        "message": "結婚年齢が不自然です: 若すぎます"
-    },
-    "Siblings_ages_too_close_together": {
-        "message": "兄弟姉妹の年齢差が小さすぎます"
-    },
-    "Born_before_parent_birth": {
-        "message": "親の出生前に出生"
-    },
-    "Born_after_parent_death": {
-        "message": "親の死亡後に出生"
-    },
-    "Death_before_baptism_date": {
-        "message": "洗礼日より前に死亡"
-    },
-    "Death_after_burial_date": {
-        "message": "埋葬日より後に死亡"
-    },
-    "Parent_too_young_for_childs_birth": {
-        "message": "子どもの出生時に親が若すぎます"
-    },
-    "Mother_too_old_for_childs_birth": {
-        "message": "子どもの出生時に母親が高齢すぎます"
-    },
-    "Born_before_parent_marriage": {
-        "message": "親の結婚前に出生"
-    },
-    "Excessive_Age": {
-        "message": "年齢が高すぎます"
-    },
-    "Born_after_death": {
-        "message": "死亡後に出生"
-    },
-    "Name_contains_double_space": {
-        "message": "名前に連続したスペースが含まれています"
-    },
-    "Name_contains_alias": {
-        "message": "名前に別名が含まれています"
-    },
-    "Name_contains_improper_use_of_uppercase_lowercase": {
-        "message": "名前で大文字/小文字が正しく使われていません"
-    },
-    "First_Name_ends_in_suffix_eg___": {
-        "message": "名が接尾辞で終わっています（例: 'i','ii','iii','iv','jr','sr'）"
-    },
-    "Salutation_or_relationship_in_title_eg___": {
-        "message": "称号欄に敬称または続柄が含まれています（例: 'Mr', 'Mrs'）"
-    },
-    "Salutation_or_relationship_in_suffix_eg___": {
-        "message": "接尾辞欄に敬称または続柄が含まれています（例: 'Mr', 'Mrs'）"
-    },
-    "Relationship_cycle_in_immediate_family": {
-        "message": "近親者内に続柄の循環があります"
-    },
-    "Check_date_formatting_for_inconsistent_values": {
-        "message": "日付形式に不整合な値がないか確認する"
-    },
-    "Check_for_pending_data_conflict_resolution": {
-        "message": "未解決のデータ競合がないか確認する"
-    },
-    "Self_check_profile_for_inconsistent_dates_and_values": {
-        "message": "プロフィール内の日付や値に不整合がないか自動確認します。"
-    },
-    "Check_name_fields_for_improper_values": {
-        "message": "名前欄に不正な値がないか確認する"
-    },
-    "Check_name_fields_for_living_profiles": {
-        "message": "存命者のプロフィールをクイック修正から除外する"
-    },
-    "Check_profile_for_pending_data_conflicts": {
-        "message": "プロフィールに保留中のデータ競合がないか確認する"
-    },
-    "Check_date_values_for_irregular_formatting": {
-        "message": "日付値の書式に異常がないか確認する"
-    },
-    "Check_when_location_is_missing_a_country": {
-        "message": "場所に国が指定されていない場合に確認する"
-    },
-    "Maximum_year_to_be_private": {
-        "message": "非公開にできる最も新しい年:"
-    },
-    "Maximum_age": {
-        "message": "最大年齢:"
-    },
-    "Check_the_dates_of_children_against_their_parents": {
-        "message": "子どもの日付を親の日付と照合します。"
-    },
-    "Check_child_is_born_after_parent_marriage": {
-        "message": "子どもが親の結婚後に生まれているか確認する"
-    },
-    "Age_the_parent_is_too_young_to_have_a_child": {
-        "message": "親が子どもを持つには若すぎると判定する年齢"
-    },
-    "Age_the_mother_is_too_old_to_have_a_child": {
-        "message": "母親が子どもを持つには高齢すぎると判定する年齢"
-    },
-    "Check_the_values_of_partner_spouses_against_each_other": {
-        "message": "パートナー/配偶者の値を相互に比較します。"
-    },
-    "Identify_possible_maiden_name_copy_issues": {
-        "message": "出生姓のコピーに関する可能性のある問題を特定する"
-    },
-    "Age_the_spouse_is_too_young_to_be_married": {
-        "message": "配偶者が結婚するには若すぎると判定する年齢"
-    },
-    "Maximum_age_difference_between_spouses": {
-        "message": "配偶者間の最大年齢差"
-    },
-    "Check_siblings_birth_are_over_": {
-        "message": "兄弟姉妹の出生間隔が "
-    },
-    "_months_apart_excl_twins": {
-        "message": " か月を超えているか確認する（双子を除く）。"
-    },
-    "Future_options_to_add_features_to_Geni": {
-        "message": "今後 Geni に追加できる機能のオプション。"
-    },
-    "This_profile_is_not_in_the_World_Family_Tree": {
-        "message": "このプロフィールは世界家系図に含まれていません。"
-    },
-    "Add_to_History": {
-        "message": "履歴に追加"
-    },
-    "Show_History": {
-        "message": "履歴を表示"
-    },
-    "Hide_History": {
-        "message": "履歴を非表示"
-    },
-    "Clear_History": {
-        "message": "履歴を消去"
-    },
-    "Notice___Please_Read": {
-        "message": "お知らせ - お読みください"
-    },
-    "SmartCopy_will_no_longer_do_geo_location_lookups___": {
-        "message": "Google のサービス費用のため、SmartCopy は今後、位置情報検索を自動的には行いません。残念なお知らせですが、Geni では最近、送信<i>後</i>に位置情報検索を行えるようになりました。場所フィールドから場所を送信すると、Geni が検索を行い、ウェブサイト上の位置情報フィールドを入力します。代わりに、設定でご自身の Google API キーを指定することもできます。また、地球儀アイコン $globe_icon$ をクリックして SmartCopy 内で位置情報を手動入力することも引き続き可能です。Geni の位置情報検索を無効にしたい場合は、SmartCopy の設定で変更できます。",
-        "placeholders": {
-            "globe_icon": {
-                "content": "$1"
-            }
-        }
-    },
-    "Close": {
-        "message": "閉じる"
-    },
-    "Display_Add_Biography_button_in_About": {
-        "message": "「概要」に「伝記を追加」ボタンを表示"
-    },
-    "Add_Biography": {
-        "message": "伝記を追加"
-    },
-    "Export_Profiles_button_on_Project_Actions": {
-        "message": "「プロジェクト操作」に「プロフィールをエクスポート」ボタンを表示"
-    },
-    "Export_Profiles": {
-        "message": "プロフィールをエクスポート"
-    },
-    "SmartCopy_does_not_currently_support_parsing": {
-        "message": "SmartCopy は現在、このページ / サイト / コレクションの解析に対応していません。"
-    },
-    "SmartCopy_is_having_difficulty_reading_the_page": {
-        "message": "SmartCopy がページを正常に読み取れません。ページを更新してみてください。"
-    },
-    "This_website_is_not_yet_supported_by_SmartCopy": {
-        "message": "このウェブサイトはまだ SmartCopy に対応していません。"
-    },
-    "Selection": {
-        "message": "選択"
-    },
-    "Simplify_form_by_hiding_unused_fields": {
-        "message": "未使用のフィールドを非表示にしてフォームを簡略化する"
-    },
-    "Enable_photo_checkbox_auto_selection": {
-        "message": "写真チェックボックスの自動選択を有効にする"
-    },
-    "Reminder_user_responsible": {
-        "message": "注意: 画像をコピーする際に必要となる<br>写真家からの許可を取得する責任は<br>ユーザーにあります。"
-    },
-    "Exclude_private_profile_auto_select": {
-        "message": "<private> プロフィールを自動選択から除外する"
-    },
-    "Est_burial_date_from_death_if_location": {
-        "message": "場所がある場合、死亡日から埋葬日を推定する"
-    },
-    "This_change_will_take_effect_at_next_use": {
-        "message": "この変更は次回使用時に有効になります。"
-    },
-    "Location": {
-        "message": "場所"
-    },
-    "Enable_Geolocation": {
-        "message": "位置情報を有効にする"
-    },
-    "API_Key": {
-        "message": "API キー"
-    },
-    "Location_fields_auto_select_one_select_all": {
-        "message": "場所フィールドでは、1つを選択するとすべて選択する"
-    },
-    "Naming": {
-        "message": "名前"
-    },
-    "Auto_populate_empty_birth_name_fields": {
-        "message": "空の出生名フィールドを自動入力する"
-    },
-    "Auto_fill_married_last_name": {
-        "message": "婚姻後の姓を自動入力する"
-    },
-    "Parse_for_middle_names_automatically": {
-        "message": "ミドルネームを自動認識する"
-    },
-    "Auto_adjust_the_names_for_mixed_case": {
-        "message": "名前の大文字/小文字を自動調整する"
-    },
-    "Force_compound_lastname_to_lowercase": {
-        "message": "複合姓を強制的に小文字にする"
-    },
-    "Default_children_to_likely_Geni_parent": {
-        "message": "子どもを最も可能性の高い Geni の親にデフォルトで関連付ける"
-    },
-    "Default_deceased_profiles_to_public": {
-        "message": "死亡者のプロフィールをデフォルトで公開にする"
-    },
-    "Add_reference_to_Geni_s_About_section": {
-        "message": "Geni の「概要」セクションに出典を追加する"
-    },
-    "Display_the_Geni_side_data_by_default": {
-        "message": "Geni 側のデータをデフォルトで表示する"
-    },
-    "Please_select_one_of_the_Matches": {
-        "message": "この結果ページから一致する項目を1つ選択してください。"
-    },
-    "_year_age_difference_between_": {
-        "message": " 歳の年齢差: "
-    },
-    "Birth_Surname_of_": {
-        "message": "出生姓: "
-    },
-    "_is_the_same_as_the_last_name_of_": {
-        "message": " は次の人物の姓と同じです: "
-    },
-    "Death_date_of_": {
-        "message": "死亡日: "
-    },
-    "_is_the_same_as_the_death_date_of_": {
-        "message": " は次の人物の死亡日と同じです: "
-    },
-    "_is_the_same_as_": {
-        "message": " は次と同じです: "
-    },
-    "_marriage_date": {
-        "message": " 結婚日"
-    },
-    "_born_after_": {
-        "message": " より後に出生 "
-    },
-    "_died_before_": {
-        "message": " より前に死亡 "
-    },
-    "_years_old_for_": {
-        "message": " 歳: "
-    },
-    "_marriage": {
-        "message": " 結婚"
-    },
-    "Birth_date_of_": {
-        "message": "出生日: "
-    },
-    "_and_": {
-        "message": " と "
-    },
-    "_are_within_": {
-        "message": " の差は "
-    },
-    "_months": {
-        "message": " か月以内"
-    },
-    "_born_before_the_birth_of_": {
-        "message": " は次の人物の出生前に出生: "
-    },
-    "death": {
-        "message": "死亡"
-    },
-    "_born_after_the_death_of_": {
-        "message": " は次の人物の死亡後に出生: "
-    },
-    "_is_under_": {
-        "message": " は未満 "
-    },
-    "_years_old_for_the_birth_of_": {
-        "message": " 歳、次の人物の出生時: "
-    },
-    "_is_over_": {
-        "message": " は超過 "
-    },
-    "_born_before_the_marriage_of_": {
-        "message": " は次の人物の結婚前に出生: "
-    },
-    "_parents_": {
-        "message": " 親 "
-    },
-    "_has_pending_": {
-        "message": " に保留中の "
-    },
-    "data_conflicts": {
-        "message": "データ競合"
-    },
-    "The_age_of_": {
-        "message": "年齢: "
-    },
-    "_exceeds_": {
-        "message": " が次を超えています: "
-    },
-    "_years": {
-        "message": " 歳"
-    },
-    "_is_after_": {
-        "message": " は次より後です: "
-    },
-    "_death_date": {
-        "message": " 死亡日"
-    },
-    "Baptism_date_of_": {
-        "message": "洗礼日: "
-    },
-    "_is_before_": {
-        "message": " は次より前です: "
-    },
-    "_birth_date": {
-        "message": " 出生日"
-    },
-    "_burial_date": {
-        "message": " 埋葬日"
-    },
-    "_contains_a_double_space_in_": {
-        "message": " の次のフィールドに連続したスペースがあります: "
-    },
-    "first_name": {
-        "message": "名"
-    },
-    "_contains_a_double_or_trailing_space_in_": {
-        "message": " の次のフィールドに連続したスペースまたは末尾のスペースがあります: "
-    },
-    "_names": {
-        "message": " 名前"
-    },
-    "_contains_an_alias_in_": {
-        "message": " の次のフィールドに別名が含まれています: "
-    },
-    "_appears_to_contain_a_suffix_in_": {
-        "message": " の次のフィールドに接尾辞が含まれているようです: "
-    },
-    "Move_Suffix": {
-        "message": "接尾辞を移動"
-    },
-    "_contains_improper_use_of_salutation_in_": {
-        "message": " の次のフィールドで敬称が不適切に使われています: "
-    },
-    "_title": {
-        "message": " 称号"
-    },
-    "Remove_salutation": {
-        "message": "敬称を削除"
-    },
-    "_contains_improper_use_of_relationship_in_": {
-        "message": " の次のフィールドで続柄が不適切に使われています: "
-    },
-    "_suffix": {
-        "message": " 接尾辞"
-    },
-    "Remove_relationship": {
-        "message": "続柄を削除"
-    },
-    "_contains_improper_use_of_a_numbering_scheme_in_": {
-        "message": " の次のフィールドで番号付けが不適切に使われています: "
-    },
-    "Remove_numeric": {
-        "message": "数字を削除"
-    },
-    "_is_in_a_relationship_cycle_within_the_immediate_family": {
-        "message": " は近親者内の続柄の循環に含まれています"
-    },
-    "_contains_an_invalid_": {
-        "message": " に無効な "
-    },
-    "_date_month_greater_than_12": {
-        "message": " 日付があります。月が 12 を超えています。"
-    },
-    "_date_day_greater_than_31": {
-        "message": " 日付があります。日が 31 を超えています。"
-    },
-    "_date": {
-        "message": " 日付"
-    },
-    "_contains_an_incomplete_": {
-        "message": " に不完全な "
-    },
-    "_date_missing_month": {
-        "message": " 日付があります。月がありません。"
-    },
-    "_date_missing_year": {
-        "message": " 日付があります。年がありません。"
-    },
-    "_contains_a_": {
-        "message": " に "
-    },
-    "_location_without_a_country": {
-        "message": " 国が指定されていない場所"
-    },
-    "his": {
-        "message": "その人の"
-    },
-    "her": {
-        "message": "その人の"
-    },
-    "their": {
-        "message": "その人たちの"
-    },
-    "mother": {
-        "message": "母"
-    },
-    "father": {
-        "message": "父"
-    },
-    "parent": {
-        "message": "親"
-    },
-    "brother": {
-        "message": "兄弟"
-    },
-    "sibling": {
-        "message": "兄弟姉妹"
-    },
-    "wife": {
-        "message": "妻"
-    },
-    "husband": {
-        "message": "夫"
-    },
-    "partner": {
-        "message": "パートナー"
-    },
-    "Enable_Google_Geocoding": {
-        "message": "Google ジオコーディングを有効にする"
-    },
-    "Parse_locations_with_FamilySearch_Places": {
-        "message": "FamilySearch Places で場所を解析する（実験的機能）"
-    },
-    "Use_current_location_name_for_burial": {
-        "message": "埋葬地に現在の地名を使用する（歴史的地名の代わりに）"
-    },
-    "Move_cemetery_info_from_death_to_burial_location": {
-        "message": "死亡地から埋葬地へ墓地情報を移動する"
-    },
-    "Family_Data": {
-        "message": "家族データ"
-    },
-    "Deep_Research_for_full_details_takes_longer": {
-        "message": "詳細情報のための徹底調査（時間がかかります）"
-    },
-    "Skip_Deep_Research_for_this_run": {
-        "message": "徹底調査をスキップ"
-    },
-    "Deep_Research_skipped_for_this_run": {
-        "message": "残りの検索をスキップしています..."
-    },
-    "Estimate_birth_years": {
-        "message": "出生/結婚/死亡/埋葬年を推定する"
-    },
-    "Average_generational_gap_years": {
-        "message": "平均世代間隔（年）："
-    },
-    "Average_spousal_age_gap_years": {
-        "message": "配偶者間の平均年齢差（年）："
-    },
-    "Show_birth_death_years_in_dropdowns": {
-        "message": "ドロップダウンに生没年を表示する"
-    },
-    "Male": {
-        "message": "男性"
-    },
-    "Female": {
-        "message": "女性"
-    },
-    "Unknown": {
-        "message": "不明"
-    },
-    "Living": {
-        "message": "存命"
-    },
-    "Deceased": {
-        "message": "死亡"
-    },
-    "Fix_All_Case_Issues": {
-        "message": "すべて修正"
+  "File0": {
+    "message": "====================manifest.json & background.js===JA=v4.18.1===================================="
+  },
+  "appName": {
+    "message": "SmartCopy"
+  },
+  "appShortName": {
+    "message": "SmartCopy"
+  },
+  "appDesc": {
+    "message": "系譜データを Geni にコピーするためのツールです。"
+  },
+  "SC_Experimental": {
+    "message": "SmartCopy - サイトの実験的サポート、結果を再確認してください"
+  },
+  "SC_Supported": {
+    "message": "SmartCopy - サポート対象サイト"
+  },
+  "File1": {
+    "message": "====================buildform.js========================================"
+  },
+  "Determining_Locations": {
+    "message": "場所を特定しています"
+  },
+  "Title": {
+    "message": "称号"
+  },
+  "FFirst_Name": {
+    "message": "名"
+  },
+  "Middle_Name": {
+    "message": "ミドルネーム"
+  },
+  "Last_Name": {
+    "message": "姓"
+  },
+  "Birth_Name": {
+    "message": "出生名"
+  },
+  "suffix": {
+    "message": "接尾辞"
+  },
+  "Display_Name": {
+    "message": "表示名"
+  },
+  "Also_Known_As": {
+    "message": "別名"
+  },
+  "Gender": {
+    "message": "性別"
+  },
+  "Male": {
+    "message": "男性"
+  },
+  "Female": {
+    "message": "女性"
+  },
+  "Unknown": {
+    "message": "不明"
+  },
+  "Deceased": {
+    "message": "死亡"
+  },
+  "Living": {
+    "message": "存命"
+  },
+  "Vital": {
+    "message": "重要"
+  },
+  "LLiving": {
+    "message": "存命"
+  },
+  "Privacy": {
+    "message": "プライバシー"
+  },
+  "City": {
+    "message": "市"
+  },
+  "County": {
+    "message": "郡"
+  },
+  "State": {
+    "message": "州/地域"
+  },
+  "Country": {
+    "message": "国"
+  },
+  "Latitude": {
+    "message": "緯度:"
+  },
+  "Longitude": {
+    "message": "経度:"
+  },
+  "Birth": {
+    "message": "出生"
+  },
+  "Death": {
+    "message": "死亡"
+  },
+  "Alias": {
+    "message": "別名"
+  },
+  "names": {
+    "message": "名前"
+  },
+  "living_status": {
+    "message": "存命状況"
+  },
+  "Birth_Date": {
+    "message": "出生日:"
+  },
+  "Baptism_Date": {
+    "message": "洗礼日:"
+  },
+  "Death_Date": {
+    "message": "死亡日:"
+  },
+  "Burial_Date": {
+    "message": "埋葬日:"
+  },
+  "Marriage_Date": {
+    "message": "結婚日:"
+  },
+  "Divorce_Date": {
+    "message": "離婚日:"
+  },
+  "Birth_Location": {
+    "message": "出生地:"
+  },
+  "Baptism_Location": {
+    "message": "洗礼地:"
+  },
+  "Death_Location": {
+    "message": "死亡地:"
+  },
+  "Burial_Location": {
+    "message": "埋葬地:"
+  },
+  "Marriage_Location": {
+    "message": "結婚地:"
+  },
+  "Divorce_Location": {
+    "message": "離婚地:"
+  },
+  "Death_Cause": {
+    "message": "死因:"
+  },
+  "Hiding_Unused_Fields": {
+    "message": " ▾ 未使用のフィールドを非表示"
+  },
+  "Showing_All_Fields": {
+    "message": " ▸ すべてのフィールドを表示"
+  },
+  "About": {
+    "message": "概要"
+  },
+  "Location_lookup_may_be_incorrect": {
+    "message": "場所の検索結果が正しくない可能性があります。"
+  },
+  "Location_lookup_failed": {
+    "message": "場所の検索に失敗しました。"
+  },
+  "Toggle_Geolocation": {
+    "message": "位置情報を切り替え"
+  },
+  "Edit_Location": {
+    "message": "場所を編集"
+  },
+  "Copy_Coordinates": {
+    "message": "座標をコピー"
+  },
+  "Disabled": {
+    "message": "無効"
+  },
+  "Profile_Update_Disabled": {
+    "message": "プロフィール更新が無効です: 1600年以前または1000年以前（キュレーター）"
+  },
+  "Pre_1600": {
+    "message": "1600年以前 - 無効"
+  },
+  "Half_sibling": {
+    "message": "異父/異母兄弟姉妹"
+  },
+  "Ambiguous_Date": {
+    "message": "曖昧な日付"
+  },
+  "Action": {
+    "message": "操作:"
+  },
+  "This_profile_is_locked": {
+    "message": "このプロフィールはロックされています - 編集権限がないため、すべてのフィールドが無効です"
+  },
+  "Place": {
+    "message": "場所"
+  },
+  "Update_location_resubmit_to_FamilySearch": {
+    "message": "場所や年を更新して、FamilySearch の歴史的な場所検索に再送信してください。"
+  },
+  "Update_location_resubmit_to_Google": {
+    "message": "場所を更新して、位置情報のために Google に再送信してください。"
+  },
+  "PParent": {
+    "message": "親"
+  },
+  "SSibling": {
+    "message": "兄弟姉妹"
+  },
+  "Spouse": {
+    "message": "配偶者"
+  },
+  "Child": {
+    "message": "子ども"
+  },
+  "FFather": {
+    "message": "父"
+  },
+  "BBrother": {
+    "message": "兄弟"
+  },
+  "HHusband": {
+    "message": "夫"
+  },
+  "Son": {
+    "message": "息子"
+  },
+  "MMother": {
+    "message": "母"
+  },
+  "Sister": {
+    "message": "姉妹"
+  },
+  "WWife": {
+    "message": "妻"
+  },
+  "Daughter": {
+    "message": "娘"
+  },
+  "Update": {
+    "message": "更新"
+  },
+  "Add": {
+    "message": "追加"
+  },
+  "Add_Profile": {
+    "message": "プロフィールを追加"
+  },
+  "Public": {
+    "message": "公開"
+  },
+  "Private": {
+    "message": "非公開"
+  },
+  "File2": {
+    "message": "====================content.js========================================"
+  },
+  "Add_Biography": {
+    "message": "伝記を追加"
+  },
+  "Actions": {
+    "message": "操作"
+  },
+  "Export_Profiles": {
+    "message": "プロフィールをエクスポート"
+  },
+  "numFamilyMembersBornBeforeYearAreSetAsPrivate": {
+    "message": "$count$ 人の家族が約 $year$ 年より前に生まれており、非公開に設定されています。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "year": {
+        "content": "$2"
+      }
     }
+  },
+  "makePublic": {
+    "message": "公開にする"
+  },
+  "personWasBornBeforeYearAndIsSetAsPrivate": {
+    "message": "$person$ は約 $year$ 年より前に生まれており、非公開に設定されています。",
+    "placeholders": {
+      "person": {
+        "content": "$1"
+      },
+      "year": {
+        "content": "$2"
+      }
+    }
+  },
+  "More_than_": {
+    "message": "以上: "
+  },
+  "_year_age_difference_between_": {
+    "message": " 歳の年齢差: "
+  },
+  "_and_": {
+    "message": " と "
+  },
+  "Birth_Surname_of_": {
+    "message": "出生姓: "
+  },
+  "_is_the_same_as_the_last_name_of_": {
+    "message": " は次の人物の姓と同じです: "
+  },
+  "Death_date_of_": {
+    "message": "死亡日: "
+  },
+  "_is_the_same_as_the_death_date_of_": {
+    "message": " は次の人物の死亡日と同じです: "
+  },
+  "_is_the_same_as_": {
+    "message": " は次と同じです: "
+  },
+  "_marriage_date": {
+    "message": " 結婚日"
+  },
+  "_born_after_": {
+    "message": " より後に出生 "
+  },
+  "_died_before_": {
+    "message": " より前に死亡 "
+  },
+  "_is_under_": {
+    "message": " は未満 "
+  },
+  "_years_old_for_": {
+    "message": " 歳: "
+  },
+  "_marriage": {
+    "message": " 結婚"
+  },
+  "Birth_date_of_": {
+    "message": "出生日: "
+  },
+  "_are_within_": {
+    "message": " の差は "
+  },
+  "_months": {
+    "message": " か月以内"
+  },
+  "_born_before_the_birth_of_": {
+    "message": " は次の人物の出生前に出生: "
+  },
+  "_born_after_the_death_of_": {
+    "message": " は次の人物の死亡後に出生: "
+  },
+  "_years_old_for_the_birth_of_": {
+    "message": " 歳、次の人物の出生時: "
+  },
+  "_is_over_": {
+    "message": " は超過 "
+  },
+  "_born_before_the_marriage_of_": {
+    "message": " は次の人物の結婚前に出生: "
+  },
+  "_parents_": {
+    "message": " 親 "
+  },
+  "_has_pending_": {
+    "message": " に保留中の "
+  },
+  "data_conflicts": {
+    "message": "データ競合"
+  },
+  "The_age_of_": {
+    "message": "年齢: "
+  },
+  "_exceeds_": {
+    "message": " が次を超えています: "
+  },
+  "_years": {
+    "message": " 歳"
+  },
+  "_is_after_": {
+    "message": " は次より後です: "
+  },
+  "_death_date": {
+    "message": " 死亡日"
+  },
+  "Baptism_date_of_": {
+    "message": "洗礼日: "
+  },
+  "_is_before_": {
+    "message": " は次より前です: "
+  },
+  "_birth_date": {
+    "message": " 出生日"
+  },
+  "_burial_date": {
+    "message": " 埋葬日"
+  },
+  "_contains_a_double_space_in_": {
+    "message": " の次のフィールドに連続したスペースがあります: "
+  },
+  "fixSpace": {
+    "message": "スペースを修正"
+  },
+  "noPermission": {
+    "message": "修正する権限がありません"
+  },
+  "_contains_a_double_or_trailing_space_in_": {
+    "message": " の次のフィールドに連続したスペースまたは末尾のスペースがあります: "
+  },
+  "_names": {
+    "message": " 名前"
+  },
+  "_contains_an_alias_in_": {
+    "message": " の次のフィールドに別名が含まれています: "
+  },
+  "first_name": {
+    "message": "名"
+  },
+  "contains_incorrect_uppercase_lowercase_in_name_default": {
+    "message": "$person$ の $pronoun$ 名前で大文字/小文字の使い方が正しくありません。",
+    "placeholders": {
+      "person": {
+        "content": "$1"
+      },
+      "pronoun": {
+        "content": "$2"
+      }
+    }
+  },
+  "fixCase": {
+    "message": "大文字/小文字を修正"
+  },
+  "_appears_to_contain_a_suffix_in_": {
+    "message": " の次のフィールドに接尾辞が含まれているようです: "
+  },
+  "_first_name": {
+    "message": " 名"
+  },
+  "fixSuffix": {
+    "message": "接尾辞を修正"
+  },
+  "contains_improper_use_of_salutation_in_": {
+    "message": "の次のフィールドで敬称が不適切に使われています:"
+  },
+  "_title": {
+    "message": " 称号"
+  },
+  "fixTitle": {
+    "message": "称号を修正"
+  },
+  "_contains_improper_use_of_relationship_in_": {
+    "message": " の次のフィールドで続柄が不適切に使われています: "
+  },
+  "_contains_improper_use_of_a_numbering_scheme_in_": {
+    "message": " の次のフィールドで番号付けが不適切に使われています: "
+  },
+  "_birth_surname": {
+    "message": " 出生姓"
+  },
+  "fixName": {
+    "message": "名前を修正"
+  },
+  "_contains_improper_use_of_salutation_in_": {
+    "message": " の次のフィールドで敬称が不適切に使われています: "
+  },
+  "_suffix": {
+    "message": " 接尾辞"
+  },
+  "claimed": {
+    "message": "登録済み"
+  },
+  "consistencyCheckLiving": {
+    "message": "存命"
+  },
+  "_is_in_a_relationship_cycle_within_the_immediate_family": {
+    "message": " は近親者内の続柄の循環に含まれています"
+  },
+  "_contains_an_invalid_": {
+    "message": " に無効な "
+  },
+  "_date_month_greater_than_12": {
+    "message": " 日付があります。月が 12 を超えています。"
+  },
+  "_date_day_greater_than_31": {
+    "message": " 日付があります。日が 31 を超えています。"
+  },
+  "_date": {
+    "message": " 日付"
+  },
+  "_contains_an_incomplete_": {
+    "message": " に不完全な "
+  },
+  "_date_missing_month": {
+    "message": " 日付があります。月がありません。"
+  },
+  "_date_missing_year": {
+    "message": " 日付があります。年がありません。"
+  },
+  "_contains_a_": {
+    "message": " に "
+  },
+  "_location_without_a_country": {
+    "message": " 国が指定されていない場所"
+  },
+  "Fix_All_Case_Issues": {
+    "message": "すべて修正"
+  },
+  "consistencyCheck": {
+    "message": "整合性チェック"
+  },
+  "fixed": {
+    "message": "修正済み"
+  },
+  "her": {
+    "message": "その人の"
+  },
+  "his": {
+    "message": "その人の"
+  },
+  "their": {
+    "message": "その人たちの"
+  },
+  "mother": {
+    "message": "母"
+  },
+  "father": {
+    "message": "父"
+  },
+  "parent": {
+    "message": "親"
+  },
+  "sister": {
+    "message": "姉妹"
+  },
+  "brother": {
+    "message": "兄弟"
+  },
+  "sibling": {
+    "message": "兄弟姉妹"
+  },
+  "partner": {
+    "message": "パートナー"
+  },
+  "wife": {
+    "message": "妻"
+  },
+  "husband": {
+    "message": "夫"
+  },
+  "File3": {
+    "message": "====================popup.html========================================"
+  },
+  "Discussion": {
+    "message": "ディスカッション"
+  },
+  "Information": {
+    "message": "情報"
+  },
+  "Leaderboard": {
+    "message": "リーダーボード"
+  },
+  "HistoryLink": {
+    "message": "HistoryLink ツール"
+  },
+  "Forest_Density_Calculator": {
+    "message": "密度計算機"
+  },
+  "History_Search": {
+    "message": "履歴検索"
+  },
+  "Ancestor_Graph": {
+    "message": "祖先グラフ"
+  },
+  "Descendant_Graph": {
+    "message": "子孫グラフ"
+  },
+  "Path_To_User": {
+    "message": "ユーザーへの経路"
+  },
+  "Configuration": {
+    "message": "設定"
+  },
+  "Copy_Preferences": {
+    "message": "コピー設定"
+  },
+  "Consistency_Checks": {
+    "message": "整合性チェック"
+  },
+  "Geni_Customization": {
+    "message": "Geni のカスタマイズ"
+  },
+  "Selection": {
+    "message": "選択"
+  },
+  "Simplify_form_by_hiding_unused_fields": {
+    "message": "未使用のフィールドを非表示にしてフォームを簡略化する"
+  },
+  "Enable_photo_checkbox_auto_selection": {
+    "message": "写真チェックボックスの自動選択を有効にする"
+  },
+  "Reminder_user_responsible": {
+    "message": "注意: 画像をコピーする際に必要となる<br>写真家からの許可を取得する責任は<br>ユーザーにあります。"
+  },
+  "Exclude_private_profile_auto_select": {
+    "message": "<private> プロフィールを自動選択から除外する"
+  },
+  "Est_burial_date_from_death_if_location": {
+    "message": "場所がある場合、死亡日から埋葬日を推定する"
+  },
+  "This_change_will_take_effect_at_next_use": {
+    "message": "この変更は次回使用時に有効になります。"
+  },
+  "Location": {
+    "message": "場所"
+  },
+  "Enable_Google_Geocoding": {
+    "message": "Google ジオコーディングを有効にする"
+  },
+  "API_key": {
+    "message": "API キー"
+  },
+  "Save": {
+    "message": "保存"
+  },
+  "Location_edit_Title": {
+    "message": "オフ（デフォルト）：場所の編集では、実際に値が解決されたフィールドのみが事前に選択され、Geni のより豊富な既存データが保護されます。オン：すべてのフィールドが事前に選択され、空で解決されたフィールドも含まれるため、修正は常に古い以前の値もクリアします。"
+  },
+  "Location_edit_pre_selects_all_fields": {
+    "message": "場所の編集ですべてのフィールドを事前に選択する"
+  },
+  "Parse_locations_Title": {
+    "message": "実験的：サポート保証のない未認証の FamilySearch ベータエンドポイントを使用します - 予告なく変更または動作を停止する可能性があります。"
+  },
+  "Parse_locations_with_FamilySearch_Places": {
+    "message": "FamilySearch Places で場所を解析する（実験的機能）"
+  },
+  "Burial_locations_Title": {
+    "message": "埋葬地は通常、死亡時の歴史的な名前ではなく、現在使用されている地名で記録されます - 実際に墓を訪れる場合に便利です。FamilySearch の埋葬地検索にのみ影響し、元の埋葬日と推定埋葬日は影響を受けません。"
+  },
+  "Use_current_location_name_for_burial": {
+    "message": "埋葬地に現在の地名を使用する（歴史的地名の代わりに）"
+  },
+  "Move_cemetery_Title": {
+    "message": "一部の記録では、墓地が別の埋葬地ではなく死亡地の一部として記載されています。これをオンにすると、死亡地の先頭で見つかった墓地の名前が自動的に埋葬地に移動されます。"
+  },
+  "Move_cemetery_info_from_death_to_burial_location": {
+    "message": "死亡地から埋葬地へ墓地情報を移動する"
+  },
+  "Naming": {
+    "message": "名前"
+  },
+  "Auto_populate_empty_birth_name_fields": {
+    "message": "空の出生名フィールドを自動入力する"
+  },
+  "Auto_fill_married_last_name": {
+    "message": "婚姻後の姓を自動入力する"
+  },
+  "Parse_for_middle_names_automatically": {
+    "message": "ミドルネームを自動認識する"
+  },
+  "Auto_adjust_the_names_for_mixed_case": {
+    "message": "名前の大文字/小文字を自動調整する"
+  },
+  "Force_compound_lastname_to_lowercase": {
+    "message": "複合姓を強制的に小文字にする"
+  },
+  "Default_children_to_likely_Geni_parent": {
+    "message": "子どもを最も可能性の高い Geni の親にデフォルトで関連付ける"
+  },
+  "Default_deceased_profiles_to_public": {
+    "message": "死亡者のプロフィールをデフォルトで公開にする"
+  },
+  "Add_reference_to_Geni_s_About_section": {
+    "message": "Geni の「概要」セクションに出典を追加する"
+  },
+  "Display_the_Geni_side_data_by_default": {
+    "message": "Geni 側のデータをデフォルトで表示する"
+  },
+  "Family_Data": {
+    "message": "家族データ"
+  },
+  "Deep_Research_for_full_details_takes_longer": {
+    "message": "詳細情報のための徹底調査（時間がかかります）"
+  },
+  "Estimate_birth_years": {
+    "message": "出生/結婚/死亡/埋葬年を推定する"
+  },
+  "Average_generational_gap_years": {
+    "message": "平均世代間隔（年）："
+  },
+  "Average_spousal_age_gap_years": {
+    "message": "配偶者間の平均年齢差（年）："
+  },
+  "Show_birth_death_years_in_dropdowns": {
+    "message": "ドロップダウンに生没年を表示する"
+  },
+  "Note_Dates_that_contain_Between_Before_and_After___": {
+    "message": "注: 「Between」「Before」「After」を含む日付は整合性チェックでは比較されません。「Circa」を含む日付は正確な日付として扱われます。"
+  },
+  "Run_consistency_checks_when_viewing_Geni_profiles": {
+    "message": "Geni プロフィールを表示するときに整合性チェックを実行します。"
+  },
+  "Consistency_Check_Information": {
+    "message": "整合性チェックの情報"
+  },
+  "Age_difference_between_partners_is_significant": {
+    "message": "パートナー間の年齢差が大きい"
+  },
+  "Maiden_name_same_as_husbands_last_name": {
+    "message": "出生姓が夫の姓と同じ"
+  },
+  "Husband_and_wife_death_dates_the_same": {
+    "message": "夫と妻の死亡日が同じ"
+  },
+  "Husband_death_date_same_as_marriage_date": {
+    "message": "夫の死亡日が結婚日と同じ"
+  },
+  "Wife_death_date_same_as_marriage_date": {
+    "message": "妻の死亡日が結婚日と同じ"
+  },
+  "Born_after_marriage": {
+    "message": "結婚後に出生"
+  },
+  "Died_before_marriage": {
+    "message": "結婚前に死亡"
+  },
+  "Implausible_marriage_age_too_young": {
+    "message": "結婚年齢が不自然です: 若すぎます"
+  },
+  "Siblings_ages_too_close_together": {
+    "message": "兄弟姉妹の年齢差が小さすぎます"
+  },
+  "Born_before_parent_birth": {
+    "message": "親の出生前に出生"
+  },
+  "Born_after_parent_death": {
+    "message": "親の死亡後に出生"
+  },
+  "Death_before_baptism_date": {
+    "message": "洗礼日より前に死亡"
+  },
+  "Death_after_burial_date": {
+    "message": "埋葬日より後に死亡"
+  },
+  "Parent_too_young_for_childs_birth": {
+    "message": "子どもの出生時に親が若すぎます"
+  },
+  "Mother_too_old_for_childs_birth": {
+    "message": "子どもの出生時に母親が高齢すぎます"
+  },
+  "Born_before_parent_marriage": {
+    "message": "親の結婚前に出生"
+  },
+  "Excessive_Age": {
+    "message": "年齢が高すぎます"
+  },
+  "Born_after_death": {
+    "message": "死亡後に出生"
+  },
+  "Name_contains_double_space": {
+    "message": "名前に連続したスペースが含まれています"
+  },
+  "Name_contains_alias": {
+    "message": "名前に別名が含まれています"
+  },
+  "Name_contains_improper_use_of_uppercase_lowercase": {
+    "message": "名前で大文字/小文字が正しく使われていません"
+  },
+  "First_Name_ends_in_suffix_eg___": {
+    "message": "名が接尾辞で終わっています（例: 'i','ii','iii','iv','jr','sr'）"
+  },
+  "Salutation_or_relationship_in_title_eg___": {
+    "message": "称号欄に敬称または続柄が含まれています（例: 'Mr', 'Mrs'）"
+  },
+  "Salutation_or_relationship_in_suffix_eg___": {
+    "message": "接尾辞欄に敬称または続柄が含まれています（例: 'Mr', 'Mrs'）"
+  },
+  "Relationship_cycle_in_immediate_family": {
+    "message": "近親者内に続柄の循環があります"
+  },
+  "Check_date_formatting_for_inconsistent_values": {
+    "message": "日付形式に不整合な値がないか確認する"
+  },
+  "Check_for_pending_data_conflict_resolution": {
+    "message": "未解決のデータ競合がないか確認する"
+  },
+  "Self_check_profile_for_inconsistent_dates_and_values": {
+    "message": "プロフィール内の日付や値に不整合がないか自動確認します。"
+  },
+  "Check_name_fields_for_improper_values": {
+    "message": "名前欄に不正な値がないか確認する"
+  },
+  "Check_name_fields_for_living_profiles": {
+    "message": "存命者のプロフィールをクイック修正から除外する"
+  },
+  "Check_profile_for_pending_data_conflicts": {
+    "message": "プロフィールに保留中のデータ競合がないか確認する"
+  },
+  "Check_date_values_for_irregular_formatting": {
+    "message": "日付値の書式に異常がないか確認する"
+  },
+  "Check_when_location_is_missing_a_country": {
+    "message": "場所に国が指定されていない場合に確認する"
+  },
+  "Maximum_year_to_be_private": {
+    "message": "非公開にできる最も新しい年:"
+  },
+  "Maximum_age": {
+    "message": "最大年齢:"
+  },
+  "Check_the_dates_of_children_against_their_parents": {
+    "message": "子どもの日付を親の日付と照合します。"
+  },
+  "Check_child_is_born_after_parent_marriage": {
+    "message": "子どもが親の結婚後に生まれているか確認する"
+  },
+  "Age_the_parent_is_too_young_to_have_a_child": {
+    "message": "親が子どもを持つには若すぎると判定する年齢"
+  },
+  "Age_the_mother_is_too_old_to_have_a_child": {
+    "message": "母親が子どもを持つには高齢すぎると判定する年齢"
+  },
+  "Check_the_values_of_partner_spouses_against_each_other": {
+    "message": "パートナー/配偶者の値を相互に比較します。"
+  },
+  "Identify_possible_maiden_name_copy_issues": {
+    "message": "出生姓のコピーに関する可能性のある問題を特定する"
+  },
+  "Age_the_spouse_is_too_young_to_be_married": {
+    "message": "配偶者が結婚するには若すぎると判定する年齢"
+  },
+  "Maximum_age_difference_between_spouses": {
+    "message": "配偶者間の最大年齢差"
+  },
+  "Check_siblings_birth_are_over_": {
+    "message": "兄弟姉妹の出生間隔が "
+  },
+  "_months_apart_excl_twins": {
+    "message": " か月を超えているか確認する（双子を除く）。"
+  },
+  "Display_Add_Biography_button_in_About": {
+    "message": "「概要」に「伝記を追加」ボタンを表示"
+  },
+  "Requires_a_page_refresh_to_take_effect": {
+    "message": "有効にするにはページの更新が必要です"
+  },
+  "Export_Profiles_button_on_Project_Actions": {
+    "message": "「プロジェクト操作」に「プロフィールをエクスポート」ボタンを表示"
+  },
+  "Developed_by": {
+    "message": "開発者"
+  },
+  "Special_Thanks": {
+    "message": "特別な感謝:"
+  },
+  "Design": {
+    "message": "デザイン"
+  },
+  "Testing": {
+    "message": "テスト"
+  },
+  "Documentation": {
+    "message": "ドキュメント"
+  },
+  "Support": {
+    "message": "サポート"
+  },
+  "Infrastructure": {
+    "message": "インフラストラクチャ"
+  },
+  "Geni_Curator": {
+    "message": "Geni キュレーター"
+  },
+  "Programming": {
+    "message": "プログラミング"
+  },
+  "Disclaimer": {
+    "message": "免責事項:"
+  },
+  "Disclaimer_text1": {
+    "message": "お客様は本ソフトウェアを違法な目的で使用してはならず、特に著作権を侵害する、名誉毀損的、わいせつ、虐待的、不適切、または個人のプライバシーを侵害する、あるいはその他の方法でサービスの利用規約に違反するコンテンツを Geni にコピー/投稿しないことに同意するものとします。"
+  },
+  "Disclaimer_text2": {
+    "message": "系譜コンテンツをコピーする際、伝記や画像などの作品の作成者から必要な許可を取得する責任はお客様にあります。本ソフトウェアは「現状のまま」の基準で配布され、明示的または黙示的を問わず、いかなる種類の保証、条件、責任も負いません。"
+  },
+  "Disclaimer_text3": {
+    "message": "本ソフトウェアは Geni API を使用していますが、Geni, Inc. によって運営または後援されているものではありません。"
+  },
+  "Help": {
+    "message": "ヘルプ"
+  },
+  "Privacy_Policy": {
+    "message": "プライバシーポリシー"
+  },
+  "Logout": {
+    "message": "ログアウト"
+  },
+  "Set": {
+    "message": "設定"
+  },
+  "Submit": {
+    "message": "送信"
+  },
+  "Location_Update": {
+    "message": "場所の更新"
+  },
+  "FamilySearch_lookup_year": {
+    "message": "FamilySearch 検索年:"
+  },
+  "Pick_a_different_Geni_profile": {
+    "message": "コピー先の別の Geni プロフィールを選択"
+  },
+  "geoupdate_usingCurrentYearTitle": {
+    "message": "「埋葬地に現在の地名を使用する」設定に従って、歴史的な日付の代わりに現在の年を使用しています。"
+  },
+  "Suggest_a_New_Place_FamilySearch": {
+    "message": "新しい場所を提案（FamilySearch）"
+  },
+  "Restore_Original_Location": {
+    "message": "元の場所を復元"
+  },
+  "Geni_is_reporting_a_pending_Tree_Match": {
+    "message": "Geni が保留中のツリーマッチを報告しています"
+  },
+  "Profile_Data": {
+    "message": "プロフィールデータ"
+  },
+  "Update_Profile": {
+    "message": "プロフィールを更新"
+  },
+  "Geni_Data": {
+    "message": "Geni データ"
+  },
+  "Warning_Geni_Data1": {
+    "message": "このウェブサイトでの SmartCopy の使用は実験的であり、完全にはサポートされていない可能性があります。注意して、送信前にデータを徹底的に確認してください。問題はこちらで報告してください "
+  },
+  "Warning_Geni_Data2": {
+    "message": "Geni での SmartCopy ディスカッション"
+  },
+  "One_pending_Tree_Match": {
+    "message": "保留中のツリーマッチが1件"
+  },
+  "Family_Members": {
+    "message": "家族"
+  },
+  "Parents": {
+    "message": "親"
+  },
+  "expand_all": {
+    "message": "すべて展開"
+  },
+  "Search_Geni_for_Parents": {
+    "message": "Geni で親を検索"
+  },
+  "Siblings": {
+    "message": "兄弟姉妹"
+  },
+  "Partners": {
+    "message": "パートナー"
+  },
+  "Children": {
+    "message": "子ども"
+  },
+  "Unknown_Relations": {
+    "message": "不明な関係"
+  },
+  "Reading_Family_Data": {
+    "message": "家族データを読み込み中"
+  },
+  "Skip_Deep_Research_for_this_run": {
+    "message": "徹底調査をスキップ"
+  },
+  "Updating_Geni": {
+    "message": "Geni を更新中"
+  },
+  "Please_log": {
+    "message": "SmartCopy を使用するには、Geni アカウントにログインしてください。"
+  },
+  "Log_in_with_Geni": {
+    "message": "Geni でログイン"
+  },
+  "A_login_window_opened": {
+    "message": "ログインウィンドウが開きました。そこでログインを完了してから、SmartCopy アイコンをもう一度クリックしてください。"
+  },
+  "Add_to_History": {
+    "message": "履歴に追加"
+  },
+  "Show_History": {
+    "message": "履歴を表示"
+  },
+  "Clear_History": {
+    "message": "履歴を消去"
+  },
+  "File4": {
+    "message": "====================popup.js ========================================"
+  },
+  "switchOn": {
+    "message": "オン"
+  },
+  "switchOff": {
+    "message": "オフ"
+  },
+  "circa": {
+    "message": "約"
+  },
+  "range": {
+    "message": "範囲"
+  },
+  "day": {
+    "message": "日"
+  },
+  "month": {
+    "message": "月"
+  },
+  "year": {
+    "message": "年"
+  },
+  "end_circa": {
+    "message": "終了約"
+  },
+  "end_day": {
+    "message": "終了日"
+  },
+  "end_month": {
+    "message": "終了月"
+  },
+  "end_year": {
+    "message": "終了年"
+  },
+  "place_name": {
+    "message": "地名"
+  },
+  "nicknames": {
+    "message": "ニックネーム"
+  },
+  "maiden_name": {
+    "message": "旧姓"
+  },
+  "is_alive": {
+    "message": "存命"
+  },
+  "Notice___Please_Read": {
+    "message": "お知らせ - お読みください"
+  },
+  "SmartCopy_will_no_longer_do_geo_location_lookups___": {
+    "message": "Google のサービス費用のため、SmartCopy は今後、位置情報検索を自動的には行いません。残念なお知らせですが、Geni では最近、送信<i>後</i>に位置情報検索を行えるようになりました。場所フィールドから場所を送信すると、Geni が検索を行い、ウェブサイト上の位置情報フィールドを入力します。代わりに、設定でご自身の Google API キーを指定することもできます。また、地球儀アイコン $globe_icon$ をクリックして SmartCopy 内で位置情報を手動入力することも引き続き可能です。Geni の位置情報検索を無効にしたい場合は、SmartCopy の設定で変更できます。",
+    "placeholders": {
+      "globe_icon": {
+        "content": "$1"
+      }
+    }
+  },
+  "Close": {
+    "message": "閉じる"
+  },
+  "SmartCopy_does_not_currently_support_parsing": {
+    "message": "SmartCopy は現在、このページ / サイト / コレクションの解析に対応していません。"
+  },
+  "SmartCopy_was_unable_to_read": {
+    "message": "SmartCopy は Geni のアカウントアクセス応答を読み取れませんでした。もう一度お試しください。"
+  },
+  "This_profile_is_not_in_the_World_Family_Tree": {
+    "message": "このプロフィールは世界家系図に含まれていません。"
+  },
+  "Limited_Right": {
+    "message": "このユーザーは SmartCopy で限定的な権限を持っています。"
+  },
+  "Grant_Tree_Building": {
+    "message": "ツリー構築権限を付与"
+  },
+  "Granting_tree_building_rights": {
+    "message": "ツリー構築権限を付与すると、このユーザーは SmartCopy を介して Geni ツリーにプロフィールを追加できるようになります。ツールを責任を持って使用していないことに気付いた場合は、権限を取り消すことができます。"
+  },
+  "This_user_has_rights": {
+    "message": "このユーザーは SmartCopy でツリー構築権限を持っています。"
+  },
+  "Revoke_Tree_Building": {
+    "message": "ツリー構築権限を取り消す"
+  },
+  "Tree_building_rights_were_granted_by": {
+    "message": "ツリー構築権限が付与されました: "
+  },
+  "Restore_Tree_Building": {
+    "message": "ツリー構築権限を復元"
+  },
+  "Tree_building_rights_were_revoked_by": {
+    "message": "ツリー構築権限が取り消されました: "
+  },
+  "Continue_to_Research_this_Person": {
+    "message": "この人物の調査を続ける"
+  },
+  "Invalid_Profile_Id": {
+    "message": "無効なプロフィール ID - もう一度お試しください"
+  },
+  "Research_this_Person": {
+    "message": "この人物を調査"
+  },
+  "Loading___": {
+    "message": "読み込み中..."
+  },
+  "SmartCopy_is_having_difficulty_reading_the_page": {
+    "message": "SmartCopy がページを正常に読み取れません。ページを更新してみてください。"
+  },
+  "This_website_is_not_yet_supported_by_SmartCopy": {
+    "message": "このウェブサイトはまだ SmartCopy に対応していません。"
+  },
+  "The_URL_or_ID_entered_failed_to_resolve": {
+    "message": "入力された URL または ID を解決できませんでした。"
+  },
+  "SmartCopy_was_unable_to_retrieve": {
+    "message": "SmartCopy は Geni からフォーカスプロフィール/家族データを取得できませんでした "
+  },
+  "Try_Again": {
+    "message": "もう一度お試しください"
+  },
+  "Invalid_Response": {
+    "message": "（無効な応答）。"
+  },
+  "Geni_Message": {
+    "message": "Geni メッセージ : "
+  },
+  "No_Permissions": {
+    "message": "Geni は、フォーカスプロフィールに対する権限がないと応答しています。プロフィールが非公開でアクセスできないか、Geni で SmartCopy を再認証する必要がある可能性があります。"
+  },
+  "Reauthenticate": {
+    "message": "再認証するには "
+  },
+  "Clicking_Here": {
+    "message": "ここをクリック"
+  },
+  "Rerunning_SC": {
+    "message": "して SmartCopy を再実行してください。"
+  },
+  "Problem_with_the_collection": {
+    "message": "コレクションに問題が発生しました - ページへのリンクとともに報告してください。"
+  },
+  "Use_of_SmartCopy": {
+    "message": "家族を Geni にコピーするための SmartCopy の使用は管理されています。 "
+  },
+  "Request_for_a_Curator": {
+    "message": " キュレーターにこの機能をリクエストできます"
+  },
+  "SmartCopy_was_unable_to_determine": {
+    "message": "SmartCopy はコピー先として使用する Geni プロフィールを特定できませんでした。"
+  },
+  "Select_the_profile_on_Geni": {
+    "message": "このページのフォーカス人物に一致する Geni のプロフィールを選択してください。"
+  },
+  "Set_Geni_Destination_Profile": {
+    "message": "Geni のコピー先プロフィールを設定"
+  },
+  "Relatives": {
+    "message": "親族"
+  },
+  "SmartCopy": {
+    "message": "SmartCopy"
+  },
+  "History": {
+    "message": "履歴:"
+  },
+  "Error_injecting_script": {
+    "message": "スクリプトの挿入中にエラーが発生しました :"
+  },
+  "Loading_Geni_Relatives": {
+    "message": "Geni の親族を読み込み中"
+  },
+  "Geni_ID_or_URL": {
+    "message": "Geni ID または URL"
+  },
+  "Set_Destination": {
+    "message": "コピー先を設定"
+  },
+  "Select_from_History": {
+    "message": "履歴から選択"
+  },
+  "Geni_has": {
+    "message": "Geni には"
+  },
+  "HistoryLink_unreachable_message": {
+    "message": "HistoryLink のログインサービスに接続できませんでした。インターネット接続を確認して、もう一度お試しください。"
+  },
+  "collapse_all": {
+    "message": "すべて折りたたむ"
+  },
+  "Hide_History": {
+    "message": "履歴を非表示"
+  },
+  "Leaving_Window": {
+    "message": "完了前にこのウィンドウを離れると、データのコピーが不完全になる可能性があります"
+  },
+  "Geni_permission_denied_update": {
+    "message": "Geni が権限を拒否しました - 更新権限がありません: "
+  },
+  "Geni_permission_denied_add": {
+    "message": "Geni が権限を拒否しました - 追加権限がありません: "
+  },
+  "Skipped_No_Name": {
+    "message": ": スキップされました。名前が選択されていません。異父/異母兄弟姉妹ですか？まず共通の親のもう一方の配偶者を同期してから、もう一度お試しください。"
+  },
+  "Add_Photo_Denied": {
+    "message": "Geni が写真の追加権限を拒否しました: "
+  },
+  "Geni_Tree_Updated": {
+    "message": "Geni ツリーが更新されました"
+  },
+  "Reminder_Duplicate": {
+    "message": "注意: 重複の可能性"
+  },
+  "View_Profile": {
+    "message": "プロフィールを表示"
+  },
+  "Tree_View": {
+    "message": "ツリー表示"
+  },
+  "View_Profil": {
+    "message": "プロフィールを表示"
+  },
+  "Invalid_ID": {
+    "message": "無効なプロフィール ID - もう一度お試しください"
+  },
+  "This_update": {
+    "message": "この更新: "
+  },
+  "Cancel_Change": {
+    "message": "フォーカスの変更をキャンセル"
+  },
+  "Change_Focus": {
+    "message": "フォーカスプロフィールを変更"
+  },
+  "Deep_Research_skipped_for_this_run": {
+    "message": "残りの検索をスキップしています..."
+  },
+  "File5": {
+    "message": "====================research.js========================================"
+  },
+  "Other_Resources": {
+    "message": "その他の資料"
+  },
+  "Unable_to_create_research_links_on_this_profile": {
+    "message": "このプロフィールに調査リンクを作成できません。"
+  },
+  "Google_Search": {
+    "message": "Google 検索"
+  },
+  "NewsPapers": {
+    "message": "新聞"
+  },
+  "Books": {
+    "message": "書籍"
+  },
+  "Genealogy": {
+    "message": "系譜"
+  },
+  "Obituaries": {
+    "message": "訃報"
+  },
+  "Genealogies": {
+    "message": "系譜"
+  },
+  "MessageBoard": {
+    "message": "掲示板"
+  },
+  "Geni_Search": {
+    "message": "Geni 検索"
+  },
+  "Collections": {
+    "message": "コレクション"
+  },
+  "Records": {
+    "message": "記録"
+  },
+  "Gravestones": {
+    "message": "墓石"
+  },
+  "Publications": {
+    "message": "出版物"
+  },
+  "Name_Search": {
+    "message": "名前検索"
+  },
+  "All_Collections": {
+    "message": "すべてのコレクション"
+  },
+  "Holocaust": {
+    "message": "ホロコースト"
+  }
 }

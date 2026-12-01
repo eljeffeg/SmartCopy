@@ -1,761 +1,1282 @@
 {
-    "appName": {
-        "message": "SmartCopy"
-    },
-    "appShortName": {
-        "message": "SmartCopy"
-    },
-    "appDesc": {
-        "message": "用於將家譜資料複製到 Geni 的工具。"
-    },
-    "switchOn": {
-        "message": "開啟"
-    },
-    "switchOff": {
-        "message": "關閉"
-    },
-    "consistencyCheck": {
-        "message": "一致性檢查"
-    },
-    "contains_incorrect_uppercase_lowercase_in_name": {
-        "message": "$person$：$pronoun$姓名中的大小寫使用不正確（$lang$）。",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            },
-            "lang": {
-                "content": "$3"
-            }
-        }
-    },
-    "contains_incorrect_uppercase_lowercase_in_name_default": {
-        "message": "$person$：$pronoun$姓名中的大小寫使用不正確。",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            }
-        }
-    },
-    "contains_patronym_in_first_name": {
-        "message": "$person$：$pronoun$名字中包含父名/母名（$lang$）。",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            },
-            "lang": {
-                "content": "$3"
-            }
-        }
-    },
-    "contains_patronym_in_first_name_default": {
-        "message": "$person$：$pronoun$名字中包含父名/母名。",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            }
-        }
-    },
-    "contains_non_patronym_in_middle_name": {
-        "message": "$person$：$pronoun$中間名中包含非父名/母名內容（$lang$）。",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            },
-            "lang": {
-                "content": "$3"
-            }
-        }
-    },
-    "contains_non_patronym_in_middle_name_default": {
-        "message": "$person$：$pronoun$中間名中包含非父名/母名內容。",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            }
-        }
-    },
-    "consistencyCheckLiving": {
-        "message": "在世"
-    },
-    "claimed": {
-        "message": "已認領"
-    },
-    "fixCase": {
-        "message": "修正大小寫"
-    },
-    "fixed": {
-        "message": "已修正"
-    },
-    "fixName": {
-        "message": "修正姓名"
-    },
-    "fixSpace": {
-        "message": "修正空格"
-    },
-    "fixSuffix": {
-        "message": "修正後綴"
-    },
-    "fixTitle": {
-        "message": "修正頭銜"
-    },
-    "noPermission": {
-        "message": "沒有修正權限"
-    },
-    "makePublic": {
-        "message": "設為公開"
-    },
-    "numFamilyMembersBornBeforeYearAreSetAsPrivate": {
-        "message": "$count$ 位約在 $year$ 年之前出生的家庭成員已設為私人。",
-        "placeholders": {
-            "count": {
-                "content": "$1"
-            },
-            "year": {
-                "content": "$2"
-            }
-        }
-    },
-    "personWasBornBeforeYearAndIsSetAsPrivate": {
-        "message": "$person$ 約出生於 $year$ 年之前，已設為私人。",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "year": {
-                "content": "$2"
-            }
-        }
-    },
-    "Research_this_Person": {
-        "message": "研究此人"
-    },
-    "All_Collections": {
-        "message": "所有集合"
-    },
-    "Collections": {
-        "message": "集合"
-    },
-    "Publications": {
-        "message": "出版物"
-    },
-    "Holocaust": {
-        "message": "猶太人大屠殺"
-    },
-    "Name_Search": {
-        "message": "姓名搜尋"
-    },
-    "Gravestones": {
-        "message": "墓碑"
-    },
-    "Genealogies": {
-        "message": "家譜"
-    },
-    "Genealogy": {
-        "message": "家譜"
-    },
-    "Geni_Search": {
-        "message": "Geni 搜尋"
-    },
-    "Google_Search": {
-        "message": "Google 搜尋"
-    },
-    "Records": {
-        "message": "紀錄"
-    },
-    "Messageboard": {
-        "message": "留言板"
-    },
-    "Newspapers": {
-        "message": "報紙"
-    },
-    "Books": {
-        "message": "書籍"
-    },
-    "Obituaries": {
-        "message": "訃告"
-    },
-    "Other_Resources": {
-        "message": "其他資源"
-    },
-    "Unable_to_create_research_links_on_this_profile": {
-        "message": "無法在此個人檔案上建立研究連結。"
-    },
-    "Loading___": {
-        "message": "載入中..."
-    },
-    "HistoryLink_unreachable_message": {
-        "message": "無法連線至 HistoryLink 的登入服務。請檢查網路連線後再試一次。"
-    },
-    "HistoryLink": {
-        "message": "HistoryLink 工具"
-    },
-    "Ancestor_Graph": {
-        "message": "祖先圖"
-    },
-    "Descendant_Graph": {
-        "message": "後代圖"
-    },
-    "History_Search": {
-        "message": "歷史搜尋"
-    },
-    "Forest_Density_Calculator": {
-        "message": "密度計算器"
-    },
-    "Path_To_User": {
-        "message": "使用者路徑"
-    },
-    "Configuration": {
-        "message": "設定"
-    },
-    "Copy_Preferences": {
-        "message": "複製偏好設定"
-    },
-    "Consistency_Checks": {
-        "message": "一致性檢查"
-    },
-    "Geni_Customization": {
-        "message": "Geni 自訂"
-    },
-    "Note_Dates_that_contain_Between_Before_and_After___": {
-        "message": "注意：包含「介於」、「之前」和「之後」的日期不會在一致性檢查中進行比較。標示為「約」的日期會視為精確日期。"
-    },
-    "Run_consistency_checks_when_viewing_Geni_profiles": {
-        "message": "檢視 Geni 個人檔案時執行一致性檢查。"
-    },
-    "Age_difference_between_partners_is_significant": {
-        "message": "伴侶之間的年齡差異較大"
-    },
-    "Maiden_name_same_as_husbands_last_name": {
-        "message": "出生姓氏與丈夫的姓氏相同"
-    },
-    "Husband_and_wife_death_dates_the_same": {
-        "message": "丈夫與妻子的死亡日期相同"
-    },
-    "Husband_death_date_same_as_marriage_date": {
-        "message": "丈夫的死亡日期與結婚日期相同"
-    },
-    "Wife_death_date_same_as_marriage_date": {
-        "message": "妻子的死亡日期與結婚日期相同"
-    },
-    "Born_after_marriage": {
-        "message": "出生於結婚之後"
-    },
-    "Died_before_marriage": {
-        "message": "死亡於結婚之前"
-    },
-    "Implausible_marriage_age_too_young": {
-        "message": "結婚年齡不合理：過於年輕"
-    },
-    "Siblings_ages_too_close_together": {
-        "message": "兄弟姊妹的年齡過於接近"
-    },
-    "Born_before_parent_birth": {
-        "message": "出生早於父母出生"
-    },
-    "Born_after_parent_death": {
-        "message": "出生於父母去世之後"
-    },
-    "Death_before_baptism_date": {
-        "message": "死亡日期早於洗禮日期"
-    },
-    "Death_after_burial_date": {
-        "message": "死亡日期晚於安葬日期"
-    },
-    "Parent_too_young_for_childs_birth": {
-        "message": "子女出生時父母年齡過小"
-    },
-    "Mother_too_old_for_childs_birth": {
-        "message": "子女出生時母親年齡過大"
-    },
-    "Born_before_parent_marriage": {
-        "message": "出生早於父母結婚"
-    },
-    "Excessive_Age": {
-        "message": "年齡過大"
-    },
-    "Born_after_death": {
-        "message": "出生於死亡之後"
-    },
-    "Name_contains_double_space": {
-        "message": "姓名中包含連續兩個空格"
-    },
-    "Name_contains_alias": {
-        "message": "姓名中包含別名"
-    },
-    "Name_contains_improper_use_of_uppercase_lowercase": {
-        "message": "姓名中的大小寫使用不正確"
-    },
-    "First_Name_ends_in_suffix_eg___": {
-        "message": "名字以姓名後綴結尾（例如 'i','ii','iii','iv','jr','sr'）"
-    },
-    "Salutation_or_relationship_in_title_eg___": {
-        "message": "頭銜欄位中包含稱謂或親屬關係（例如 'Mr', 'Mrs'）"
-    },
-    "Salutation_or_relationship_in_suffix_eg___": {
-        "message": "後綴欄位中包含稱謂或親屬關係（例如 'Mr', 'Mrs'）"
-    },
-    "Relationship_cycle_in_immediate_family": {
-        "message": "直系親屬中存在親屬關係循環"
-    },
-    "Check_date_formatting_for_inconsistent_values": {
-        "message": "檢查日期格式是否有不一致的值"
-    },
-    "Check_for_pending_data_conflict_resolution": {
-        "message": "檢查是否有待解決的資料衝突"
-    },
-    "Self_check_profile_for_inconsistent_dates_and_values": {
-        "message": "自動檢查個人檔案中的日期和值是否一致。"
-    },
-    "Check_name_fields_for_improper_values": {
-        "message": "檢查姓名欄位中是否有不正確的值"
-    },
-    "Check_name_fields_for_living_profiles": {
-        "message": "從快速修正中排除在世者的個人檔案"
-    },
-    "Check_profile_for_pending_data_conflicts": {
-        "message": "檢查個人檔案中是否有待處理的資料衝突"
-    },
-    "Check_date_values_for_irregular_formatting": {
-        "message": "檢查日期值是否有異常格式"
-    },
-    "Check_when_location_is_missing_a_country": {
-        "message": "檢查地點是否缺少國家"
-    },
-    "Maximum_year_to_be_private": {
-        "message": "可設為私人的最晚年份："
-    },
-    "Maximum_age": {
-        "message": "最大年齡："
-    },
-    "Check_the_dates_of_children_against_their_parents": {
-        "message": "將子女的日期與其父母的日期進行核對。"
-    },
-    "Check_child_is_born_after_parent_marriage": {
-        "message": "檢查子女是否出生於父母結婚之後"
-    },
-    "Age_the_parent_is_too_young_to_have_a_child": {
-        "message": "父母被視為年齡過小而不適合生育子女的年齡"
-    },
-    "Age_the_mother_is_too_old_to_have_a_child": {
-        "message": "母親被視為年齡過大而不適合生育子女的年齡"
-    },
-    "Check_the_values_of_partner_spouses_against_each_other": {
-        "message": "相互核對伴侶/配偶的值。"
-    },
-    "Identify_possible_maiden_name_copy_issues": {
-        "message": "識別複製出生姓氏時可能出現的問題"
-    },
-    "Age_the_spouse_is_too_young_to_be_married": {
-        "message": "配偶被視為年齡過小而不適合結婚的年齡"
-    },
-    "Maximum_age_difference_between_spouses": {
-        "message": "配偶之間的最大年齡差"
-    },
-    "Check_siblings_birth_are_over_": {
-        "message": "檢查兄弟姊妹的出生日期是否相隔超過 "
-    },
-    "_months_apart_excl_twins": {
-        "message": " 個月（雙胞胎除外）。"
-    },
-    "Future_options_to_add_features_to_Geni": {
-        "message": "未來可為 Geni 新增功能的選項。"
-    },
-    "This_profile_is_not_in_the_World_Family_Tree": {
-        "message": "此個人檔案不在世界家族樹中。"
-    },
-    "Add_to_History": {
-        "message": "新增至歷史記錄"
-    },
-    "Show_History": {
-        "message": "顯示歷史記錄"
-    },
-    "Hide_History": {
-        "message": "隱藏歷史記錄"
-    },
-    "Clear_History": {
-        "message": "清除歷史記錄"
-    },
-    "Notice___Please_Read": {
-        "message": "注意 - 請閱讀"
-    },
-    "SmartCopy_will_no_longer_do_geo_location_lookups___": {
-        "message": "由於 Google 服務的成本，SmartCopy 將不再自動執行地理位置查詢。雖然這不是個好消息，但 Geni 最近已支援在提交<i>之後</i>進行地理位置查詢。透過地點欄位提交一個地點時，Geni 會執行查詢並在網站上填入位置欄位。或者，您也可以在設定中指定自己的 Google API 金鑰。您仍然可以按一下地球圖示 $globe_icon$，在 SmartCopy 中手動填寫位置資料；如果您想停用 Geni 的地理位置查詢，也可以在 SmartCopy 設定中進行設定。",
-        "placeholders": {
-            "globe_icon": {
-                "content": "$1"
-            }
-        }
-    },
-    "Close": {
-        "message": "關閉"
-    },
-    "Display_Add_Biography_button_in_About": {
-        "message": "在「關於」中顯示「新增傳記」按鈕"
-    },
-    "Add_Biography": {
-        "message": "新增傳記"
-    },
-    "Export_Profiles_button_on_Project_Actions": {
-        "message": "在「專案操作」中顯示「匯出個人檔案」按鈕"
-    },
-    "Export_Profiles": {
-        "message": "匯出個人檔案"
-    },
-    "SmartCopy_does_not_currently_support_parsing": {
-        "message": "SmartCopy 目前不支援解析此頁面 / 網站 / 集合。"
-    },
-    "SmartCopy_is_having_difficulty_reading_the_page": {
-        "message": "SmartCopy 無法正常讀取此頁面。請嘗試重新整理頁面。"
-    },
-    "This_website_is_not_yet_supported_by_SmartCopy": {
-        "message": "SmartCopy 尚不支援此網站。"
-    },
-    "Selection": {
-        "message": "選擇"
-    },
-    "Simplify_form_by_hiding_unused_fields": {
-        "message": "隱藏未使用的欄位以簡化表單"
-    },
-    "Enable_photo_checkbox_auto_selection": {
-        "message": "啟用照片核取方塊自動選取"
-    },
-    "Reminder_user_responsible": {
-        "message": "提醒：複製圖片時，使用者有責任<br>取得攝影者所要求的任何<br>必要許可。"
-    },
-    "Exclude_private_profile_auto_select": {
-        "message": "不要自動選取 <private> 個人檔案"
-    },
-    "Est_burial_date_from_death_if_location": {
-        "message": "如果有地點，則根據死亡日期估算安葬日期"
-    },
-    "This_change_will_take_effect_at_next_use": {
-        "message": "此變更將於下次使用時生效。"
-    },
-    "Location": {
-        "message": "地點"
-    },
-    "Enable_Geolocation": {
-        "message": "啟用地理位置"
-    },
-    "API_Key": {
-        "message": "API 金鑰"
-    },
-    "Location_fields_auto_select_one_select_all": {
-        "message": "位置欄位中選取一個即選取全部"
-    },
-    "Naming": {
-        "message": "姓名"
-    },
-    "Auto_populate_empty_birth_name_fields": {
-        "message": "自動填入空白的出生姓名欄位"
-    },
-    "Auto_fill_married_last_name": {
-        "message": "自動填入婚後姓氏"
-    },
-    "Parse_for_middle_names_automatically": {
-        "message": "自動辨識中間名"
-    },
-    "Auto_adjust_the_names_for_mixed_case": {
-        "message": "自動調整姓名的大小寫"
-    },
-    "Force_compound_lastname_to_lowercase": {
-        "message": "強制將複合姓氏轉為小寫"
-    },
-    "Default_children_to_likely_Geni_parent": {
-        "message": "預設將子女關聯到最可能的 Geni 父母"
-    },
-    "Default_deceased_profiles_to_public": {
-        "message": "預設將已故者的個人檔案設為公開"
-    },
-    "Add_reference_to_Geni_s_About_section": {
-        "message": "在 Geni 的「關於」區段新增來源"
-    },
-    "Display_the_Geni_side_data_by_default": {
-        "message": "預設顯示 Geni 端的資料"
-    },
-    "Please_select_one_of_the_Matches": {
-        "message": "請在此結果頁面中選擇一個符合項目。"
-    },
-    "_year_age_difference_between_": {
-        "message": " 歲年齡差，介於 "
-    },
-    "Birth_Surname_of_": {
-        "message": "出生姓氏： "
-    },
-    "_is_the_same_as_the_last_name_of_": {
-        "message": " 與以下人員的姓氏相同： "
-    },
-    "Death_date_of_": {
-        "message": "死亡日期： "
-    },
-    "_is_the_same_as_the_death_date_of_": {
-        "message": " 與以下人員的死亡日期相同： "
-    },
-    "_is_the_same_as_": {
-        "message": " 與以下內容相同： "
-    },
-    "_marriage_date": {
-        "message": " 結婚日期"
-    },
-    "_born_after_": {
-        "message": " 出生晚於 "
-    },
-    "_died_before_": {
-        "message": " 死亡早於 "
-    },
-    "_years_old_for_": {
-        "message": " 歲，針對 "
-    },
-    "_marriage": {
-        "message": " 結婚"
-    },
-    "Birth_date_of_": {
-        "message": "出生日期： "
-    },
-    "_and_": {
-        "message": " 和 "
-    },
-    "_are_within_": {
-        "message": " 相差不超過 "
-    },
-    "_months": {
-        "message": " 個月"
-    },
-    "_born_before_the_birth_of_": {
-        "message": " 出生早於以下人員的出生日期： "
-    },
-    "death": {
-        "message": "死亡"
-    },
-    "_born_after_the_death_of_": {
-        "message": " 出生晚於以下人員的死亡日期： "
-    },
-    "_is_under_": {
-        "message": " 小於 "
-    },
-    "_years_old_for_the_birth_of_": {
-        "message": " 歲，針對以下人員的出生： "
-    },
-    "_is_over_": {
-        "message": " 大於 "
-    },
-    "_born_before_the_marriage_of_": {
-        "message": " 出生早於以下人員的結婚日期： "
-    },
-    "_parents_": {
-        "message": " 父母 "
-    },
-    "_has_pending_": {
-        "message": " 有待處理的 "
-    },
-    "data_conflicts": {
-        "message": "資料衝突"
-    },
-    "The_age_of_": {
-        "message": "年齡： "
-    },
-    "_exceeds_": {
-        "message": " 超過 "
-    },
-    "_years": {
-        "message": " 歲"
-    },
-    "_is_after_": {
-        "message": " 晚於 "
-    },
-    "_death_date": {
-        "message": " 死亡日期"
-    },
-    "Baptism_date_of_": {
-        "message": "洗禮日期： "
-    },
-    "_is_before_": {
-        "message": " 早於 "
-    },
-    "_birth_date": {
-        "message": " 出生日期"
-    },
-    "_burial_date": {
-        "message": " 安葬日期"
-    },
-    "_contains_a_double_space_in_": {
-        "message": " 在以下欄位中包含連續兩個空格： "
-    },
-    "first_name": {
-        "message": "名字"
-    },
-    "_contains_a_double_or_trailing_space_in_": {
-        "message": " 在以下欄位中包含連續兩個空格或結尾空格： "
-    },
-    "_names": {
-        "message": " 姓名"
-    },
-    "_contains_an_alias_in_": {
-        "message": " 在以下欄位中包含別名： "
-    },
-    "_appears_to_contain_a_suffix_in_": {
-        "message": " 以下欄位似乎包含後綴： "
-    },
-    "Move_Suffix": {
-        "message": "移動後綴"
-    },
-    "_contains_improper_use_of_salutation_in_": {
-        "message": " 以下欄位中的稱謂使用不當： "
-    },
-    "_title": {
-        "message": " 頭銜"
-    },
-    "Remove_salutation": {
-        "message": "移除稱謂"
-    },
-    "_contains_improper_use_of_relationship_in_": {
-        "message": " 以下欄位中的親屬關係使用不當： "
-    },
-    "_suffix": {
-        "message": " 後綴"
-    },
-    "Remove_relationship": {
-        "message": "移除親屬關係"
-    },
-    "_contains_improper_use_of_a_numbering_scheme_in_": {
-        "message": " 以下欄位中的編號方式使用不當： "
-    },
-    "Remove_numeric": {
-        "message": "移除數字"
-    },
-    "_is_in_a_relationship_cycle_within_the_immediate_family": {
-        "message": " 在直系親屬中形成親屬關係循環"
-    },
-    "_contains_an_invalid_": {
-        "message": " 包含無效的 "
-    },
-    "_date_month_greater_than_12": {
-        "message": " 日期，月份大於 12。"
-    },
-    "_date_day_greater_than_31": {
-        "message": " 日期，日期數字大於 31。"
-    },
-    "_date": {
-        "message": " 日期"
-    },
-    "_contains_an_incomplete_": {
-        "message": " 包含不完整的 "
-    },
-    "_date_missing_month": {
-        "message": " 日期，缺少月份。"
-    },
-    "_date_missing_year": {
-        "message": " 日期，缺少年份。"
-    },
-    "_contains_a_": {
-        "message": " 包含一個 "
-    },
-    "_location_without_a_country": {
-        "message": " 缺少國家的地點"
-    },
-    "his": {
-        "message": "其"
-    },
-    "her": {
-        "message": "其"
-    },
-    "their": {
-        "message": "其"
-    },
-    "mother": {
-        "message": "母親"
-    },
-    "father": {
-        "message": "父親"
-    },
-    "parent": {
-        "message": "父母"
-    },
-    "brother": {
-        "message": "兄弟"
-    },
-    "sibling": {
-        "message": "兄弟姊妹"
-    },
-    "wife": {
-        "message": "妻子"
-    },
-    "husband": {
-        "message": "丈夫"
-    },
-    "partner": {
-        "message": "伴侶"
-    },
-    "Enable_Google_Geocoding": {
-        "message": "啟用 Google 地理編碼"
-    },
-    "Parse_locations_with_FamilySearch_Places": {
-        "message": "使用 FamilySearch Places 解析地點（實驗性功能）"
-    },
-    "Use_current_location_name_for_burial": {
-        "message": "安葬地使用現今地名（而非歷史地名）"
-    },
-    "Move_cemetery_info_from_death_to_burial_location": {
-        "message": "將墓地資訊從死亡地點移至安葬地點"
-    },
-    "Family_Data": {
-        "message": "家庭資料"
-    },
-    "Deep_Research_for_full_details_takes_longer": {
-        "message": "深度研究以取得完整詳情（耗時較長）"
-    },
-    "Skip_Deep_Research_for_this_run": {
-        "message": "跳過深度研究"
-    },
-    "Deep_Research_skipped_for_this_run": {
-        "message": "正在跳過剩餘查詢..."
-    },
-    "Estimate_birth_years": {
-        "message": "估算出生/結婚/死亡/安葬年份"
-    },
-    "Average_generational_gap_years": {
-        "message": "平均世代差（年）："
-    },
-    "Average_spousal_age_gap_years": {
-        "message": "配偶平均年齡差（年）："
-    },
-    "Show_birth_death_years_in_dropdowns": {
-        "message": "在下拉選單中顯示出生/死亡年份"
-    },
-    "Male": {
-        "message": "男"
-    },
-    "Female": {
-        "message": "女"
-    },
-    "Unknown": {
-        "message": "未知"
-    },
-    "Living": {
-        "message": "在世"
-    },
-    "Deceased": {
-        "message": "已故"
-    },
-    "Fix_All_Case_Issues": {
-        "message": "全部修復"
+  "File0": {
+    "message": "====================manifest.json & background.js===ZH_TW=v4.18.1===================================="
+  },
+  "appName": {
+    "message": "SmartCopy"
+  },
+  "appShortName": {
+    "message": "SmartCopy"
+  },
+  "appDesc": {
+    "message": "用於將家譜資料複製到 Geni 的工具。"
+  },
+  "SC_Experimental": {
+    "message": "SmartCopy - 實驗性網站支援，請仔細檢查結果"
+  },
+  "SC_Supported": {
+    "message": "SmartCopy - 支援的網站"
+  },
+  "File1": {
+    "message": "====================buildform.js========================================"
+  },
+  "Determining_Locations": {
+    "message": "正在判定地點"
+  },
+  "Title": {
+    "message": "頭銜"
+  },
+  "FFirst_Name": {
+    "message": "名字"
+  },
+  "Middle_Name": {
+    "message": "中間名"
+  },
+  "Last_Name": {
+    "message": "姓氏"
+  },
+  "Birth_Name": {
+    "message": "出生姓名"
+  },
+  "suffix": {
+    "message": "後綴"
+  },
+  "Display_Name": {
+    "message": "顯示名稱"
+  },
+  "Also_Known_As": {
+    "message": "又名"
+  },
+  "Gender": {
+    "message": "性別"
+  },
+  "Male": {
+    "message": "男"
+  },
+  "Female": {
+    "message": "女"
+  },
+  "Unknown": {
+    "message": "未知"
+  },
+  "Deceased": {
+    "message": "已故"
+  },
+  "Living": {
+    "message": "在世"
+  },
+  "Vital": {
+    "message": "重要"
+  },
+  "LLiving": {
+    "message": "在世"
+  },
+  "Privacy": {
+    "message": "隱私"
+  },
+  "City": {
+    "message": "城市"
+  },
+  "County": {
+    "message": "縣"
+  },
+  "State": {
+    "message": "州/地區"
+  },
+  "Country": {
+    "message": "國家"
+  },
+  "Latitude": {
+    "message": "緯度："
+  },
+  "Longitude": {
+    "message": "經度："
+  },
+  "Birth": {
+    "message": "出生"
+  },
+  "Death": {
+    "message": "死亡"
+  },
+  "Alias": {
+    "message": "別名"
+  },
+  "names": {
+    "message": "姓名"
+  },
+  "living_status": {
+    "message": "在世狀態"
+  },
+  "Birth_Date": {
+    "message": "出生日期："
+  },
+  "Baptism_Date": {
+    "message": "洗禮日期："
+  },
+  "Death_Date": {
+    "message": "死亡日期："
+  },
+  "Burial_Date": {
+    "message": "安葬日期："
+  },
+  "Marriage_Date": {
+    "message": "結婚日期："
+  },
+  "Divorce_Date": {
+    "message": "離婚日期："
+  },
+  "Birth_Location": {
+    "message": "出生地點："
+  },
+  "Baptism_Location": {
+    "message": "洗禮地點："
+  },
+  "Death_Location": {
+    "message": "死亡地點："
+  },
+  "Burial_Location": {
+    "message": "安葬地點："
+  },
+  "Marriage_Location": {
+    "message": "結婚地點："
+  },
+  "Divorce_Location": {
+    "message": "離婚地點："
+  },
+  "Death_Cause": {
+    "message": "死因："
+  },
+  "Hiding_Unused_Fields": {
+    "message": " ▾ 隱藏未使用的欄位"
+  },
+  "Showing_All_Fields": {
+    "message": " ▸ 顯示所有欄位"
+  },
+  "About": {
+    "message": "關於"
+  },
+  "Location_lookup_may_be_incorrect": {
+    "message": "地點查詢可能不正確。"
+  },
+  "Location_lookup_failed": {
+    "message": "地點查詢失敗。"
+  },
+  "Toggle_Geolocation": {
+    "message": "切換地理位置"
+  },
+  "Edit_Location": {
+    "message": "編輯地點"
+  },
+  "Copy_Coordinates": {
+    "message": "複製座標"
+  },
+  "Disabled": {
+    "message": "已停用"
+  },
+  "Profile_Update_Disabled": {
+    "message": "個人檔案更新已停用：1600 年之前或 1000 年之前（管理員）"
+  },
+  "Pre_1600": {
+    "message": "1600 年之前 - 已停用"
+  },
+  "Half_sibling": {
+    "message": "同父異母/同母異父的兄弟姊妹"
+  },
+  "Ambiguous_Date": {
+    "message": "模糊日期"
+  },
+  "Action": {
+    "message": "操作："
+  },
+  "This_profile_is_locked": {
+    "message": "此個人檔案已鎖定 - 您沒有編輯權限，因此所有欄位均已停用"
+  },
+  "Place": {
+    "message": "地點"
+  },
+  "Update_location_resubmit_to_FamilySearch": {
+    "message": "更新地點和/或年份，然後重新提交至 FamilySearch 的歷史地點查詢。"
+  },
+  "Update_location_resubmit_to_Google": {
+    "message": "更新地點並重新提交至 Google 進行地理位置查詢。"
+  },
+  "PParent": {
+    "message": "父母"
+  },
+  "SSibling": {
+    "message": "兄弟姊妹"
+  },
+  "Spouse": {
+    "message": "配偶"
+  },
+  "Child": {
+    "message": "子女"
+  },
+  "FFather": {
+    "message": "父親"
+  },
+  "BBrother": {
+    "message": "兄弟"
+  },
+  "HHusband": {
+    "message": "丈夫"
+  },
+  "Son": {
+    "message": "兒子"
+  },
+  "MMother": {
+    "message": "母親"
+  },
+  "Sister": {
+    "message": "姊妹"
+  },
+  "WWife": {
+    "message": "妻子"
+  },
+  "Daughter": {
+    "message": "女兒"
+  },
+  "Update": {
+    "message": "更新"
+  },
+  "Add": {
+    "message": "新增"
+  },
+  "Add_Profile": {
+    "message": "新增個人檔案"
+  },
+  "Public": {
+    "message": "公開"
+  },
+  "Private": {
+    "message": "私人"
+  },
+  "File2": {
+    "message": "====================content.js========================================"
+  },
+  "Add_Biography": {
+    "message": "新增傳記"
+  },
+  "Actions": {
+    "message": "操作"
+  },
+  "Export_Profiles": {
+    "message": "匯出個人檔案"
+  },
+  "numFamilyMembersBornBeforeYearAreSetAsPrivate": {
+    "message": "$count$ 位約在 $year$ 年之前出生的家庭成員已設為私人。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "year": {
+        "content": "$2"
+      }
     }
+  },
+  "makePublic": {
+    "message": "設為公開"
+  },
+  "personWasBornBeforeYearAndIsSetAsPrivate": {
+    "message": "$person$ 約出生於 $year$ 年之前，已設為私人。",
+    "placeholders": {
+      "person": {
+        "content": "$1"
+      },
+      "year": {
+        "content": "$2"
+      }
+    }
+  },
+  "More_than_": {
+    "message": "超過 "
+  },
+  "_year_age_difference_between_": {
+    "message": " 歲年齡差，介於 "
+  },
+  "_and_": {
+    "message": " 和 "
+  },
+  "Birth_Surname_of_": {
+    "message": "出生姓氏： "
+  },
+  "_is_the_same_as_the_last_name_of_": {
+    "message": " 與以下人員的姓氏相同： "
+  },
+  "Death_date_of_": {
+    "message": "死亡日期： "
+  },
+  "_is_the_same_as_the_death_date_of_": {
+    "message": " 與以下人員的死亡日期相同： "
+  },
+  "_is_the_same_as_": {
+    "message": " 與以下內容相同： "
+  },
+  "_marriage_date": {
+    "message": " 結婚日期"
+  },
+  "_born_after_": {
+    "message": " 出生晚於 "
+  },
+  "_died_before_": {
+    "message": " 死亡早於 "
+  },
+  "_is_under_": {
+    "message": " 小於 "
+  },
+  "_years_old_for_": {
+    "message": " 歲，針對 "
+  },
+  "_marriage": {
+    "message": " 結婚"
+  },
+  "Birth_date_of_": {
+    "message": "出生日期： "
+  },
+  "_are_within_": {
+    "message": " 相差不超過 "
+  },
+  "_months": {
+    "message": " 個月"
+  },
+  "_born_before_the_birth_of_": {
+    "message": " 出生早於以下人員的出生日期： "
+  },
+  "_born_after_the_death_of_": {
+    "message": " 出生晚於以下人員的死亡日期： "
+  },
+  "_years_old_for_the_birth_of_": {
+    "message": " 歲，針對以下人員的出生： "
+  },
+  "_is_over_": {
+    "message": " 大於 "
+  },
+  "_born_before_the_marriage_of_": {
+    "message": " 出生早於以下人員的結婚日期： "
+  },
+  "_parents_": {
+    "message": " 父母 "
+  },
+  "_has_pending_": {
+    "message": " 有待處理的 "
+  },
+  "data_conflicts": {
+    "message": "資料衝突"
+  },
+  "The_age_of_": {
+    "message": "年齡： "
+  },
+  "_exceeds_": {
+    "message": " 超過 "
+  },
+  "_years": {
+    "message": " 歲"
+  },
+  "_is_after_": {
+    "message": " 晚於 "
+  },
+  "_death_date": {
+    "message": " 死亡日期"
+  },
+  "Baptism_date_of_": {
+    "message": "洗禮日期： "
+  },
+  "_is_before_": {
+    "message": " 早於 "
+  },
+  "_birth_date": {
+    "message": " 出生日期"
+  },
+  "_burial_date": {
+    "message": " 安葬日期"
+  },
+  "_contains_a_double_space_in_": {
+    "message": " 在以下欄位中包含連續兩個空格： "
+  },
+  "fixSpace": {
+    "message": "修正空格"
+  },
+  "noPermission": {
+    "message": "沒有修正權限"
+  },
+  "_contains_a_double_or_trailing_space_in_": {
+    "message": " 在以下欄位中包含連續兩個空格或結尾空格： "
+  },
+  "_names": {
+    "message": " 姓名"
+  },
+  "_contains_an_alias_in_": {
+    "message": " 在以下欄位中包含別名： "
+  },
+  "first_name": {
+    "message": "名字"
+  },
+  "contains_incorrect_uppercase_lowercase_in_name_default": {
+    "message": "$person$：$pronoun$姓名中的大小寫使用不正確。",
+    "placeholders": {
+      "person": {
+        "content": "$1"
+      },
+      "pronoun": {
+        "content": "$2"
+      }
+    }
+  },
+  "fixCase": {
+    "message": "修正大小寫"
+  },
+  "_appears_to_contain_a_suffix_in_": {
+    "message": " 以下欄位似乎包含後綴： "
+  },
+  "_first_name": {
+    "message": " 名字"
+  },
+  "fixSuffix": {
+    "message": "修正後綴"
+  },
+  "contains_improper_use_of_salutation_in_": {
+    "message": "以下欄位中的稱謂使用不當："
+  },
+  "_title": {
+    "message": " 頭銜"
+  },
+  "fixTitle": {
+    "message": "修正頭銜"
+  },
+  "_contains_improper_use_of_relationship_in_": {
+    "message": " 以下欄位中的親屬關係使用不當： "
+  },
+  "_contains_improper_use_of_a_numbering_scheme_in_": {
+    "message": " 以下欄位中的編號方式使用不當： "
+  },
+  "_birth_surname": {
+    "message": " 出生姓氏"
+  },
+  "fixName": {
+    "message": "修正姓名"
+  },
+  "_contains_improper_use_of_salutation_in_": {
+    "message": " 以下欄位中的稱謂使用不當： "
+  },
+  "_suffix": {
+    "message": " 後綴"
+  },
+  "claimed": {
+    "message": "已認領"
+  },
+  "consistencyCheckLiving": {
+    "message": "在世"
+  },
+  "_is_in_a_relationship_cycle_within_the_immediate_family": {
+    "message": " 在直系親屬中形成親屬關係循環"
+  },
+  "_contains_an_invalid_": {
+    "message": " 包含無效的 "
+  },
+  "_date_month_greater_than_12": {
+    "message": " 日期，月份大於 12。"
+  },
+  "_date_day_greater_than_31": {
+    "message": " 日期，日期數字大於 31。"
+  },
+  "_date": {
+    "message": " 日期"
+  },
+  "_contains_an_incomplete_": {
+    "message": " 包含不完整的 "
+  },
+  "_date_missing_month": {
+    "message": " 日期，缺少月份。"
+  },
+  "_date_missing_year": {
+    "message": " 日期，缺少年份。"
+  },
+  "_contains_a_": {
+    "message": " 包含一個 "
+  },
+  "_location_without_a_country": {
+    "message": " 缺少國家的地點"
+  },
+  "Fix_All_Case_Issues": {
+    "message": "全部修復"
+  },
+  "consistencyCheck": {
+    "message": "一致性檢查"
+  },
+  "fixed": {
+    "message": "已修正"
+  },
+  "her": {
+    "message": "其"
+  },
+  "his": {
+    "message": "其"
+  },
+  "their": {
+    "message": "其"
+  },
+  "mother": {
+    "message": "母親"
+  },
+  "father": {
+    "message": "父親"
+  },
+  "parent": {
+    "message": "父母"
+  },
+  "sister": {
+    "message": "姊妹"
+  },
+  "brother": {
+    "message": "兄弟"
+  },
+  "sibling": {
+    "message": "兄弟姊妹"
+  },
+  "partner": {
+    "message": "伴侶"
+  },
+  "wife": {
+    "message": "妻子"
+  },
+  "husband": {
+    "message": "丈夫"
+  },
+  "File3": {
+    "message": "====================popup.html========================================"
+  },
+  "Discussion": {
+    "message": "討論"
+  },
+  "Information": {
+    "message": "資訊"
+  },
+  "Leaderboard": {
+    "message": "排行榜"
+  },
+  "HistoryLink": {
+    "message": "HistoryLink 工具"
+  },
+  "Forest_Density_Calculator": {
+    "message": "密度計算器"
+  },
+  "History_Search": {
+    "message": "歷史搜尋"
+  },
+  "Ancestor_Graph": {
+    "message": "祖先圖"
+  },
+  "Descendant_Graph": {
+    "message": "後代圖"
+  },
+  "Path_To_User": {
+    "message": "使用者路徑"
+  },
+  "Configuration": {
+    "message": "設定"
+  },
+  "Copy_Preferences": {
+    "message": "複製偏好設定"
+  },
+  "Consistency_Checks": {
+    "message": "一致性檢查"
+  },
+  "Geni_Customization": {
+    "message": "Geni 自訂"
+  },
+  "Selection": {
+    "message": "選擇"
+  },
+  "Simplify_form_by_hiding_unused_fields": {
+    "message": "隱藏未使用的欄位以簡化表單"
+  },
+  "Enable_photo_checkbox_auto_selection": {
+    "message": "啟用照片核取方塊自動選取"
+  },
+  "Reminder_user_responsible": {
+    "message": "提醒：複製圖片時，使用者有責任<br>取得攝影者所要求的任何<br>必要許可。"
+  },
+  "Exclude_private_profile_auto_select": {
+    "message": "不要自動選取 <private> 個人檔案"
+  },
+  "Est_burial_date_from_death_if_location": {
+    "message": "如果有地點，則根據死亡日期估算安葬日期"
+  },
+  "This_change_will_take_effect_at_next_use": {
+    "message": "此變更將於下次使用時生效。"
+  },
+  "Location": {
+    "message": "地點"
+  },
+  "Enable_Google_Geocoding": {
+    "message": "啟用 Google 地理編碼"
+  },
+  "API_key": {
+    "message": "API 金鑰"
+  },
+  "Save": {
+    "message": "儲存"
+  },
+  "Location_edit_Title": {
+    "message": "關閉（預設）：編輯地點時僅預先選取實際解析出值的欄位，保護 Geni 中更豐富的現有資料。開啟：預先選取所有欄位，即使解析為空的欄位也選取，因此修正操作始終會清除過時的舊值。"
+  },
+  "Location_edit_pre_selects_all_fields": {
+    "message": "編輯地點時預先選取所有欄位"
+  },
+  "Parse_locations_Title": {
+    "message": "實驗性功能：使用未經身分驗證的 FamilySearch 測試端點，不保證支援 - 可能隨時變更或停止運作，恕不另行通知。"
+  },
+  "Parse_locations_with_FamilySearch_Places": {
+    "message": "使用 FamilySearch Places 解析地點（實驗性功能）"
+  },
+  "Burial_locations_Title": {
+    "message": "安葬地點通常記錄為現今使用的地名，而非死亡時的歷史地名 - 如果您實際要去掃墓，這會很有用。僅影響 FamilySearch 對安葬地點的查詢；原始安葬日期和估算的安葬日期不受影響。"
+  },
+  "Use_current_location_name_for_burial": {
+    "message": "安葬地使用現今地名（而非歷史地名）"
+  },
+  "Move_cemetery_Title": {
+    "message": "某些記錄將墓地列在死亡地點中，而不是作為單獨的安葬地點。開啟此選項後，死亡地點開頭出現的墓地名稱將自動移至安葬地點。"
+  },
+  "Move_cemetery_info_from_death_to_burial_location": {
+    "message": "將墓地資訊從死亡地點移至安葬地點"
+  },
+  "Naming": {
+    "message": "姓名"
+  },
+  "Auto_populate_empty_birth_name_fields": {
+    "message": "自動填入空白的出生姓名欄位"
+  },
+  "Auto_fill_married_last_name": {
+    "message": "自動填入婚後姓氏"
+  },
+  "Parse_for_middle_names_automatically": {
+    "message": "自動辨識中間名"
+  },
+  "Auto_adjust_the_names_for_mixed_case": {
+    "message": "自動調整姓名的大小寫"
+  },
+  "Force_compound_lastname_to_lowercase": {
+    "message": "強制將複合姓氏轉為小寫"
+  },
+  "Default_children_to_likely_Geni_parent": {
+    "message": "預設將子女關聯到最可能的 Geni 父母"
+  },
+  "Default_deceased_profiles_to_public": {
+    "message": "預設將已故者的個人檔案設為公開"
+  },
+  "Add_reference_to_Geni_s_About_section": {
+    "message": "在 Geni 的「關於」區段新增來源"
+  },
+  "Display_the_Geni_side_data_by_default": {
+    "message": "預設顯示 Geni 端的資料"
+  },
+  "Family_Data": {
+    "message": "家庭資料"
+  },
+  "Deep_Research_for_full_details_takes_longer": {
+    "message": "深度研究以取得完整詳情（耗時較長）"
+  },
+  "Estimate_birth_years": {
+    "message": "估算出生/結婚/死亡/安葬年份"
+  },
+  "Average_generational_gap_years": {
+    "message": "平均世代差（年）："
+  },
+  "Average_spousal_age_gap_years": {
+    "message": "配偶平均年齡差（年）："
+  },
+  "Show_birth_death_years_in_dropdowns": {
+    "message": "在下拉選單中顯示出生/死亡年份"
+  },
+  "Note_Dates_that_contain_Between_Before_and_After___": {
+    "message": "注意：包含「介於」、「之前」和「之後」的日期不會在一致性檢查中進行比較。標示為「約」的日期會視為精確日期。"
+  },
+  "Run_consistency_checks_when_viewing_Geni_profiles": {
+    "message": "檢視 Geni 個人檔案時執行一致性檢查。"
+  },
+  "Consistency_Check_Information": {
+    "message": "一致性檢查資訊"
+  },
+  "Age_difference_between_partners_is_significant": {
+    "message": "伴侶之間的年齡差異較大"
+  },
+  "Maiden_name_same_as_husbands_last_name": {
+    "message": "出生姓氏與丈夫的姓氏相同"
+  },
+  "Husband_and_wife_death_dates_the_same": {
+    "message": "丈夫與妻子的死亡日期相同"
+  },
+  "Husband_death_date_same_as_marriage_date": {
+    "message": "丈夫的死亡日期與結婚日期相同"
+  },
+  "Wife_death_date_same_as_marriage_date": {
+    "message": "妻子的死亡日期與結婚日期相同"
+  },
+  "Born_after_marriage": {
+    "message": "出生於結婚之後"
+  },
+  "Died_before_marriage": {
+    "message": "死亡於結婚之前"
+  },
+  "Implausible_marriage_age_too_young": {
+    "message": "結婚年齡不合理：過於年輕"
+  },
+  "Siblings_ages_too_close_together": {
+    "message": "兄弟姊妹的年齡過於接近"
+  },
+  "Born_before_parent_birth": {
+    "message": "出生早於父母出生"
+  },
+  "Born_after_parent_death": {
+    "message": "出生於父母去世之後"
+  },
+  "Death_before_baptism_date": {
+    "message": "死亡日期早於洗禮日期"
+  },
+  "Death_after_burial_date": {
+    "message": "死亡日期晚於安葬日期"
+  },
+  "Parent_too_young_for_childs_birth": {
+    "message": "子女出生時父母年齡過小"
+  },
+  "Mother_too_old_for_childs_birth": {
+    "message": "子女出生時母親年齡過大"
+  },
+  "Born_before_parent_marriage": {
+    "message": "出生早於父母結婚"
+  },
+  "Excessive_Age": {
+    "message": "年齡過大"
+  },
+  "Born_after_death": {
+    "message": "出生於死亡之後"
+  },
+  "Name_contains_double_space": {
+    "message": "姓名中包含連續兩個空格"
+  },
+  "Name_contains_alias": {
+    "message": "姓名中包含別名"
+  },
+  "Name_contains_improper_use_of_uppercase_lowercase": {
+    "message": "姓名中的大小寫使用不正確"
+  },
+  "First_Name_ends_in_suffix_eg___": {
+    "message": "名字以姓名後綴結尾（例如 'i','ii','iii','iv','jr','sr'）"
+  },
+  "Salutation_or_relationship_in_title_eg___": {
+    "message": "頭銜欄位中包含稱謂或親屬關係（例如 'Mr', 'Mrs'）"
+  },
+  "Salutation_or_relationship_in_suffix_eg___": {
+    "message": "後綴欄位中包含稱謂或親屬關係（例如 'Mr', 'Mrs'）"
+  },
+  "Relationship_cycle_in_immediate_family": {
+    "message": "直系親屬中存在親屬關係循環"
+  },
+  "Check_date_formatting_for_inconsistent_values": {
+    "message": "檢查日期格式是否有不一致的值"
+  },
+  "Check_for_pending_data_conflict_resolution": {
+    "message": "檢查是否有待解決的資料衝突"
+  },
+  "Self_check_profile_for_inconsistent_dates_and_values": {
+    "message": "自動檢查個人檔案中的日期和值是否一致。"
+  },
+  "Check_name_fields_for_improper_values": {
+    "message": "檢查姓名欄位中是否有不正確的值"
+  },
+  "Check_name_fields_for_living_profiles": {
+    "message": "從快速修正中排除在世者的個人檔案"
+  },
+  "Check_profile_for_pending_data_conflicts": {
+    "message": "檢查個人檔案中是否有待處理的資料衝突"
+  },
+  "Check_date_values_for_irregular_formatting": {
+    "message": "檢查日期值是否有異常格式"
+  },
+  "Check_when_location_is_missing_a_country": {
+    "message": "檢查地點是否缺少國家"
+  },
+  "Maximum_year_to_be_private": {
+    "message": "可設為私人的最晚年份："
+  },
+  "Maximum_age": {
+    "message": "最大年齡："
+  },
+  "Check_the_dates_of_children_against_their_parents": {
+    "message": "將子女的日期與其父母的日期進行核對。"
+  },
+  "Check_child_is_born_after_parent_marriage": {
+    "message": "檢查子女是否出生於父母結婚之後"
+  },
+  "Age_the_parent_is_too_young_to_have_a_child": {
+    "message": "父母被視為年齡過小而不適合生育子女的年齡"
+  },
+  "Age_the_mother_is_too_old_to_have_a_child": {
+    "message": "母親被視為年齡過大而不適合生育子女的年齡"
+  },
+  "Check_the_values_of_partner_spouses_against_each_other": {
+    "message": "相互核對伴侶/配偶的值。"
+  },
+  "Identify_possible_maiden_name_copy_issues": {
+    "message": "識別複製出生姓氏時可能出現的問題"
+  },
+  "Age_the_spouse_is_too_young_to_be_married": {
+    "message": "配偶被視為年齡過小而不適合結婚的年齡"
+  },
+  "Maximum_age_difference_between_spouses": {
+    "message": "配偶之間的最大年齡差"
+  },
+  "Check_siblings_birth_are_over_": {
+    "message": "檢查兄弟姊妹的出生日期是否相隔超過 "
+  },
+  "_months_apart_excl_twins": {
+    "message": " 個月（雙胞胎除外）。"
+  },
+  "Display_Add_Biography_button_in_About": {
+    "message": "在「關於」中顯示「新增傳記」按鈕"
+  },
+  "Requires_a_page_refresh_to_take_effect": {
+    "message": "需要重新整理頁面才能生效"
+  },
+  "Export_Profiles_button_on_Project_Actions": {
+    "message": "在「專案操作」中顯示「匯出個人檔案」按鈕"
+  },
+  "Developed_by": {
+    "message": "開發者"
+  },
+  "Special_Thanks": {
+    "message": "特別感謝："
+  },
+  "Design": {
+    "message": "設計"
+  },
+  "Testing": {
+    "message": "測試"
+  },
+  "Documentation": {
+    "message": "文件"
+  },
+  "Support": {
+    "message": "支援"
+  },
+  "Infrastructure": {
+    "message": "基礎設施"
+  },
+  "Geni_Curator": {
+    "message": "Geni 管理員"
+  },
+  "Programming": {
+    "message": "程式設計"
+  },
+  "Disclaimer": {
+    "message": "免責聲明："
+  },
+  "Disclaimer_text1": {
+    "message": "您不得將本軟體用於任何非法目的，特別是您同意不會複製/發布任何侵犯著作權、誹謗、猥褻、辱罵、不雅、侵犯任何個人隱私或以其他方式違反任何服務條款的內容到 Geni。"
+  },
+  "Disclaimer_text2": {
+    "message": "在複製家譜內容時，您有責任從作品的創作者（如傳記或圖片）取得任何必要的許可。本軟體按「現狀」分發，不提供任何形式的明示或暗示的保證、條件或責任。"
+  },
+  "Disclaimer_text3": {
+    "message": "本軟體使用 Geni API，但不由 Geni, Inc. 營運或贊助。"
+  },
+  "Help": {
+    "message": "說明"
+  },
+  "Privacy_Policy": {
+    "message": "隱私權政策"
+  },
+  "Logout": {
+    "message": "登出"
+  },
+  "Set": {
+    "message": "設定"
+  },
+  "Submit": {
+    "message": "提交"
+  },
+  "Location_Update": {
+    "message": "地點更新"
+  },
+  "FamilySearch_lookup_year": {
+    "message": "FamilySearch 查詢年份："
+  },
+  "Pick_a_different_Geni_profile": {
+    "message": "選擇要複製到的其他 Geni 個人檔案"
+  },
+  "geoupdate_usingCurrentYearTitle": {
+    "message": "根據「安葬地使用現今地名」設定，使用目前年份而非歷史日期。"
+  },
+  "Suggest_a_New_Place_FamilySearch": {
+    "message": "建議新地點（FamilySearch）"
+  },
+  "Restore_Original_Location": {
+    "message": "還原原始地點"
+  },
+  "Geni_is_reporting_a_pending_Tree_Match": {
+    "message": "Geni 回報有待處理的家族樹比對"
+  },
+  "Profile_Data": {
+    "message": "個人檔案資料"
+  },
+  "Update_Profile": {
+    "message": "更新個人檔案"
+  },
+  "Geni_Data": {
+    "message": "Geni 資料"
+  },
+  "Warning_Geni_Data1": {
+    "message": "在此網站上使用 SmartCopy 是實驗性的，可能無法獲得完整支援。請謹慎操作，並在提交前徹底檢查資料。請在以下位置回報問題： "
+  },
+  "Warning_Geni_Data2": {
+    "message": "Geni 上的 SmartCopy 討論"
+  },
+  "One_pending_Tree_Match": {
+    "message": "一個待處理的家族樹比對"
+  },
+  "Family_Members": {
+    "message": "家庭成員"
+  },
+  "Parents": {
+    "message": "父母"
+  },
+  "expand_all": {
+    "message": "全部展開"
+  },
+  "Search_Geni_for_Parents": {
+    "message": "在 Geni 中搜尋父母"
+  },
+  "Siblings": {
+    "message": "兄弟姊妹"
+  },
+  "Partners": {
+    "message": "伴侶"
+  },
+  "Children": {
+    "message": "子女"
+  },
+  "Unknown_Relations": {
+    "message": "未知關係"
+  },
+  "Reading_Family_Data": {
+    "message": "正在讀取家庭資料"
+  },
+  "Skip_Deep_Research_for_this_run": {
+    "message": "跳過深度研究"
+  },
+  "Updating_Geni": {
+    "message": "正在更新 Geni"
+  },
+  "Please_log": {
+    "message": "請登入您的 Geni 帳戶以使用 SmartCopy。"
+  },
+  "Log_in_with_Geni": {
+    "message": "使用 Geni 登入"
+  },
+  "A_login_window_opened": {
+    "message": "登入視窗已開啟。請在那裡完成登入，然後再次點選 SmartCopy 圖示。"
+  },
+  "Add_to_History": {
+    "message": "新增至歷史記錄"
+  },
+  "Show_History": {
+    "message": "顯示歷史記錄"
+  },
+  "Clear_History": {
+    "message": "清除歷史記錄"
+  },
+  "File4": {
+    "message": "====================popup.js ========================================"
+  },
+  "switchOn": {
+    "message": "開啟"
+  },
+  "switchOff": {
+    "message": "關閉"
+  },
+  "circa": {
+    "message": "約"
+  },
+  "range": {
+    "message": "範圍"
+  },
+  "day": {
+    "message": "日"
+  },
+  "month": {
+    "message": "月"
+  },
+  "year": {
+    "message": "年"
+  },
+  "end_circa": {
+    "message": "結束約"
+  },
+  "end_day": {
+    "message": "結束日"
+  },
+  "end_month": {
+    "message": "結束月"
+  },
+  "end_year": {
+    "message": "結束年"
+  },
+  "place_name": {
+    "message": "地名"
+  },
+  "nicknames": {
+    "message": "暱稱"
+  },
+  "maiden_name": {
+    "message": "婚前姓氏"
+  },
+  "is_alive": {
+    "message": "在世"
+  },
+  "Notice___Please_Read": {
+    "message": "注意 - 請閱讀"
+  },
+  "SmartCopy_will_no_longer_do_geo_location_lookups___": {
+    "message": "由於 Google 服務的成本，SmartCopy 將不再自動執行地理位置查詢。雖然這不是個好消息，但 Geni 最近已支援在提交<i>之後</i>進行地理位置查詢。透過地點欄位提交一個地點時，Geni 會執行查詢並在網站上填入位置欄位。或者，您也可以在設定中指定自己的 Google API 金鑰。您仍然可以按一下地球圖示 $globe_icon$，在 SmartCopy 中手動填寫位置資料；如果您想停用 Geni 的地理位置查詢，也可以在 SmartCopy 設定中進行設定。",
+    "placeholders": {
+      "globe_icon": {
+        "content": "$1"
+      }
+    }
+  },
+  "Close": {
+    "message": "關閉"
+  },
+  "SmartCopy_does_not_currently_support_parsing": {
+    "message": "SmartCopy 目前不支援解析此頁面 / 網站 / 集合。"
+  },
+  "SmartCopy_was_unable_to_read": {
+    "message": "SmartCopy 無法讀取 Geni 的帳戶存取回應。請再試一次。"
+  },
+  "This_profile_is_not_in_the_World_Family_Tree": {
+    "message": "此個人檔案不在世界家族樹中。"
+  },
+  "Limited_Right": {
+    "message": "此使用者在 SmartCopy 中權限有限。"
+  },
+  "Grant_Tree_Building": {
+    "message": "授予建樹權限"
+  },
+  "Granting_tree_building_rights": {
+    "message": "授予建樹權限將允許此使用者透過 SmartCopy 向 Geni 家族樹新增個人檔案。如果您發現他們未負責任地使用該工具，可以撤銷權限。"
+  },
+  "This_user_has_rights": {
+    "message": "此使用者在 SmartCopy 中擁有建樹權限。"
+  },
+  "Revoke_Tree_Building": {
+    "message": "撤銷建樹權限"
+  },
+  "Tree_building_rights_were_granted_by": {
+    "message": "建樹權限由以下人員授予： "
+  },
+  "Restore_Tree_Building": {
+    "message": "還原建樹權限"
+  },
+  "Tree_building_rights_were_revoked_by": {
+    "message": "建樹權限由以下人員撤銷： "
+  },
+  "Continue_to_Research_this_Person": {
+    "message": "繼續研究此人"
+  },
+  "Invalid_Profile_Id": {
+    "message": "無效的個人檔案 ID - 請再試一次"
+  },
+  "Research_this_Person": {
+    "message": "研究此人"
+  },
+  "Loading___": {
+    "message": "載入中..."
+  },
+  "SmartCopy_is_having_difficulty_reading_the_page": {
+    "message": "SmartCopy 無法正常讀取此頁面。請嘗試重新整理頁面。"
+  },
+  "This_website_is_not_yet_supported_by_SmartCopy": {
+    "message": "SmartCopy 尚不支援此網站。"
+  },
+  "The_URL_or_ID_entered_failed_to_resolve": {
+    "message": "輸入的 URL 或 ID 無法解析。"
+  },
+  "SmartCopy_was_unable_to_retrieve": {
+    "message": "SmartCopy 無法從 Geni 擷取焦點個人檔案/家庭資料 "
+  },
+  "Try_Again": {
+    "message": "再試一次"
+  },
+  "Invalid_Response": {
+    "message": "（無效回應）。"
+  },
+  "Geni_Message": {
+    "message": "Geni 訊息： "
+  },
+  "No_Permissions": {
+    "message": "Geni 回覆您對焦點個人檔案沒有權限。該個人檔案可能是私人的且無法存取，或者您可能需要在 Geni 上重新驗證 SmartCopy。"
+  },
+  "Reauthenticate": {
+    "message": "您可以透過以下方式重新驗證： "
+  },
+  "Clicking_Here": {
+    "message": "點選這裡"
+  },
+  "Rerunning_SC": {
+    "message": "並重新執行 SmartCopy。"
+  },
+  "Problem_with_the_collection": {
+    "message": "集合發生問題 - 請附上頁面連結進行回報。"
+  },
+  "Use_of_SmartCopy": {
+    "message": "使用 SmartCopy 將家庭成員複製到 Geni 是受管理的。您可以 "
+  },
+  "Request_for_a_Curator": {
+    "message": " 向管理員申請此功能"
+  },
+  "SmartCopy_was_unable_to_determine": {
+    "message": "SmartCopy 無法判定用作複製目標的 Geni 個人檔案。"
+  },
+  "Select_the_profile_on_Geni": {
+    "message": "在 Geni 上選擇與此頁面焦點人物相符的個人檔案。"
+  },
+  "Set_Geni_Destination_Profile": {
+    "message": "設定 Geni 目標個人檔案"
+  },
+  "Relatives": {
+    "message": "親屬"
+  },
+  "SmartCopy": {
+    "message": "SmartCopy"
+  },
+  "History": {
+    "message": "歷史記錄："
+  },
+  "Error_injecting_script": {
+    "message": "注入指令碼時發生錯誤："
+  },
+  "Loading_Geni_Relatives": {
+    "message": "正在載入 Geni 親屬"
+  },
+  "Geni_ID_or_URL": {
+    "message": "Geni ID 或 URL"
+  },
+  "Set_Destination": {
+    "message": "設定目標"
+  },
+  "Select_from_History": {
+    "message": "從歷史記錄中選擇"
+  },
+  "Geni_has": {
+    "message": "Geni 有"
+  },
+  "HistoryLink_unreachable_message": {
+    "message": "無法連線至 HistoryLink 的登入服務。請檢查網路連線後再試一次。"
+  },
+  "collapse_all": {
+    "message": "全部摺疊"
+  },
+  "Hide_History": {
+    "message": "隱藏歷史記錄"
+  },
+  "Leaving_Window": {
+    "message": "在完成之前離開此視窗可能導致資料複製不完整"
+  },
+  "Geni_permission_denied_update": {
+    "message": "Geni 拒絕授權 - 無更新權限： "
+  },
+  "Geni_permission_denied_add": {
+    "message": "Geni 拒絕授權 - 無新增權限： "
+  },
+  "Skipped_No_Name": {
+    "message": "：已略過，未選擇姓名。同父異母/同母異父的兄弟姊妹？請先同步共同父母的另一位配偶，然後再試一次。"
+  },
+  "Add_Photo_Denied": {
+    "message": "Geni 拒絕新增照片的權限： "
+  },
+  "Geni_Tree_Updated": {
+    "message": "Geni 家族樹已更新"
+  },
+  "Reminder_Duplicate": {
+    "message": "提醒：可能存在重複"
+  },
+  "View_Profile": {
+    "message": "檢視個人檔案"
+  },
+  "Tree_View": {
+    "message": "家族樹檢視"
+  },
+  "View_Profil": {
+    "message": "檢視個人檔案"
+  },
+  "Invalid_ID": {
+    "message": "無效的個人檔案 ID - 請再試一次"
+  },
+  "This_update": {
+    "message": "本次更新： "
+  },
+  "Cancel_Change": {
+    "message": "取消變更焦點"
+  },
+  "Change_Focus": {
+    "message": "變更焦點個人檔案"
+  },
+  "Deep_Research_skipped_for_this_run": {
+    "message": "正在跳過剩餘查詢..."
+  },
+  "File5": {
+    "message": "====================research.js========================================"
+  },
+  "Other_Resources": {
+    "message": "其他資源"
+  },
+  "Unable_to_create_research_links_on_this_profile": {
+    "message": "無法在此個人檔案上建立研究連結。"
+  },
+  "Google_Search": {
+    "message": "Google 搜尋"
+  },
+  "NewsPapers": {
+    "message": "報紙"
+  },
+  "Books": {
+    "message": "書籍"
+  },
+  "Genealogy": {
+    "message": "家譜"
+  },
+  "Obituaries": {
+    "message": "訃告"
+  },
+  "Genealogies": {
+    "message": "家譜"
+  },
+  "MessageBoard": {
+    "message": "留言板"
+  },
+  "Geni_Search": {
+    "message": "Geni 搜尋"
+  },
+  "Collections": {
+    "message": "集合"
+  },
+  "Records": {
+    "message": "紀錄"
+  },
+  "Gravestones": {
+    "message": "墓碑"
+  },
+  "Publications": {
+    "message": "出版物"
+  },
+  "Name_Search": {
+    "message": "姓名搜尋"
+  },
+  "All_Collections": {
+    "message": "所有集合"
+  },
+  "Holocaust": {
+    "message": "猶太人大屠殺"
+  }
 }

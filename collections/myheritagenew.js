@@ -34,6 +34,18 @@ registerCollection({
             url = url.replace(/https?:\/\/www\.myheritage\..*?\//i, "https://www.myheritage.com/");
             this.reload = true;
         }
+        // #393 (live-reported, GuyKh): a non-English lang= query param
+        // (e.g. ?lang=RU) renders the Facts section's own labels ("Marriage
+        // to:", "Birth of son/daughter:") in that language - this file's
+        // relative-extraction and death-date parsing key off those exact
+        // English strings (factLabel === "marriage to:", etc.), so nothing
+        // in a non-English UI ever matches, silently losing family members
+        // and other data. Same fix shape already proven for Geneanet's own
+        // lang= parameter (collections/geneanet.js).
+        if (url.contains("lang=") && !url.contains("lang=en")) {
+            url = url.replace(/lang=.*?(?=&|$)/, "lang=en");
+            this.reload = true;
+        }
         return url;
     },
     "collectionMatch": function(url) {

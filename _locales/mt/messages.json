@@ -1,0 +1,1282 @@
+{
+  "File0": {
+    "message": "====================manifest.json & background.js===MT=v4.18.1===================================="
+  },
+  "appName": {
+    "message": "SmartCopy"
+  },
+  "appShortName": {
+    "message": "SmartCopy"
+  },
+  "appDesc": {
+    "message": "Għodda għall-kopjar ta' data ġenealoġika f'Geni."
+  },
+  "SC_Experimental": {
+    "message": "SmartCopy - appoġġ sperimentali għas-sit, iċċekkja r-riżultati"
+  },
+  "SC_Supported": {
+    "message": "SmartCopy - sit appoġġjat"
+  },
+  "File1": {
+    "message": "====================buildform.js========================================"
+  },
+  "Determining_Locations": {
+    "message": "Qed jiġu determinati l-postijiet"
+  },
+  "Title": {
+    "message": "Titlu"
+  },
+  "FFirst_Name": {
+    "message": "Isem"
+  },
+  "Middle_Name": {
+    "message": "Isem tan-nofs"
+  },
+  "Last_Name": {
+    "message": "Kunjom"
+  },
+  "Birth_Name": {
+    "message": "Isem tat-twelid"
+  },
+  "suffix": {
+    "message": "Suffiss"
+  },
+  "Display_Name": {
+    "message": "Isem muri"
+  },
+  "Also_Known_As": {
+    "message": "Magħruf ukoll bħala"
+  },
+  "Gender": {
+    "message": "Sess"
+  },
+  "Male": {
+    "message": "Raġel"
+  },
+  "Female": {
+    "message": "Mara"
+  },
+  "Unknown": {
+    "message": "Mhux magħruf"
+  },
+  "Deceased": {
+    "message": "Mejjet"
+  },
+  "Living": {
+    "message": "Ħaj"
+  },
+  "Vital": {
+    "message": "Vitali"
+  },
+  "LLiving": {
+    "message": "Ħaj"
+  },
+  "Privacy": {
+    "message": "Privatezza"
+  },
+  "City": {
+    "message": "Belt"
+  },
+  "County": {
+    "message": "Kontea"
+  },
+  "State": {
+    "message": "Stat/Reġjun"
+  },
+  "Country": {
+    "message": "Pajjiż"
+  },
+  "Latitude": {
+    "message": "Latitudni:"
+  },
+  "Longitude": {
+    "message": "Lonġitudni:"
+  },
+  "Birth": {
+    "message": "Twelid"
+  },
+  "Death": {
+    "message": "Mewt"
+  },
+  "Alias": {
+    "message": "Psewdonimu"
+  },
+  "names": {
+    "message": "ismijiet"
+  },
+  "living_status": {
+    "message": "status tal-ħajja"
+  },
+  "Birth_Date": {
+    "message": "Data tat-twelid:"
+  },
+  "Baptism_Date": {
+    "message": "Data tal-magħmudija:"
+  },
+  "Death_Date": {
+    "message": "Data tal-mewt:"
+  },
+  "Burial_Date": {
+    "message": "Data tad-difna:"
+  },
+  "Marriage_Date": {
+    "message": "Data taż-żwieġ:"
+  },
+  "Divorce_Date": {
+    "message": "Data tad-divorzju:"
+  },
+  "Birth_Location": {
+    "message": "Post tat-twelid:"
+  },
+  "Baptism_Location": {
+    "message": "Post tal-magħmudija:"
+  },
+  "Death_Location": {
+    "message": "Post tal-mewt:"
+  },
+  "Burial_Location": {
+    "message": "Post tad-difna:"
+  },
+  "Marriage_Location": {
+    "message": "Post taż-żwieġ:"
+  },
+  "Divorce_Location": {
+    "message": "Post tad-divorzju:"
+  },
+  "Death_Cause": {
+    "message": "Kawża tal-mewt:"
+  },
+  "Hiding_Unused_Fields": {
+    "message": " ▾ Aħbi l-oqsma mhux użati"
+  },
+  "Showing_All_Fields": {
+    "message": " ▸ Uri l-oqsma kollha"
+  },
+  "About": {
+    "message": "Dwar"
+  },
+  "Location_lookup_may_be_incorrect": {
+    "message": "It-tfittxija tal-post tista' tkun żbaljata."
+  },
+  "Location_lookup_failed": {
+    "message": "It-tfittxija tal-post falliet."
+  },
+  "Toggle_Geolocation": {
+    "message": "Aqleb il-ġeolokazzjoni"
+  },
+  "Edit_Location": {
+    "message": "Editja l-post"
+  },
+  "Copy_Coordinates": {
+    "message": "Ikkopja l-koordinati"
+  },
+  "Disabled": {
+    "message": "Diżattivat"
+  },
+  "Profile_Update_Disabled": {
+    "message": "Aġġornament tal-profil diżattivat: qabel l-1600 jew qabel l-1000 (Kuratur)"
+  },
+  "Pre_1600": {
+    "message": "qabel l-1600 - diżattivat"
+  },
+  "Half_sibling": {
+    "message": "nofs aħwa"
+  },
+  "Ambiguous_Date": {
+    "message": "Data ambigwa"
+  },
+  "Action": {
+    "message": "Azzjoni:"
+  },
+  "This_profile_is_locked": {
+    "message": "Dan il-profil huwa msakkar - m'għandekx permess tal-editjar, għalhekk l-oqsma kollha huma diżattivati"
+  },
+  "Place": {
+    "message": "Post"
+  },
+  "Update_location_resubmit_to_FamilySearch": {
+    "message": "Aġġorna l-post u/jew is-sena, imbagħad erġa' ibgħat lit-tfittxija tal-postijiet storiċi ta' FamilySearch."
+  },
+  "Update_location_resubmit_to_Google": {
+    "message": "Aġġorna l-post u erġa' ibgħatu lil Google għall-ġeolokazzjoni."
+  },
+  "PParent": {
+    "message": "Ġenitur"
+  },
+  "SSibling": {
+    "message": "Aħwa"
+  },
+  "Spouse": {
+    "message": "Konjuġi"
+  },
+  "Child": {
+    "message": "Tifel/Tifla"
+  },
+  "FFather": {
+    "message": "Missier"
+  },
+  "BBrother": {
+    "message": "Ħu"
+  },
+  "HHusband": {
+    "message": "Raġel"
+  },
+  "Son": {
+    "message": "Iben"
+  },
+  "MMother": {
+    "message": "Omm"
+  },
+  "Sister": {
+    "message": "Oħt"
+  },
+  "WWife": {
+    "message": "Mara"
+  },
+  "Daughter": {
+    "message": "Bint"
+  },
+  "Update": {
+    "message": "Aġġorna"
+  },
+  "Add": {
+    "message": "Żid"
+  },
+  "Add_Profile": {
+    "message": "Żid profil"
+  },
+  "Public": {
+    "message": "Pubbliku"
+  },
+  "Private": {
+    "message": "Privat"
+  },
+  "File2": {
+    "message": "====================content.js========================================"
+  },
+  "Add_Biography": {
+    "message": "Żid bijografija"
+  },
+  "Actions": {
+    "message": "Azzjonijiet"
+  },
+  "Export_Profiles": {
+    "message": "Esporta l-profili"
+  },
+  "numFamilyMembersBornBeforeYearAreSetAsPrivate": {
+    "message": "$count$ membri tal-familja mwielda qabel madwar $year$ huma stabbiliti bħala privati.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "year": {
+        "content": "$2"
+      }
+    }
+  },
+  "makePublic": {
+    "message": "agħmel pubbliku"
+  },
+  "personWasBornBeforeYearAndIsSetAsPrivate": {
+    "message": "$person$ twieled/twieldet qabel madwar $year$ u huwa/hija stabbilit/a bħala privat/a.",
+    "placeholders": {
+      "person": {
+        "content": "$1"
+      },
+      "year": {
+        "content": "$2"
+      }
+    }
+  },
+  "More_than_": {
+    "message": "Aktar minn "
+  },
+  "_year_age_difference_between_": {
+    "message": " snin differenza fl-età bejn "
+  },
+  "_and_": {
+    "message": " u "
+  },
+  "Birth_Surname_of_": {
+    "message": "Kunjom tat-twelid ta' "
+  },
+  "_is_the_same_as_the_last_name_of_": {
+    "message": " huwa l-istess bħall-kunjom ta' "
+  },
+  "Death_date_of_": {
+    "message": "Data tal-mewt ta' "
+  },
+  "_is_the_same_as_the_death_date_of_": {
+    "message": " hija l-istess bħad-data tal-mewt ta' "
+  },
+  "_is_the_same_as_": {
+    "message": " huwa l-istess bħal "
+  },
+  "_marriage_date": {
+    "message": " data taż-żwieġ"
+  },
+  "_born_after_": {
+    "message": " twieled/twieldet wara "
+  },
+  "_died_before_": {
+    "message": " miet/mietet qabel "
+  },
+  "_is_under_": {
+    "message": " huwa taħt "
+  },
+  "_years_old_for_": {
+    "message": " snin fl-età ta' "
+  },
+  "_marriage": {
+    "message": " żwieġ"
+  },
+  "Birth_date_of_": {
+    "message": "Data tat-twelid ta' "
+  },
+  "_are_within_": {
+    "message": " huma fi ħdan "
+  },
+  "_months": {
+    "message": " xhur"
+  },
+  "_born_before_the_birth_of_": {
+    "message": " twieled/twieldet qabel it-twelid ta' "
+  },
+  "_born_after_the_death_of_": {
+    "message": " twieled/twieldet wara l-mewt ta' "
+  },
+  "_years_old_for_the_birth_of_": {
+    "message": " snin fl-età tat-twelid ta' "
+  },
+  "_is_over_": {
+    "message": " huwa aktar minn "
+  },
+  "_born_before_the_marriage_of_": {
+    "message": " twieled/twieldet qabel iż-żwieġ ta' "
+  },
+  "_parents_": {
+    "message": " ġenituri "
+  },
+  "_has_pending_": {
+    "message": " għandu/għandha pendenti "
+  },
+  "data_conflicts": {
+    "message": "kunflitti tad-data"
+  },
+  "The_age_of_": {
+    "message": "L-età ta' "
+  },
+  "_exceeds_": {
+    "message": " taqbeż "
+  },
+  "_years": {
+    "message": " snin"
+  },
+  "_is_after_": {
+    "message": " hija wara "
+  },
+  "_death_date": {
+    "message": " data tal-mewt"
+  },
+  "Baptism_date_of_": {
+    "message": "Data tal-magħmudija ta' "
+  },
+  "_is_before_": {
+    "message": " hija qabel "
+  },
+  "_birth_date": {
+    "message": " data tat-twelid"
+  },
+  "_burial_date": {
+    "message": " data tad-difna"
+  },
+  "_contains_a_double_space_in_": {
+    "message": " fih spazju doppju fi "
+  },
+  "fixSpace": {
+    "message": "sewwi l-ispazju"
+  },
+  "noPermission": {
+    "message": "l-ebda permess biex isewwi"
+  },
+  "_contains_a_double_or_trailing_space_in_": {
+    "message": " fih spazju doppju jew spazju finali fi "
+  },
+  "_names": {
+    "message": " ismijiet"
+  },
+  "_contains_an_alias_in_": {
+    "message": " fih psewdonimu fi "
+  },
+  "first_name": {
+    "message": "isem"
+  },
+  "contains_incorrect_uppercase_lowercase_in_name_default": {
+    "message": "$person$ fih użu żbaljat ta' ittri kbar/żgħar fl-isem $pronoun$.",
+    "placeholders": {
+      "person": {
+        "content": "$1"
+      },
+      "pronoun": {
+        "content": "$2"
+      }
+    }
+  },
+  "fixCase": {
+    "message": "sewwi l-każ"
+  },
+  "_appears_to_contain_a_suffix_in_": {
+    "message": " jidher li fih suffiss fi "
+  },
+  "_first_name": {
+    "message": " isem"
+  },
+  "fixSuffix": {
+    "message": "sewwi s-suffiss"
+  },
+  "contains_improper_use_of_salutation_in_": {
+    "message": "fih użu mhux xieraq ta' tislima fi"
+  },
+  "_title": {
+    "message": " titlu"
+  },
+  "fixTitle": {
+    "message": "sewwi t-titlu"
+  },
+  "_contains_improper_use_of_relationship_in_": {
+    "message": " fih użu mhux xieraq ta' relazzjoni fi "
+  },
+  "_contains_improper_use_of_a_numbering_scheme_in_": {
+    "message": " fih użu mhux xieraq ta' skema tan-numri fi "
+  },
+  "_birth_surname": {
+    "message": " kunjom tat-twelid"
+  },
+  "fixName": {
+    "message": "sewwi l-isem"
+  },
+  "_contains_improper_use_of_salutation_in_": {
+    "message": " fih użu mhux xieraq ta' tislima fi "
+  },
+  "_suffix": {
+    "message": " suffiss"
+  },
+  "claimed": {
+    "message": "mitlub"
+  },
+  "consistencyCheckLiving": {
+    "message": "ħaj"
+  },
+  "_is_in_a_relationship_cycle_within_the_immediate_family": {
+    "message": " jinsab fiċ-ċiklu tar-relazzjoni fil-familja immedjata"
+  },
+  "_contains_an_invalid_": {
+    "message": " fih invalidu "
+  },
+  "_date_month_greater_than_12": {
+    "message": " data, ix-xahar huwa akbar minn 12."
+  },
+  "_date_day_greater_than_31": {
+    "message": " data, il-jum huwa akbar minn 31."
+  },
+  "_date": {
+    "message": " data"
+  },
+  "_contains_an_incomplete_": {
+    "message": " fih mhux komplut "
+  },
+  "_date_missing_month": {
+    "message": " data, nieqes ix-xahar."
+  },
+  "_date_missing_year": {
+    "message": " data, nieqsa s-sena."
+  },
+  "_contains_a_": {
+    "message": " fih "
+  },
+  "_location_without_a_country": {
+    "message": " post mingħajr pajjiż"
+  },
+  "Fix_All_Case_Issues": {
+    "message": "Seewwi kollha"
+  },
+  "consistencyCheck": {
+    "message": "Verifika tal-konsistenza"
+  },
+  "fixed": {
+    "message": "imsewwi"
+  },
+  "her": {
+    "message": "tagħha"
+  },
+  "his": {
+    "message": "tiegħu"
+  },
+  "their": {
+    "message": "tagħhom"
+  },
+  "mother": {
+    "message": "omm"
+  },
+  "father": {
+    "message": "missier"
+  },
+  "parent": {
+    "message": "ġenitur"
+  },
+  "sister": {
+    "message": "oħt"
+  },
+  "brother": {
+    "message": "ħu"
+  },
+  "sibling": {
+    "message": "aħwa"
+  },
+  "partner": {
+    "message": "sieħeb/sieħba"
+  },
+  "wife": {
+    "message": "mara"
+  },
+  "husband": {
+    "message": "raġel"
+  },
+  "File3": {
+    "message": "====================popup.html========================================"
+  },
+  "Discussion": {
+    "message": "Diskussjoni"
+  },
+  "Information": {
+    "message": "Informazzjoni"
+  },
+  "Leaderboard": {
+    "message": "Klassifika"
+  },
+  "HistoryLink": {
+    "message": "Għodod HistoryLink"
+  },
+  "Forest_Density_Calculator": {
+    "message": "Kalkulatur tad-densità"
+  },
+  "History_Search": {
+    "message": "Tfittxija storika"
+  },
+  "Ancestor_Graph": {
+    "message": "Grafika tal-antenati"
+  },
+  "Descendant_Graph": {
+    "message": "Grafika tad-dixxendenti"
+  },
+  "Path_To_User": {
+    "message": "Mogħdija lejn l-utent"
+  },
+  "Configuration": {
+    "message": "Konfigurazzjoni"
+  },
+  "Copy_Preferences": {
+    "message": "Preferenzi tal-kopjar"
+  },
+  "Consistency_Checks": {
+    "message": "Verifiki tal-konsistenza"
+  },
+  "Geni_Customization": {
+    "message": "Personalizzazzjoni ta' Geni"
+  },
+  "Selection": {
+    "message": "Għażla"
+  },
+  "Simplify_form_by_hiding_unused_fields": {
+    "message": "Issimplifika l-formola billi taħbi l-oqsma mhux użati"
+  },
+  "Enable_photo_checkbox_auto_selection": {
+    "message": "Ippermetti l-għażla awtomatika tal-kaxxa tar-ritratti"
+  },
+  "Reminder_user_responsible": {
+    "message": "Tfakkira: L-utent huwa responsabbli għall-ksib ta' kull permess meħtieġ mingħand il-fotografu meta jikkopja x-xbihat."
+  },
+  "Exclude_private_profile_auto_select": {
+    "message": "Teskludi l-għażla awtomatika tal-profil <private>"
+  },
+  "Est_burial_date_from_death_if_location": {
+    "message": "Stima d-data tad-difna mill-data tal-mewt jekk ikun hemm post"
+  },
+  "This_change_will_take_effect_at_next_use": {
+    "message": "Dan il-bidla se tidħol fis-seħħ fl-użu li jmiss."
+  },
+  "Location": {
+    "message": "Post"
+  },
+  "Enable_Google_Geocoding": {
+    "message": "Ippermetti l-Google Geocoding"
+  },
+  "API_key": {
+    "message": "Ċavetta API"
+  },
+  "Save": {
+    "message": "Salva"
+  },
+  "Location_edit_Title": {
+    "message": "Mitfi (default): l-editjar tal-post jagħżel minn qabel biss dawk l-oqsma li fil-fatt ġew riżolti għal valur, u jipproteġi data ta' Geni eżistenti iktar sinjura. Mixgħul: jagħżel minn qabel kull qasam, anke dawk li ġew riżolti vojta, sabiex korrezzjoni dejjem tneħħi wkoll valur preċedenti antik."
+  },
+  "Location_edit_pre_selects_all_fields": {
+    "message": "L-editjar tal-post jagħżel minn qabel l-oqsma kollha"
+  },
+  "Parse_locations_Title": {
+    "message": "Sperimentali: juża endpoint beta ta' FamilySearch mhux awtentikat mingħajr garanzija ta' appoġġ - jista' jinbidel jew jieqaf jaħdem mingħajr avviż."
+  },
+  "Parse_locations_with_FamilySearch_Places": {
+    "message": "Ipparsja l-postijiet b'FamilySearch Places (sperimentali)"
+  },
+  "Burial_locations_Title": {
+    "message": "Il-postijiet tad-difna ġeneralment jiġu rreġistrati taħt l-isem tal-post użat illum, mhux l-isem storiku fil-ħin tal-mewt - utli jekk fil-fatt tmur iżżur il-qabar. Jaffettwa biss it-tfittxija ta' FamilySearch għall-post tad-difna; id-data tad-difna tas-sors u d-data tad-difna stmata mhumiex affettwati."
+  },
+  "Use_current_location_name_for_burial": {
+    "message": "Uża l-isem attwali għall-post tad-difna (kontra dak storiku)"
+  },
+  "Move_cemetery_Title": {
+    "message": "Xi rekords jelenkaw iċ-ċimiterju bħala parti mill-post tal-mewt minflok bħala post tad-difna separat. Meta jkun mixgħul, isem ta' ċimiterju misjub fil-bidu tal-post tal-mewt jiġi mċaqlaq awtomatikament għall-post tad-difna."
+  },
+  "Move_cemetery_info_from_death_to_burial_location": {
+    "message": "Mexxi ċ-ċimiterju mill-post tal-mewt għall-post tad-difna"
+  },
+  "Naming": {
+    "message": "Ismijiet"
+  },
+  "Auto_populate_empty_birth_name_fields": {
+    "message": "Imla awtomatikament l-oqsma vojta tal-isem tat-twelid"
+  },
+  "Auto_fill_married_last_name": {
+    "message": "Imla awtomatikament il-kunjom miżżewweġ"
+  },
+  "Parse_for_middle_names_automatically": {
+    "message": "Identifika awtomatikament l-ismijiet tan-nofs"
+  },
+  "Auto_adjust_the_names_for_mixed_case": {
+    "message": "Aġġusta awtomatikament l-ismijiet għall-każ imħallat"
+  },
+  "Force_compound_lastname_to_lowercase": {
+    "message": "Ġiegħel kunjom kompost għall-ittri żgħar"
+  },
+  "Default_children_to_likely_Geni_parent": {
+    "message": "Bil-default, qabbad lit-tfal mal-ġenitur Geni probabbli"
+  },
+  "Default_deceased_profiles_to_public": {
+    "message": "Bil-default, agħmel il-profili tal-mejtin pubbliċi"
+  },
+  "Add_reference_to_Geni_s_About_section": {
+    "message": "Żid referenza fit-taqsima Dwar ta' Geni"
+  },
+  "Display_the_Geni_side_data_by_default": {
+    "message": "Uri d-data tan-naħa ta' Geni bil-default"
+  },
+  "Family_Data": {
+    "message": "Data tal-familja"
+  },
+  "Deep_Research_for_full_details_takes_longer": {
+    "message": "Riċerka profonda għad-dettalji sħaħ (tieħu iżjed ħin)"
+  },
+  "Estimate_birth_years": {
+    "message": "Stima tas-snin tat-twelid/żwieġ/mewt/difna"
+  },
+  "Average_generational_gap_years": {
+    "message": "Differenza medja ġenerazzjonali (snin):"
+  },
+  "Average_spousal_age_gap_years": {
+    "message": "Differenza medja fl-età tal-konjuġi (snin):"
+  },
+  "Show_birth_death_years_in_dropdowns": {
+    "message": "Uri s-snin tat-twelid/mewt fil-menu dropdown"
+  },
+  "Note_Dates_that_contain_Between_Before_and_After___": {
+    "message": "Nota: Id-dati li fihom Bejn, Qabel, u Wara mhumiex imqabbla fil-verifiki tal-konsistenza. Id-dati b'Madwar huma kkunsidrati bħala dati eżatti."
+  },
+  "Run_consistency_checks_when_viewing_Geni_profiles": {
+    "message": "Mexxi l-verifiki tal-konsistenza meta tara l-profili ta' Geni."
+  },
+  "Consistency_Check_Information": {
+    "message": "Informazzjoni dwar il-verifika tal-konsistenza"
+  },
+  "Age_difference_between_partners_is_significant": {
+    "message": "Id-differenza fl-età bejn is-sħab hija sinifikanti"
+  },
+  "Maiden_name_same_as_husbands_last_name": {
+    "message": "Il-kunjom xebba huwa l-istess bħall-kunjom tar-raġel"
+  },
+  "Husband_and_wife_death_dates_the_same": {
+    "message": "Id-dati tal-mewt tar-raġel u l-mara huma l-istess"
+  },
+  "Husband_death_date_same_as_marriage_date": {
+    "message": "Id-data tal-mewt tar-raġel hija l-istess bħad-data taż-żwieġ"
+  },
+  "Wife_death_date_same_as_marriage_date": {
+    "message": "Id-data tal-mewt tal-mara hija l-istess bħad-data taż-żwieġ"
+  },
+  "Born_after_marriage": {
+    "message": "Imwieled/imwielda wara ż-żwieġ"
+  },
+  "Died_before_marriage": {
+    "message": "Miet/mietet qabel iż-żwieġ"
+  },
+  "Implausible_marriage_age_too_young": {
+    "message": "Età taż-żwieġ mhux plawsibbli, wisq żgħira"
+  },
+  "Siblings_ages_too_close_together": {
+    "message": "L-etajiet tal-aħwa huma wisq qrib xulxin"
+  },
+  "Born_before_parent_birth": {
+    "message": "Imwieled/imwielda qabel it-twelid tal-ġenitur"
+  },
+  "Born_after_parent_death": {
+    "message": "Imwieled/imwielda wara l-mewt tal-ġenitur"
+  },
+  "Death_before_baptism_date": {
+    "message": "Mewt qabel id-data tal-magħmudija"
+  },
+  "Death_after_burial_date": {
+    "message": "Mewt wara d-data tad-difna"
+  },
+  "Parent_too_young_for_childs_birth": {
+    "message": "Il-ġenitur kien wisq żgħir fit-twelid tat-tifel/tifla"
+  },
+  "Mother_too_old_for_childs_birth": {
+    "message": "L-omm kienet wisq anzjana fit-twelid tat-tifel/tifla"
+  },
+  "Born_before_parent_marriage": {
+    "message": "Imwieled/imwielda qabel iż-żwieġ tal-ġenituri"
+  },
+  "Excessive_Age": {
+    "message": "Età eċċessiva"
+  },
+  "Born_after_death": {
+    "message": "Imwieled/imwielda wara l-mewt"
+  },
+  "Name_contains_double_space": {
+    "message": "L-isem fih spazju doppju"
+  },
+  "Name_contains_alias": {
+    "message": "L-isem fih psewdonimu"
+  },
+  "Name_contains_improper_use_of_uppercase_lowercase": {
+    "message": "L-isem fih użu mhux xieraq ta' ittri kbar/żgħar"
+  },
+  "First_Name_ends_in_suffix_eg___": {
+    "message": "L-isem jispiċċa b'suffiss (eż. 'i','ii','iii','iv','jr','sr')"
+  },
+  "Salutation_or_relationship_in_title_eg___": {
+    "message": "Tislima jew relazzjoni fit-titlu (eż. 'Mr', 'Mrs')"
+  },
+  "Salutation_or_relationship_in_suffix_eg___": {
+    "message": "Tislima jew relazzjoni fis-suffiss (eż. 'Mr', 'Mrs')"
+  },
+  "Relationship_cycle_in_immediate_family": {
+    "message": "Ċiklu ta' relazzjoni fil-familja immedjata"
+  },
+  "Check_date_formatting_for_inconsistent_values": {
+    "message": "Iċċekkja l-format tad-dati għal valuri mhux konsistenti"
+  },
+  "Check_for_pending_data_conflict_resolution": {
+    "message": "Iċċekkja għal riżoluzzjoni pendenti ta' kunflitti tad-data"
+  },
+  "Self_check_profile_for_inconsistent_dates_and_values": {
+    "message": "Awto-verifika tal-profil għal dati u valuri mhux konsistenti."
+  },
+  "Check_name_fields_for_improper_values": {
+    "message": "Iċċekkja l-oqsma tal-ismijiet għal valuri mhux xierqa"
+  },
+  "Check_name_fields_for_living_profiles": {
+    "message": "Teskludi l-profili tal-ħajjin mit-tiswija rapida"
+  },
+  "Check_profile_for_pending_data_conflicts": {
+    "message": "Iċċekkja l-profil għal kunflitti tad-data pendenti"
+  },
+  "Check_date_values_for_irregular_formatting": {
+    "message": "Iċċekkja l-valuri tad-dati għal format irregolari"
+  },
+  "Check_when_location_is_missing_a_country": {
+    "message": "Iċċekkja meta l-post ikun nieqes minn pajjiż"
+  },
+  "Maximum_year_to_be_private": {
+    "message": "L-aħħar sena biex tkun privata:"
+  },
+  "Maximum_age": {
+    "message": "L-età massima:"
+  },
+  "Check_the_dates_of_children_against_their_parents": {
+    "message": "Iċċekkja d-dati tat-tfal kontra dawk tal-ġenituri tagħhom."
+  },
+  "Check_child_is_born_after_parent_marriage": {
+    "message": "Iċċekkja li t-tifel/tifla twieled/twieldet wara ż-żwieġ tal-ġenituri"
+  },
+  "Age_the_parent_is_too_young_to_have_a_child": {
+    "message": "L-età li taħtha l-ġenitur huwa kkunsidrat wisq żgħir biex ikollu tifel/tifla"
+  },
+  "Age_the_mother_is_too_old_to_have_a_child": {
+    "message": "L-età li fuqha l-omm hija kkunsidrata wisq anzjana biex ikollha tifel/tifla"
+  },
+  "Check_the_values_of_partner_spouses_against_each_other": {
+    "message": "Iċċekkja l-valuri tas-sħab/konjuġi kontra xulxin."
+  },
+  "Identify_possible_maiden_name_copy_issues": {
+    "message": "Identifika problemi possibbli tal-kopjar tal-kunjom xebba"
+  },
+  "Age_the_spouse_is_too_young_to_be_married": {
+    "message": "L-età li taħtha l-konjuġi huwa kkunsidrat wisq żgħir biex jiżżewweġ"
+  },
+  "Maximum_age_difference_between_spouses": {
+    "message": "Differenza massima fl-età bejn il-konjuġi"
+  },
+  "Check_siblings_birth_are_over_": {
+    "message": "Iċċekkja li t-twelid tal-aħwa huwa fuq "
+  },
+  "_months_apart_excl_twins": {
+    "message": " xhur 'il bogħod (esklużi t-tewmin)."
+  },
+  "Display_Add_Biography_button_in_About": {
+    "message": "Uri l-buttuna Żid bijografija fid-Dwar"
+  },
+  "Requires_a_page_refresh_to_take_effect": {
+    "message": "Jirrikjedi aġġornament tal-paġna biex jidħol fis-seħħ"
+  },
+  "Export_Profiles_button_on_Project_Actions": {
+    "message": "Buttuna Esporta l-profili fuq l-Azzjonijiet tal-Proġett"
+  },
+  "Developed_by": {
+    "message": "Żviluppat minn"
+  },
+  "Special_Thanks": {
+    "message": "Ringrazzjamenti speċjali:"
+  },
+  "Design": {
+    "message": "Disinn"
+  },
+  "Testing": {
+    "message": "Testjar"
+  },
+  "Documentation": {
+    "message": "Dokumentazzjoni"
+  },
+  "Support": {
+    "message": "Appoġġ"
+  },
+  "Infrastructure": {
+    "message": "Infrastruttura"
+  },
+  "Geni_Curator": {
+    "message": "Kuratur ta' Geni"
+  },
+  "Programming": {
+    "message": "Programmar"
+  },
+  "Disclaimer": {
+    "message": "Ċaħda ta' responsabbiltà:"
+  },
+  "Disclaimer_text1": {
+    "message": "M'għandekx tuża dan is-software għal skopijiet illegali u b'mod partikolari taqbel li m'intix se tikkopja / tippubblika xi kontenut fuq Geni li jkun qed jikser id-drittijiet tal-awtur, li jkun malafamanti, oxxen, abbużiv, mhux deċenti, jew li jikser il-privatezza ta' xi persuna jew mod ieħor jikser xi termini tas-servizz."
+  },
+  "Disclaimer_text2": {
+    "message": "Int responsabbli li tikseb kull permess meħtieġ mingħand il-ħallieq ta' xogħol, bħal bijografiji jew xbihat, meta tikkopja kontenut ġenealoġiku. Dan is-software huwa mqassam fuq BAŻI «KIF INHU», MINGĦAJR GARANZIJI, KUNDIZZJONIJIET JEW RESPONSABBILTAJIET TA' XEJN, kemm espressi kif ukoll impliċiti."
+  },
+  "Disclaimer_text3": {
+    "message": "Dan is-software juża l-API ta' Geni iżda mhuwiex operat jew sponsorjat minn Geni, Inc."
+  },
+  "Help": {
+    "message": "Għajnuna"
+  },
+  "Privacy_Policy": {
+    "message": "Politika tal-privatezza"
+  },
+  "Logout": {
+    "message": "Oħroġ"
+  },
+  "Set": {
+    "message": "Issettja"
+  },
+  "Submit": {
+    "message": "Ibgħat"
+  },
+  "Location_Update": {
+    "message": "Aġġornament tal-post"
+  },
+  "FamilySearch_lookup_year": {
+    "message": "Sena tat-tfittxija f'FamilySearch:"
+  },
+  "Pick_a_different_Geni_profile": {
+    "message": "Agħżel profil Geni differenti biex tikkopja fih"
+  },
+  "geoupdate_usingCurrentYearTitle": {
+    "message": "Qed tintuża s-sena attwali minflok id-data storika, skont l-issettjar 'Uża l-isem attwali għall-post tad-difna'."
+  },
+  "Suggest_a_New_Place_FamilySearch": {
+    "message": "Issuġġerixxi Post Ġdid (FamilySearch)"
+  },
+  "Restore_Original_Location": {
+    "message": "Irrestawra l-Post Oriġinali"
+  },
+  "Geni_is_reporting_a_pending_Tree_Match": {
+    "message": "Geni qed jirrapporta Qbil tas-Siġra pendenti"
+  },
+  "Profile_Data": {
+    "message": "Data tal-Profil"
+  },
+  "Update_Profile": {
+    "message": "Aġġorna l-Profil"
+  },
+  "Geni_Data": {
+    "message": "Data ta' Geni"
+  },
+  "Warning_Geni_Data1": {
+    "message": "L-użu ta' SmartCopy fuq dan is-sit hija sperimentali u tista' ma tkunx appoġġjata bis-sħiħ. Jekk jogħġbok oqgħod attent u rrevedi d-data bir-reqqa qabel tibgħat. Irrapporta l-problemi fi "
+  },
+  "Warning_Geni_Data2": {
+    "message": "diskussjoni ta' SmartCopy fuq Geni"
+  },
+  "One_pending_Tree_Match": {
+    "message": "Qbil wieħed tas-Siġra pendenti"
+  },
+  "Family_Members": {
+    "message": "Membri tal-Familja"
+  },
+  "Parents": {
+    "message": "Ġenituri"
+  },
+  "expand_all": {
+    "message": "wessa' kollha"
+  },
+  "Search_Geni_for_Parents": {
+    "message": "Fittex il-Ġenituri fuq Geni"
+  },
+  "Siblings": {
+    "message": "Aħwa"
+  },
+  "Partners": {
+    "message": "Sħab"
+  },
+  "Children": {
+    "message": "Tfal"
+  },
+  "Unknown_Relations": {
+    "message": "Relazzjonijiet Mhux Magħrufa"
+  },
+  "Reading_Family_Data": {
+    "message": "Qed jinqara d-Data tal-Familja"
+  },
+  "Skip_Deep_Research_for_this_run": {
+    "message": "Aqbeż ir-Riċerka Profonda"
+  },
+  "Updating_Geni": {
+    "message": "Qed jiġi Aġġornat Geni"
+  },
+  "Please_log": {
+    "message": "Jekk jogħġbok illoggja fil-kont Geni tiegħek biex tuża SmartCopy."
+  },
+  "Log_in_with_Geni": {
+    "message": "Illoggja ma' Geni"
+  },
+  "A_login_window_opened": {
+    "message": "Nfetħet tieqa tal-login. Lesti l-login hemmhekk, imbagħad ikklikkja l-ikona SmartCopy mill-ġdid."
+  },
+  "Add_to_History": {
+    "message": "Żid mal-Istorja"
+  },
+  "Show_History": {
+    "message": "Uri l-Istorja"
+  },
+  "Clear_History": {
+    "message": "Ħassar l-Istorja"
+  },
+  "File4": {
+    "message": "====================popup.js ========================================"
+  },
+  "switchOn": {
+    "message": "MIXGĦUL"
+  },
+  "switchOff": {
+    "message": "MITFI"
+  },
+  "circa": {
+    "message": "madwar"
+  },
+  "range": {
+    "message": "firxa"
+  },
+  "day": {
+    "message": "jum"
+  },
+  "month": {
+    "message": "xahar"
+  },
+  "year": {
+    "message": "sena"
+  },
+  "end_circa": {
+    "message": "tmiem madwar"
+  },
+  "end_day": {
+    "message": "jum tat-tmiem"
+  },
+  "end_month": {
+    "message": "xahar tat-tmiem"
+  },
+  "end_year": {
+    "message": "sena tat-tmiem"
+  },
+  "place_name": {
+    "message": "isem tal-post"
+  },
+  "nicknames": {
+    "message": "laqmijiet"
+  },
+  "maiden_name": {
+    "message": "kunjom xebba"
+  },
+  "is_alive": {
+    "message": "huwa ħaj"
+  },
+  "Notice___Please_Read": {
+    "message": "Avviż - Jekk jogħġbok Aqra"
+  },
+  "SmartCopy_will_no_longer_do_geo_location_lookups___": {
+    "message": "SmartCopy mhux se jibqa' jagħmel tfittxijiet awtomatiċi tal-ġeolokazzjoni minħabba l-ispiża tas-servizz ta' Google. Għalkemm din hija aħbar ħażina, Geni reċentement ipprovda l-karatteristika li jagħmel tfittxijiet tal-ġeolokazzjoni <i>wara</i> s-sottomissjoni. Meta post jiġi sottomess permezz tal-qasam tal-post, Geni jagħmel il-mistoqsija u jimla l-oqsma tal-post fuq il-websajt. Alternattivament, tista' tispeċifika ċ-ċavetta Google API tiegħek stess fil-konfigurazzjoni. Għadek għandek l-għażla li timla manwalment id-data tal-post fi SmartCopy billi tikklikkja l-ikona tal-globu $globe_icon$ u jekk trid tiddiżattiva t-tfittxija tal-ġeolokazzjoni ta' Geni, tista' tagħmel dan fil-konfigurazzjoni ta' SmartCopy.",
+    "placeholders": {
+      "globe_icon": {
+        "content": "$1"
+      }
+    }
+  },
+  "Close": {
+    "message": "Agħlaq"
+  },
+  "SmartCopy_does_not_currently_support_parsing": {
+    "message": "SmartCopy bħalissa ma jappoġġjax il-parsing ta' din il-paġna / sit / kollezzjoni."
+  },
+  "SmartCopy_was_unable_to_read": {
+    "message": "SmartCopy ma setax jaqra r-risposta tal-aċċess għall-kont ta' Geni. Erġa' pprova."
+  },
+  "This_profile_is_not_in_the_World_Family_Tree": {
+    "message": "Dan il-profil mhuwiex fis-Siġra tal-Familja Dinjija."
+  },
+  "Limited_Right": {
+    "message": "Dan l-utent għandu drittijiet limitati fuq SmartCopy."
+  },
+  "Grant_Tree_Building": {
+    "message": "Agħti d-Drittijiet tal-Bini tas-Siġra"
+  },
+  "Granting_tree_building_rights": {
+    "message": "L-għoti tad-drittijiet tal-bini tas-siġra se jagħti lil dan l-utent il-kapaċità li jżid profili mas-siġra ta' Geni permezz ta' SmartCopy. Jekk tinnota li mhumiex responsabbli bl-għodda, tista' tirtira d-drittijiet."
+  },
+  "This_user_has_rights": {
+    "message": "Dan l-utent għandu drittijiet tal-bini tas-siġra fuq SmartCopy."
+  },
+  "Revoke_Tree_Building": {
+    "message": "Irtira d-Drittijiet tal-Bini tas-Siġra"
+  },
+  "Tree_building_rights_were_granted_by": {
+    "message": "Id-drittijiet tal-bini tas-siġra ngħataw minn "
+  },
+  "Restore_Tree_Building": {
+    "message": "Irrestawra d-Drittijiet tal-Bini tas-Siġra"
+  },
+  "Tree_building_rights_were_revoked_by": {
+    "message": "Id-drittijiet tal-bini tas-siġra ġew irtirati minn "
+  },
+  "Continue_to_Research_this_Person": {
+    "message": "Kompli Irriċerka lil Dan il-Persuna"
+  },
+  "Invalid_Profile_Id": {
+    "message": "ID tal-Profil Invalidu - Erġa' Pprova"
+  },
+  "Research_this_Person": {
+    "message": "Irriċerka lil Dan il-Persuna"
+  },
+  "Loading___": {
+    "message": "Qed jitgħabba..."
+  },
+  "SmartCopy_is_having_difficulty_reading_the_page": {
+    "message": "SmartCopy qed ikollu diffikultà jaqra l-paġna. Erġa' pprova billi taġġorna l-paġna."
+  },
+  "This_website_is_not_yet_supported_by_SmartCopy": {
+    "message": "Dan is-sit għadu mhuwiex appoġġjat minn SmartCopy."
+  },
+  "The_URL_or_ID_entered_failed_to_resolve": {
+    "message": "L-URL jew l-ID imdaħħla ma setgħetx tiġi riżolta."
+  },
+  "SmartCopy_was_unable_to_retrieve": {
+    "message": "SmartCopy ma setax jirkupra d-data tal-profil/familja ffokata minn Geni "
+  },
+  "Try_Again": {
+    "message": "Erġa' pprova"
+  },
+  "Invalid_Response": {
+    "message": "(risposta invalida)."
+  },
+  "Geni_Message": {
+    "message": "Messaġġ ta' Geni : "
+  },
+  "No_Permissions": {
+    "message": "Geni jwieġeb li m'għandekx permessi fuq il-profil iffokat. Il-profil jista' jkun privat u inaċċessibbli jew jista' jkollok bżonn terġa' tawtentika SmartCopy fuq Geni."
+  },
+  "Reauthenticate": {
+    "message": "Tista' terġa' tawtentika billi "
+  },
+  "Clicking_Here": {
+    "message": "tikklikkja hawn"
+  },
+  "Rerunning_SC": {
+    "message": "u terġa' tmexxi SmartCopy."
+  },
+  "Problem_with_the_collection": {
+    "message": "Kien hemm problema bil-kollezzjoni - jekk jogħġbok irrapporta b'link għall-paġna."
+  },
+  "Use_of_SmartCopy": {
+    "message": "L-użu ta' SmartCopy għall-kopjar tal-Membri tal-Familja f'Geni huwa ġestit. Tista' "
+  },
+  "Request_for_a_Curator": {
+    "message": " titlob din il-kapaċità mingħand Kuratur"
+  },
+  "SmartCopy_was_unable_to_determine": {
+    "message": "SmartCopy ma setax jiddetermina l-profil Geni li għandu jintuża bħala destinazzjoni tal-kopjar."
+  },
+  "Select_the_profile_on_Geni": {
+    "message": "Agħżel il-profil fuq Geni li jaqbel mal-persuna ffokata fuq din il-paġna."
+  },
+  "Set_Geni_Destination_Profile": {
+    "message": "Issettja l-Profil tad-Destinazzjoni ta' Geni"
+  },
+  "Relatives": {
+    "message": "Qraba"
+  },
+  "SmartCopy": {
+    "message": "SmartCopy"
+  },
+  "History": {
+    "message": "Storja:"
+  },
+  "Error_injecting_script": {
+    "message": "Kien hemm żball fl-injezzjoni tal-iskript :"
+  },
+  "Loading_Geni_Relatives": {
+    "message": "Qed jitgħabbew il-Qraba ta' Geni"
+  },
+  "Geni_ID_or_URL": {
+    "message": "ID jew URL ta' Geni"
+  },
+  "Set_Destination": {
+    "message": "Issettja d-Destinazzjoni"
+  },
+  "Select_from_History": {
+    "message": "Agħżel mill-Istorja"
+  },
+  "Geni_has": {
+    "message": "Geni għandu"
+  },
+  "HistoryLink_unreachable_message": {
+    "message": "Ma setax jintlaħaq is-servizz tal-login ta' HistoryLink. Iċċekkja l-konnessjoni tal-internet tiegħek u erġa' pprova."
+  },
+  "collapse_all": {
+    "message": "iġbor kollha"
+  },
+  "Hide_History": {
+    "message": "Aħbi l-Istorja"
+  },
+  "Leaving_Window": {
+    "message": "Li tħalli din it-tieqa qabel it-tlestija tista' tirriżulta fi kopja tad-data mhux kompluta"
+  },
+  "Geni_permission_denied_update": {
+    "message": "Geni ċaħad il-permess - L-ebda permess tal-aġġornament fuq: "
+  },
+  "Geni_permission_denied_add": {
+    "message": "Geni ċaħad il-permess - L-ebda permess taż-żieda fuq: "
+  },
+  "Skipped_No_Name": {
+    "message": ": maqbuża, l-ebda isem magħżul. Nofs aħwa? L-ewwel sinkronizza lill-konjuġi l-ieħor tal-ġenitur komuni, imbagħad erġa' pprova."
+  },
+  "Add_Photo_Denied": {
+    "message": "Geni ċaħad il-permess biex iżid ritratt fuq: "
+  },
+  "Geni_Tree_Updated": {
+    "message": "Is-Siġra ta' Geni ġiet Aġġornata"
+  },
+  "Reminder_Duplicate": {
+    "message": "Tfakkira: duplikat possibbli"
+  },
+  "View_Profile": {
+    "message": "Ara l-Profil"
+  },
+  "Tree_View": {
+    "message": "Dehra tas-Siġra"
+  },
+  "View_Profil": {
+    "message": "Ara l-Profil"
+  },
+  "Invalid_ID": {
+    "message": "ID tal-Profil Invalidu - Erġa' Pprova"
+  },
+  "This_update": {
+    "message": "Dan l-aġġornament: "
+  },
+  "Cancel_Change": {
+    "message": "Ikkanċella l-bidla tal-fokus"
+  },
+  "Change_Focus": {
+    "message": "Ibdel il-profil iffokat"
+  },
+  "Deep_Research_skipped_for_this_run": {
+    "message": "Qed jiġu maqbuzin it-tfittxijiet li fadal..."
+  },
+  "File5": {
+    "message": "====================research.js========================================"
+  },
+  "Other_Resources": {
+    "message": "Riżorsi Oħra"
+  },
+  "Unable_to_create_research_links_on_this_profile": {
+    "message": "Ma jistgħux jinħolqu links tar-riċerka fuq dan il-profil."
+  },
+  "Google_Search": {
+    "message": "Tfittxija Google"
+  },
+  "NewsPapers": {
+    "message": "Gazzetti"
+  },
+  "Books": {
+    "message": "Kotba"
+  },
+  "Genealogy": {
+    "message": "Ġenealoġija"
+  },
+  "Obituaries": {
+    "message": "Obitwarji"
+  },
+  "Genealogies": {
+    "message": "Ġenealoġiji"
+  },
+  "MessageBoard": {
+    "message": "Bord tal-Messaġġi"
+  },
+  "Geni_Search": {
+    "message": "Tfittxija Geni"
+  },
+  "Collections": {
+    "message": "Kollezzjonijiet"
+  },
+  "Records": {
+    "message": "Rekords"
+  },
+  "Gravestones": {
+    "message": "Ġebel tal-qabar"
+  },
+  "Publications": {
+    "message": "Pubblikazzjonijiet"
+  },
+  "Name_Search": {
+    "message": "Tfittxija bl-Isem"
+  },
+  "All_Collections": {
+    "message": "Il-Kollezzjonijiet Kollha"
+  },
+  "Holocaust": {
+    "message": "Olokawstu"
+  }
+}

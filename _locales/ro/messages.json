@@ -1,761 +1,1282 @@
 {
-    "appName": {
-        "message": "SmartCopy"
-    },
-    "appShortName": {
-        "message": "SmartCopy"
-    },
-    "appDesc": {
-        "message": "Instrument pentru copierea datelor genealogice în Geni."
-    },
-    "switchOn": {
-        "message": "PORNIT"
-    },
-    "switchOff": {
-        "message": "OPRIT"
-    },
-    "consistencyCheck": {
-        "message": "Verificare de consistență"
-    },
-    "contains_incorrect_uppercase_lowercase_in_name": {
-        "message": "$person$ conține folosirea incorectă a literelor mari/mici în numele $pronoun$ ($lang$).",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            },
-            "lang": {
-                "content": "$3"
-            }
-        }
-    },
-    "contains_incorrect_uppercase_lowercase_in_name_default": {
-        "message": "$person$ conține folosirea incorectă a literelor mari/mici în numele $pronoun$.",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            }
-        }
-    },
-    "contains_patronym_in_first_name": {
-        "message": "$person$ conține un patronim/matronim în prenumele $pronoun$ ($lang$).",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            },
-            "lang": {
-                "content": "$3"
-            }
-        }
-    },
-    "contains_patronym_in_first_name_default": {
-        "message": "$person$ conține un patronim/matronim în prenumele $pronoun$.",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            }
-        }
-    },
-    "contains_non_patronym_in_middle_name": {
-        "message": "$person$ conține un element care nu este patronim/matronim în al doilea prenume al $pronoun$ ($lang$).",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            },
-            "lang": {
-                "content": "$3"
-            }
-        }
-    },
-    "contains_non_patronym_in_middle_name_default": {
-        "message": "$person$ conține un element care nu este patronim/matronim în al doilea prenume al $pronoun$.",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            }
-        }
-    },
-    "consistencyCheckLiving": {
-        "message": "în viață"
-    },
-    "claimed": {
-        "message": "revendicat"
-    },
-    "fixCase": {
-        "message": "corectează majusculele/minusculele"
-    },
-    "fixed": {
-        "message": "corectat"
-    },
-    "fixName": {
-        "message": "corectează numele"
-    },
-    "fixSpace": {
-        "message": "corectează spațiul"
-    },
-    "fixSuffix": {
-        "message": "corectează sufixul"
-    },
-    "fixTitle": {
-        "message": "corectează titlul"
-    },
-    "noPermission": {
-        "message": "fără permisiune de corectare"
-    },
-    "makePublic": {
-        "message": "fă public"
-    },
-    "numFamilyMembersBornBeforeYearAreSetAsPrivate": {
-        "message": "$count$ membri ai familiei născuți înainte de aprox. $year$ sunt setați ca privați.",
-        "placeholders": {
-            "count": {
-                "content": "$1"
-            },
-            "year": {
-                "content": "$2"
-            }
-        }
-    },
-    "personWasBornBeforeYearAndIsSetAsPrivate": {
-        "message": "$person$ s-a născut înainte de aprox. $year$ și este setat(ă) ca privat(ă).",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "year": {
-                "content": "$2"
-            }
-        }
-    },
-    "Research_this_Person": {
-        "message": "Cercetează această persoană"
-    },
-    "All_Collections": {
-        "message": "Toate colecțiile"
-    },
-    "Collections": {
-        "message": "Colecții"
-    },
-    "Publications": {
-        "message": "Publicații"
-    },
-    "Holocaust": {
-        "message": "Holocaust"
-    },
-    "Name_Search": {
-        "message": "Căutare după nume"
-    },
-    "Gravestones": {
-        "message": "Pietre funerare"
-    },
-    "Genealogies": {
-        "message": "Genealogii"
-    },
-    "Genealogy": {
-        "message": "Genealogie"
-    },
-    "Geni_Search": {
-        "message": "Căutare Geni"
-    },
-    "Google_Search": {
-        "message": "Căutare Google"
-    },
-    "Records": {
-        "message": "Înregistrări"
-    },
-    "Messageboard": {
-        "message": "Forum"
-    },
-    "Newspapers": {
-        "message": "Ziare"
-    },
-    "Books": {
-        "message": "Cărți"
-    },
-    "Obituaries": {
-        "message": "Necrologuri"
-    },
-    "Other_Resources": {
-        "message": "Alte resurse"
-    },
-    "Unable_to_create_research_links_on_this_profile": {
-        "message": "Nu se pot crea linkuri de cercetare pentru acest profil."
-    },
-    "Loading___": {
-        "message": "Se încarcă..."
-    },
-    "HistoryLink_unreachable_message": {
-        "message": "Serviciul de autentificare HistoryLink nu a putut fi accesat. Verifică conexiunea la internet și încearcă din nou."
-    },
-    "HistoryLink": {
-        "message": "Instrumente HistoryLink"
-    },
-    "Ancestor_Graph": {
-        "message": "Graficul strămoșilor"
-    },
-    "Descendant_Graph": {
-        "message": "Graficul descendenților"
-    },
-    "History_Search": {
-        "message": "Căutare istorică"
-    },
-    "Forest_Density_Calculator": {
-        "message": "Calculator de densitate"
-    },
-    "Path_To_User": {
-        "message": "Calea către utilizator"
-    },
-    "Configuration": {
-        "message": "Configurare"
-    },
-    "Copy_Preferences": {
-        "message": "Preferințe de copiere"
-    },
-    "Consistency_Checks": {
-        "message": "Verificări de consistență"
-    },
-    "Geni_Customization": {
-        "message": "Personalizare Geni"
-    },
-    "Note_Dates_that_contain_Between_Before_and_After___": {
-        "message": "Notă: Datele care conțin „Între”, „Înainte” și „După” nu sunt comparate în verificările de consistență. Datele marcate „Aproximativ” sunt considerate date exacte."
-    },
-    "Run_consistency_checks_when_viewing_Geni_profiles": {
-        "message": "Rulează verificările de consistență la vizualizarea profilurilor Geni."
-    },
-    "Age_difference_between_partners_is_significant": {
-        "message": "Diferența de vârstă dintre parteneri este semnificativă"
-    },
-    "Maiden_name_same_as_husbands_last_name": {
-        "message": "Numele de naștere este același cu numele de familie al soțului"
-    },
-    "Husband_and_wife_death_dates_the_same": {
-        "message": "Datele decesului soțului și soției sunt identice"
-    },
-    "Husband_death_date_same_as_marriage_date": {
-        "message": "Data decesului soțului este aceeași cu data căsătoriei"
-    },
-    "Wife_death_date_same_as_marriage_date": {
-        "message": "Data decesului soției este aceeași cu data căsătoriei"
-    },
-    "Born_after_marriage": {
-        "message": "Născut(ă) după căsătorie"
-    },
-    "Died_before_marriage": {
-        "message": "Decedat(ă) înainte de căsătorie"
-    },
-    "Implausible_marriage_age_too_young": {
-        "message": "Vârstă improbabilă la căsătorie: prea tânăr(ă)"
-    },
-    "Siblings_ages_too_close_together": {
-        "message": "Vârstele fraților/surorilor sunt prea apropiate"
-    },
-    "Born_before_parent_birth": {
-        "message": "Născut(ă) înainte de nașterea părintelui"
-    },
-    "Born_after_parent_death": {
-        "message": "Născut(ă) după decesul părintelui"
-    },
-    "Death_before_baptism_date": {
-        "message": "Deces înainte de data botezului"
-    },
-    "Death_after_burial_date": {
-        "message": "Deces după data înmormântării"
-    },
-    "Parent_too_young_for_childs_birth": {
-        "message": "Părintele era prea tânăr la nașterea copilului"
-    },
-    "Mother_too_old_for_childs_birth": {
-        "message": "Mama era prea în vârstă la nașterea copilului"
-    },
-    "Born_before_parent_marriage": {
-        "message": "Născut(ă) înainte de căsătoria părinților"
-    },
-    "Excessive_Age": {
-        "message": "Vârstă excesivă"
-    },
-    "Born_after_death": {
-        "message": "Născut(ă) după deces"
-    },
-    "Name_contains_double_space": {
-        "message": "Numele conține un spațiu dublu"
-    },
-    "Name_contains_alias": {
-        "message": "Numele conține un alias"
-    },
-    "Name_contains_improper_use_of_uppercase_lowercase": {
-        "message": "Numele conține folosirea incorectă a literelor mari/mici"
-    },
-    "First_Name_ends_in_suffix_eg___": {
-        "message": "Prenumele se termină cu un sufix (de ex. 'i','ii','iii','iv','jr','sr')"
-    },
-    "Salutation_or_relationship_in_title_eg___": {
-        "message": "Formulă de adresare sau relație în titlu (de ex. 'Mr', 'Mrs')"
-    },
-    "Salutation_or_relationship_in_suffix_eg___": {
-        "message": "Formulă de adresare sau relație în sufix (de ex. 'Mr', 'Mrs')"
-    },
-    "Relationship_cycle_in_immediate_family": {
-        "message": "Ciclu de relație în familia apropiată"
-    },
-    "Check_date_formatting_for_inconsistent_values": {
-        "message": "Verifică formatarea datelor pentru valori inconsistente"
-    },
-    "Check_for_pending_data_conflict_resolution": {
-        "message": "Verifică dacă există conflicte de date în așteptarea rezolvării"
-    },
-    "Self_check_profile_for_inconsistent_dates_and_values": {
-        "message": "Verifică automat profilul pentru date și valori inconsistente."
-    },
-    "Check_name_fields_for_improper_values": {
-        "message": "Verifică câmpurile de nume pentru valori incorecte"
-    },
-    "Check_name_fields_for_living_profiles": {
-        "message": "Exclude profilurile persoanelor în viață din corectarea rapidă"
-    },
-    "Check_profile_for_pending_data_conflicts": {
-        "message": "Verifică profilul pentru conflicte de date în așteptare"
-    },
-    "Check_date_values_for_irregular_formatting": {
-        "message": "Verifică valorile datelor pentru formatare neregulată"
-    },
-    "Check_when_location_is_missing_a_country": {
-        "message": "Verifică atunci când unei locații îi lipsește țara"
-    },
-    "Maximum_year_to_be_private": {
-        "message": "Anul maxim pentru profil privat:"
-    },
-    "Maximum_age": {
-        "message": "Vârsta maximă:"
-    },
-    "Check_the_dates_of_children_against_their_parents": {
-        "message": "Compară datele copiilor cu cele ale părinților."
-    },
-    "Check_child_is_born_after_parent_marriage": {
-        "message": "Verifică dacă copilul s-a născut după căsătoria părinților"
-    },
-    "Age_the_parent_is_too_young_to_have_a_child": {
-        "message": "Vârsta sub care părintele este considerat prea tânăr pentru a avea un copil"
-    },
-    "Age_the_mother_is_too_old_to_have_a_child": {
-        "message": "Vârsta peste care mama este considerată prea în vârstă pentru a avea un copil"
-    },
-    "Check_the_values_of_partner_spouses_against_each_other": {
-        "message": "Compară între ele valorile partenerilor/soților."
-    },
-    "Identify_possible_maiden_name_copy_issues": {
-        "message": "Identifică posibile probleme la copierea numelui de naștere"
-    },
-    "Age_the_spouse_is_too_young_to_be_married": {
-        "message": "Vârsta sub care soțul/soția este considerat(ă) prea tânăr(ă) pentru căsătorie"
-    },
-    "Maximum_age_difference_between_spouses": {
-        "message": "Diferența maximă de vârstă între soți"
-    },
-    "Check_siblings_birth_are_over_": {
-        "message": "Verifică dacă nașterile fraților/surorilor sunt la mai mult de "
-    },
-    "_months_apart_excl_twins": {
-        "message": " luni distanță (cu excepția gemenilor)."
-    },
-    "Future_options_to_add_features_to_Geni": {
-        "message": "Opțiuni viitoare pentru adăugarea de funcții în Geni."
-    },
-    "This_profile_is_not_in_the_World_Family_Tree": {
-        "message": "Acest profil nu se află în Arborele Familial Mondial."
-    },
-    "Add_to_History": {
-        "message": "Adaugă în istoric"
-    },
-    "Show_History": {
-        "message": "Arată istoricul"
-    },
-    "Hide_History": {
-        "message": "Ascunde istoricul"
-    },
-    "Clear_History": {
-        "message": "Șterge istoricul"
-    },
-    "Notice___Please_Read": {
-        "message": "Notificare - Te rugăm să citești"
-    },
-    "SmartCopy_will_no_longer_do_geo_location_lookups___": {
-        "message": "SmartCopy nu va mai efectua automat căutări de geolocație din cauza costului serviciului Google. Deși aceasta este o veste neplăcută, Geni a oferit recent posibilitatea de a efectua căutări de geolocație <i>după</i> trimitere. Când o locație este trimisă prin câmpul pentru loc, Geni efectuează interogarea și completează câmpurile de locație pe site. Alternativ, poți specifica propria cheie Google API în configurare. De asemenea, poți completa în continuare manual datele de locație în SmartCopy făcând clic pe pictograma glob $globe_icon$, iar dacă dorești să dezactivezi căutarea de geolocație Geni, o poți face din configurarea SmartCopy.",
-        "placeholders": {
-            "globe_icon": {
-                "content": "$1"
-            }
-        }
-    },
-    "Close": {
-        "message": "Închide"
-    },
-    "Display_Add_Biography_button_in_About": {
-        "message": "Afișează butonul Adaugă biografie în Despre"
-    },
-    "Add_Biography": {
-        "message": "Adaugă biografie"
-    },
-    "Export_Profiles_button_on_Project_Actions": {
-        "message": "Afișează butonul Exportă profiluri în Acțiuni proiect"
-    },
-    "Export_Profiles": {
-        "message": "Exportă profiluri"
-    },
-    "SmartCopy_does_not_currently_support_parsing": {
-        "message": "SmartCopy nu acceptă în prezent analizarea acestei pagini / acestui site / acestei colecții."
-    },
-    "SmartCopy_is_having_difficulty_reading_the_page": {
-        "message": "SmartCopy întâmpină dificultăți la citirea paginii. Încearcă să reîmprospătezi pagina."
-    },
-    "This_website_is_not_yet_supported_by_SmartCopy": {
-        "message": "Acest site nu este încă acceptat de SmartCopy."
-    },
-    "Selection": {
-        "message": "Selecție"
-    },
-    "Simplify_form_by_hiding_unused_fields": {
-        "message": "Simplifică formularul ascunzând câmpurile neutilizate"
-    },
-    "Enable_photo_checkbox_auto_selection": {
-        "message": "Activează selectarea automată a casetei pentru fotografie"
-    },
-    "Reminder_user_responsible": {
-        "message": "Memento: Utilizatorul este responsabil pentru<br>obținerea oricărei permisiuni necesare de la<br>fotograf atunci când copiază imagini."
-    },
-    "Exclude_private_profile_auto_select": {
-        "message": "Exclude profilurile <private> din selectarea automată"
-    },
-    "Est_burial_date_from_death_if_location": {
-        "message": "Estimează data înmormântării din data decesului dacă există locație"
-    },
-    "This_change_will_take_effect_at_next_use": {
-        "message": "Această modificare va intra în vigoare la următoarea utilizare."
-    },
-    "Location": {
-        "message": "Locație"
-    },
-    "Enable_Geolocation": {
-        "message": "Activează geolocația"
-    },
-    "API_Key": {
-        "message": "Cheie API"
-    },
-    "Location_fields_auto_select_one_select_all": {
-        "message": "În câmpurile de locație, selectarea unuia le selectează pe toate"
-    },
-    "Naming": {
-        "message": "Nume"
-    },
-    "Auto_populate_empty_birth_name_fields": {
-        "message": "Completează automat câmpurile goale pentru numele de naștere"
-    },
-    "Auto_fill_married_last_name": {
-        "message": "Completează automat numele de familie după căsătorie"
-    },
-    "Parse_for_middle_names_automatically": {
-        "message": "Detectează automat al doilea prenume"
-    },
-    "Auto_adjust_the_names_for_mixed_case": {
-        "message": "Ajustează automat literele mari/mici în nume"
-    },
-    "Force_compound_lastname_to_lowercase": {
-        "message": "Forțează numele de familie compuse la litere mici"
-    },
-    "Default_children_to_likely_Geni_parent": {
-        "message": "Asociază implicit copiii cu părintele Geni cel mai probabil"
-    },
-    "Default_deceased_profiles_to_public": {
-        "message": "Setează implicit profilurile persoanelor decedate ca publice"
-    },
-    "Add_reference_to_Geni_s_About_section": {
-        "message": "Adaugă o sursă în secțiunea Despre din Geni"
-    },
-    "Display_the_Geni_side_data_by_default": {
-        "message": "Afișează implicit datele din partea Geni"
-    },
-    "Please_select_one_of_the_Matches": {
-        "message": "Selectează una dintre potrivirile de pe această pagină de rezultate."
-    },
-    "_year_age_difference_between_": {
-        "message": " ani diferență de vârstă între "
-    },
-    "Birth_Surname_of_": {
-        "message": "Numele de naștere al "
-    },
-    "_is_the_same_as_the_last_name_of_": {
-        "message": " este același cu numele de familie al "
-    },
-    "Death_date_of_": {
-        "message": "Data decesului pentru "
-    },
-    "_is_the_same_as_the_death_date_of_": {
-        "message": " este aceeași cu data decesului pentru "
-    },
-    "_is_the_same_as_": {
-        "message": " este același cu "
-    },
-    "_marriage_date": {
-        "message": " data căsătoriei"
-    },
-    "_born_after_": {
-        "message": " născut(ă) după "
-    },
-    "_died_before_": {
-        "message": " decedat(ă) înainte de "
-    },
-    "_years_old_for_": {
-        "message": " ani la "
-    },
-    "_marriage": {
-        "message": " căsătorie"
-    },
-    "Birth_date_of_": {
-        "message": "Data nașterii pentru "
-    },
-    "_and_": {
-        "message": " și "
-    },
-    "_are_within_": {
-        "message": " sunt la mai puțin de "
-    },
-    "_months": {
-        "message": " luni"
-    },
-    "_born_before_the_birth_of_": {
-        "message": " născut(ă) înainte de nașterea lui/ei "
-    },
-    "death": {
-        "message": "deces"
-    },
-    "_born_after_the_death_of_": {
-        "message": " născut(ă) după decesul lui/ei "
-    },
-    "_is_under_": {
-        "message": " are sub "
-    },
-    "_years_old_for_the_birth_of_": {
-        "message": " ani la nașterea lui/ei "
-    },
-    "_is_over_": {
-        "message": " are peste "
-    },
-    "_born_before_the_marriage_of_": {
-        "message": " născut(ă) înainte de căsătoria lui/ei "
-    },
-    "_parents_": {
-        "message": " părinți "
-    },
-    "_has_pending_": {
-        "message": " are în așteptare "
-    },
-    "data_conflicts": {
-        "message": "conflicte de date"
-    },
-    "The_age_of_": {
-        "message": "Vârsta lui/ei "
-    },
-    "_exceeds_": {
-        "message": " depășește "
-    },
-    "_years": {
-        "message": " ani"
-    },
-    "_is_after_": {
-        "message": " este după "
-    },
-    "_death_date": {
-        "message": " data decesului"
-    },
-    "Baptism_date_of_": {
-        "message": "Data botezului pentru "
-    },
-    "_is_before_": {
-        "message": " este înainte de "
-    },
-    "_birth_date": {
-        "message": " data nașterii"
-    },
-    "_burial_date": {
-        "message": " data înmormântării"
-    },
-    "_contains_a_double_space_in_": {
-        "message": " conține un spațiu dublu în "
-    },
-    "first_name": {
-        "message": "prenume"
-    },
-    "_contains_a_double_or_trailing_space_in_": {
-        "message": " conține un spațiu dublu sau final în "
-    },
-    "_names": {
-        "message": " nume"
-    },
-    "_contains_an_alias_in_": {
-        "message": " conține un alias în "
-    },
-    "_appears_to_contain_a_suffix_in_": {
-        "message": " pare să conțină un sufix în "
-    },
-    "Move_Suffix": {
-        "message": "Mută sufixul"
-    },
-    "_contains_improper_use_of_salutation_in_": {
-        "message": " conține folosirea incorectă a unei formule de adresare în "
-    },
-    "_title": {
-        "message": " titlu"
-    },
-    "Remove_salutation": {
-        "message": "Elimină formula de adresare"
-    },
-    "_contains_improper_use_of_relationship_in_": {
-        "message": " conține folosirea incorectă a unei relații în "
-    },
-    "_suffix": {
-        "message": " sufix"
-    },
-    "Remove_relationship": {
-        "message": "Elimină relația"
-    },
-    "_contains_improper_use_of_a_numbering_scheme_in_": {
-        "message": " conține folosirea incorectă a unei scheme de numerotare în "
-    },
-    "Remove_numeric": {
-        "message": "Elimină numerele"
-    },
-    "_is_in_a_relationship_cycle_within_the_immediate_family": {
-        "message": " se află într-un ciclu de relație în familia apropiată"
-    },
-    "_contains_an_invalid_": {
-        "message": " conține un/o "
-    },
-    "_date_month_greater_than_12": {
-        "message": " dată nevalidă, luna este mai mare de 12."
-    },
-    "_date_day_greater_than_31": {
-        "message": " dată nevalidă, ziua este mai mare de 31."
-    },
-    "_date": {
-        "message": " dată"
-    },
-    "_contains_an_incomplete_": {
-        "message": " conține un/o "
-    },
-    "_date_missing_month": {
-        "message": " dată incompletă, lipsește luna."
-    },
-    "_date_missing_year": {
-        "message": " dată incompletă, lipsește anul."
-    },
-    "_contains_a_": {
-        "message": " conține o "
-    },
-    "_location_without_a_country": {
-        "message": " locație fără țară"
-    },
-    "his": {
-        "message": "lui"
-    },
-    "her": {
-        "message": "ei"
-    },
-    "their": {
-        "message": "lor"
-    },
-    "mother": {
-        "message": "mamă"
-    },
-    "father": {
-        "message": "tată"
-    },
-    "parent": {
-        "message": "părinte"
-    },
-    "brother": {
-        "message": "frate"
-    },
-    "sibling": {
-        "message": "frate/soră"
-    },
-    "wife": {
-        "message": "soție"
-    },
-    "husband": {
-        "message": "soț"
-    },
-    "partner": {
-        "message": "partener"
-    },
-    "Enable_Google_Geocoding": {
-        "message": "Activează Google Geocoding"
-    },
-    "Parse_locations_with_FamilySearch_Places": {
-        "message": "Procesează locațiile cu FamilySearch Places (experimental)"
-    },
-    "Use_current_location_name_for_burial": {
-        "message": "Folosește numele actual al locului pentru înmormântare (în loc de cel istoric)"
-    },
-    "Move_cemetery_info_from_death_to_burial_location": {
-        "message": "Mută cimitirul din locul decesului în locul înmormântării"
-    },
-    "Family_Data": {
-        "message": "Date familiale"
-    },
-    "Deep_Research_for_full_details_takes_longer": {
-        "message": "Cercetare aprofundată pentru detalii complete (durează mai mult)"
-    },
-    "Skip_Deep_Research_for_this_run": {
-        "message": "Omite cercetarea aprofundată"
-    },
-    "Deep_Research_skipped_for_this_run": {
-        "message": "Se omit căutările rămase..."
-    },
-    "Estimate_birth_years": {
-        "message": "Estimează anii de naștere/căsătorie/deces/înmormântare"
-    },
-    "Average_generational_gap_years": {
-        "message": "Diferența medie de generație (ani):"
-    },
-    "Average_spousal_age_gap_years": {
-        "message": "Diferența medie de vârstă între soți (ani):"
-    },
-    "Show_birth_death_years_in_dropdowns": {
-        "message": "Afișează anii de naștere/deces în listele derulante"
-    },
-    "Male": {
-        "message": "Bărbat"
-    },
-    "Female": {
-        "message": "Femeie"
-    },
-    "Unknown": {
-        "message": "Necunoscut"
-    },
-    "Living": {
-        "message": "În viață"
-    },
-    "Deceased": {
-        "message": "Decedat"
-    },
-    "Fix_All_Case_Issues": {
-        "message": "Corectează tot"
+  "File0": {
+    "message": "====================manifest.json & background.js===RO=v4.18.1===================================="
+  },
+  "appName": {
+    "message": "SmartCopy"
+  },
+  "appShortName": {
+    "message": "SmartCopy"
+  },
+  "appDesc": {
+    "message": "Instrument pentru copierea datelor genealogice în Geni."
+  },
+  "SC_Experimental": {
+    "message": "SmartCopy - suport experimental pentru site, verifică rezultatele"
+  },
+  "SC_Supported": {
+    "message": "SmartCopy - site acceptat"
+  },
+  "File1": {
+    "message": "====================buildform.js========================================"
+  },
+  "Determining_Locations": {
+    "message": "Se determină locațiile"
+  },
+  "Title": {
+    "message": "Titlu"
+  },
+  "FFirst_Name": {
+    "message": "Prenume"
+  },
+  "Middle_Name": {
+    "message": "Al doilea prenume"
+  },
+  "Last_Name": {
+    "message": "Nume de familie"
+  },
+  "Birth_Name": {
+    "message": "Nume de naștere"
+  },
+  "suffix": {
+    "message": "Sufix"
+  },
+  "Display_Name": {
+    "message": "Nume afișat"
+  },
+  "Also_Known_As": {
+    "message": "Cunoscut(ă) și ca"
+  },
+  "Gender": {
+    "message": "Sex"
+  },
+  "Male": {
+    "message": "Bărbat"
+  },
+  "Female": {
+    "message": "Femeie"
+  },
+  "Unknown": {
+    "message": "Necunoscut"
+  },
+  "Deceased": {
+    "message": "Decedat"
+  },
+  "Living": {
+    "message": "În viață"
+  },
+  "Vital": {
+    "message": "Vital"
+  },
+  "LLiving": {
+    "message": "În viață"
+  },
+  "Privacy": {
+    "message": "Confidențialitate"
+  },
+  "City": {
+    "message": "Oraș"
+  },
+  "County": {
+    "message": "Județ"
+  },
+  "State": {
+    "message": "Stat/Regiune"
+  },
+  "Country": {
+    "message": "Țară"
+  },
+  "Latitude": {
+    "message": "Latitudine:"
+  },
+  "Longitude": {
+    "message": "Longitudine:"
+  },
+  "Birth": {
+    "message": "Naștere"
+  },
+  "Death": {
+    "message": "Deces"
+  },
+  "Alias": {
+    "message": "Alias"
+  },
+  "names": {
+    "message": "nume"
+  },
+  "living_status": {
+    "message": "stare de viață"
+  },
+  "Birth_Date": {
+    "message": "Data nașterii:"
+  },
+  "Baptism_Date": {
+    "message": "Data botezului:"
+  },
+  "Death_Date": {
+    "message": "Data decesului:"
+  },
+  "Burial_Date": {
+    "message": "Data înmormântării:"
+  },
+  "Marriage_Date": {
+    "message": "Data căsătoriei:"
+  },
+  "Divorce_Date": {
+    "message": "Data divorțului:"
+  },
+  "Birth_Location": {
+    "message": "Locul nașterii:"
+  },
+  "Baptism_Location": {
+    "message": "Locul botezului:"
+  },
+  "Death_Location": {
+    "message": "Locul decesului:"
+  },
+  "Burial_Location": {
+    "message": "Locul înmormântării:"
+  },
+  "Marriage_Location": {
+    "message": "Locul căsătoriei:"
+  },
+  "Divorce_Location": {
+    "message": "Locul divorțului:"
+  },
+  "Death_Cause": {
+    "message": "Cauza decesului:"
+  },
+  "Hiding_Unused_Fields": {
+    "message": " ▾ Ascunde câmpurile neutilizate"
+  },
+  "Showing_All_Fields": {
+    "message": " ▸ Afișează toate câmpurile"
+  },
+  "About": {
+    "message": "Despre"
+  },
+  "Location_lookup_may_be_incorrect": {
+    "message": "Căutarea locației poate fi incorectă."
+  },
+  "Location_lookup_failed": {
+    "message": "Căutarea locației a eșuat."
+  },
+  "Toggle_Geolocation": {
+    "message": "Comută geolocația"
+  },
+  "Edit_Location": {
+    "message": "Editează locația"
+  },
+  "Copy_Coordinates": {
+    "message": "Copiază coordonatele"
+  },
+  "Disabled": {
+    "message": "Dezactivat"
+  },
+  "Profile_Update_Disabled": {
+    "message": "Actualizarea profilului dezactivată: înainte de 1600 sau înainte de 1000 (Curator)"
+  },
+  "Pre_1600": {
+    "message": "înainte de 1600 - dezactivat"
+  },
+  "Half_sibling": {
+    "message": "frate/soră vitreg(ă)"
+  },
+  "Ambiguous_Date": {
+    "message": "Dată ambiguă"
+  },
+  "Action": {
+    "message": "Acțiune:"
+  },
+  "This_profile_is_locked": {
+    "message": "Acest profil este blocat - nu ai permisiune de editare, așa că toate câmpurile sunt dezactivate"
+  },
+  "Place": {
+    "message": "Loc"
+  },
+  "Update_location_resubmit_to_FamilySearch": {
+    "message": "Actualizează locația și/sau anul, apoi retrimite către căutarea de locuri istorice a FamilySearch."
+  },
+  "Update_location_resubmit_to_Google": {
+    "message": "Actualizează locația și retrimite-o către Google pentru geolocație."
+  },
+  "PParent": {
+    "message": "Părinte"
+  },
+  "SSibling": {
+    "message": "Frate/Soră"
+  },
+  "Spouse": {
+    "message": "Soț/Soție"
+  },
+  "Child": {
+    "message": "Copil"
+  },
+  "FFather": {
+    "message": "Tată"
+  },
+  "BBrother": {
+    "message": "Frate"
+  },
+  "HHusband": {
+    "message": "Soț"
+  },
+  "Son": {
+    "message": "Fiu"
+  },
+  "MMother": {
+    "message": "Mamă"
+  },
+  "Sister": {
+    "message": "Soră"
+  },
+  "WWife": {
+    "message": "Soție"
+  },
+  "Daughter": {
+    "message": "Fiică"
+  },
+  "Update": {
+    "message": "Actualizează"
+  },
+  "Add": {
+    "message": "Adaugă"
+  },
+  "Add_Profile": {
+    "message": "Adaugă profil"
+  },
+  "Public": {
+    "message": "Public"
+  },
+  "Private": {
+    "message": "Privat"
+  },
+  "File2": {
+    "message": "====================content.js========================================"
+  },
+  "Add_Biography": {
+    "message": "Adaugă biografie"
+  },
+  "Actions": {
+    "message": "Acțiuni"
+  },
+  "Export_Profiles": {
+    "message": "Exportă profiluri"
+  },
+  "numFamilyMembersBornBeforeYearAreSetAsPrivate": {
+    "message": "$count$ membri ai familiei născuți înainte de aprox. $year$ sunt setați ca privați.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "year": {
+        "content": "$2"
+      }
     }
+  },
+  "makePublic": {
+    "message": "fă public"
+  },
+  "personWasBornBeforeYearAndIsSetAsPrivate": {
+    "message": "$person$ s-a născut înainte de aprox. $year$ și este setat(ă) ca privat(ă).",
+    "placeholders": {
+      "person": {
+        "content": "$1"
+      },
+      "year": {
+        "content": "$2"
+      }
+    }
+  },
+  "More_than_": {
+    "message": "Mai mult de "
+  },
+  "_year_age_difference_between_": {
+    "message": " ani diferență de vârstă între "
+  },
+  "_and_": {
+    "message": " și "
+  },
+  "Birth_Surname_of_": {
+    "message": "Numele de naștere al "
+  },
+  "_is_the_same_as_the_last_name_of_": {
+    "message": " este același cu numele de familie al "
+  },
+  "Death_date_of_": {
+    "message": "Data decesului pentru "
+  },
+  "_is_the_same_as_the_death_date_of_": {
+    "message": " este aceeași cu data decesului pentru "
+  },
+  "_is_the_same_as_": {
+    "message": " este același cu "
+  },
+  "_marriage_date": {
+    "message": " data căsătoriei"
+  },
+  "_born_after_": {
+    "message": " născut(ă) după "
+  },
+  "_died_before_": {
+    "message": " decedat(ă) înainte de "
+  },
+  "_is_under_": {
+    "message": " are sub "
+  },
+  "_years_old_for_": {
+    "message": " ani la "
+  },
+  "_marriage": {
+    "message": " căsătorie"
+  },
+  "Birth_date_of_": {
+    "message": "Data nașterii pentru "
+  },
+  "_are_within_": {
+    "message": " sunt la mai puțin de "
+  },
+  "_months": {
+    "message": " luni"
+  },
+  "_born_before_the_birth_of_": {
+    "message": " născut(ă) înainte de nașterea lui/ei "
+  },
+  "_born_after_the_death_of_": {
+    "message": " născut(ă) după decesul lui/ei "
+  },
+  "_years_old_for_the_birth_of_": {
+    "message": " ani la nașterea lui/ei "
+  },
+  "_is_over_": {
+    "message": " are peste "
+  },
+  "_born_before_the_marriage_of_": {
+    "message": " născut(ă) înainte de căsătoria lui/ei "
+  },
+  "_parents_": {
+    "message": " părinți "
+  },
+  "_has_pending_": {
+    "message": " are în așteptare "
+  },
+  "data_conflicts": {
+    "message": "conflicte de date"
+  },
+  "The_age_of_": {
+    "message": "Vârsta lui/ei "
+  },
+  "_exceeds_": {
+    "message": " depășește "
+  },
+  "_years": {
+    "message": " ani"
+  },
+  "_is_after_": {
+    "message": " este după "
+  },
+  "_death_date": {
+    "message": " data decesului"
+  },
+  "Baptism_date_of_": {
+    "message": "Data botezului pentru "
+  },
+  "_is_before_": {
+    "message": " este înainte de "
+  },
+  "_birth_date": {
+    "message": " data nașterii"
+  },
+  "_burial_date": {
+    "message": " data înmormântării"
+  },
+  "_contains_a_double_space_in_": {
+    "message": " conține un spațiu dublu în "
+  },
+  "fixSpace": {
+    "message": "corectează spațiul"
+  },
+  "noPermission": {
+    "message": "fără permisiune de corectare"
+  },
+  "_contains_a_double_or_trailing_space_in_": {
+    "message": " conține un spațiu dublu sau final în "
+  },
+  "_names": {
+    "message": " nume"
+  },
+  "_contains_an_alias_in_": {
+    "message": " conține un alias în "
+  },
+  "first_name": {
+    "message": "prenume"
+  },
+  "contains_incorrect_uppercase_lowercase_in_name_default": {
+    "message": "$person$ conține folosirea incorectă a literelor mari/mici în numele $pronoun$.",
+    "placeholders": {
+      "person": {
+        "content": "$1"
+      },
+      "pronoun": {
+        "content": "$2"
+      }
+    }
+  },
+  "fixCase": {
+    "message": "corectează majusculele/minusculele"
+  },
+  "_appears_to_contain_a_suffix_in_": {
+    "message": " pare să conțină un sufix în "
+  },
+  "_first_name": {
+    "message": " prenume"
+  },
+  "fixSuffix": {
+    "message": "corectează sufixul"
+  },
+  "contains_improper_use_of_salutation_in_": {
+    "message": "conține folosirea incorectă a unei formule de adresare în"
+  },
+  "_title": {
+    "message": " titlu"
+  },
+  "fixTitle": {
+    "message": "corectează titlul"
+  },
+  "_contains_improper_use_of_relationship_in_": {
+    "message": " conține folosirea incorectă a unei relații în "
+  },
+  "_contains_improper_use_of_a_numbering_scheme_in_": {
+    "message": " conține folosirea incorectă a unei scheme de numerotare în "
+  },
+  "_birth_surname": {
+    "message": " nume de naștere"
+  },
+  "fixName": {
+    "message": "corectează numele"
+  },
+  "_contains_improper_use_of_salutation_in_": {
+    "message": " conține folosirea incorectă a unei formule de adresare în "
+  },
+  "_suffix": {
+    "message": " sufix"
+  },
+  "claimed": {
+    "message": "revendicat"
+  },
+  "consistencyCheckLiving": {
+    "message": "în viață"
+  },
+  "_is_in_a_relationship_cycle_within_the_immediate_family": {
+    "message": " se află într-un ciclu de relație în familia apropiată"
+  },
+  "_contains_an_invalid_": {
+    "message": " conține un/o "
+  },
+  "_date_month_greater_than_12": {
+    "message": " dată nevalidă, luna este mai mare de 12."
+  },
+  "_date_day_greater_than_31": {
+    "message": " dată nevalidă, ziua este mai mare de 31."
+  },
+  "_date": {
+    "message": " dată"
+  },
+  "_contains_an_incomplete_": {
+    "message": " conține un/o "
+  },
+  "_date_missing_month": {
+    "message": " dată incompletă, lipsește luna."
+  },
+  "_date_missing_year": {
+    "message": " dată incompletă, lipsește anul."
+  },
+  "_contains_a_": {
+    "message": " conține o "
+  },
+  "_location_without_a_country": {
+    "message": " locație fără țară"
+  },
+  "Fix_All_Case_Issues": {
+    "message": "Corectează tot"
+  },
+  "consistencyCheck": {
+    "message": "Verificare de consistență"
+  },
+  "fixed": {
+    "message": "corectat"
+  },
+  "her": {
+    "message": "ei"
+  },
+  "his": {
+    "message": "lui"
+  },
+  "their": {
+    "message": "lor"
+  },
+  "mother": {
+    "message": "mamă"
+  },
+  "father": {
+    "message": "tată"
+  },
+  "parent": {
+    "message": "părinte"
+  },
+  "sister": {
+    "message": "soră"
+  },
+  "brother": {
+    "message": "frate"
+  },
+  "sibling": {
+    "message": "frate/soră"
+  },
+  "partner": {
+    "message": "partener"
+  },
+  "wife": {
+    "message": "soție"
+  },
+  "husband": {
+    "message": "soț"
+  },
+  "File3": {
+    "message": "====================popup.html========================================"
+  },
+  "Discussion": {
+    "message": "Discuție"
+  },
+  "Information": {
+    "message": "Informații"
+  },
+  "Leaderboard": {
+    "message": "Clasament"
+  },
+  "HistoryLink": {
+    "message": "Instrumente HistoryLink"
+  },
+  "Forest_Density_Calculator": {
+    "message": "Calculator de densitate"
+  },
+  "History_Search": {
+    "message": "Căutare istorică"
+  },
+  "Ancestor_Graph": {
+    "message": "Graficul strămoșilor"
+  },
+  "Descendant_Graph": {
+    "message": "Graficul descendenților"
+  },
+  "Path_To_User": {
+    "message": "Calea către utilizator"
+  },
+  "Configuration": {
+    "message": "Configurare"
+  },
+  "Copy_Preferences": {
+    "message": "Preferințe de copiere"
+  },
+  "Consistency_Checks": {
+    "message": "Verificări de consistență"
+  },
+  "Geni_Customization": {
+    "message": "Personalizare Geni"
+  },
+  "Selection": {
+    "message": "Selecție"
+  },
+  "Simplify_form_by_hiding_unused_fields": {
+    "message": "Simplifică formularul ascunzând câmpurile neutilizate"
+  },
+  "Enable_photo_checkbox_auto_selection": {
+    "message": "Activează selectarea automată a casetei pentru fotografie"
+  },
+  "Reminder_user_responsible": {
+    "message": "Memento: Utilizatorul este responsabil pentru<br>obținerea oricărei permisiuni necesare de la<br>fotograf atunci când copiază imagini."
+  },
+  "Exclude_private_profile_auto_select": {
+    "message": "Exclude profilurile <private> din selectarea automată"
+  },
+  "Est_burial_date_from_death_if_location": {
+    "message": "Estimează data înmormântării din data decesului dacă există locație"
+  },
+  "This_change_will_take_effect_at_next_use": {
+    "message": "Această modificare va intra în vigoare la următoarea utilizare."
+  },
+  "Location": {
+    "message": "Locație"
+  },
+  "Enable_Google_Geocoding": {
+    "message": "Activează Google Geocoding"
+  },
+  "API_key": {
+    "message": "Cheie API"
+  },
+  "Save": {
+    "message": "Salvează"
+  },
+  "Location_edit_Title": {
+    "message": "Dezactivat (implicit): editarea locației preselectează doar câmpurile care s-au rezolvat efectiv la o valoare, protejând datele Geni existente mai bogate. Activat: preselectează fiecare câmp, chiar și cele care s-au rezolvat goale, astfel încât o corecție șterge întotdeauna și o valoare anterioară învechită."
+  },
+  "Location_edit_pre_selects_all_fields": {
+    "message": "Editarea locației preselectează toate câmpurile"
+  },
+  "Parse_locations_Title": {
+    "message": "Experimental: folosește un endpoint beta FamilySearch neautentificat, fără garanție de suport - se poate schimba sau poate înceta să funcționeze fără notificare."
+  },
+  "Parse_locations_with_FamilySearch_Places": {
+    "message": "Procesează locațiile cu FamilySearch Places (experimental)"
+  },
+  "Burial_locations_Title": {
+    "message": "Locurile de înmormântare sunt de obicei înregistrate sub numele locului folosit astăzi, nu sub numele istoric din momentul decesului - util dacă ați vizita efectiv mormântul. Afectează doar căutarea FamilySearch pentru locul de înmormântare; data de înmormântare sursă și data de înmormântare estimată nu sunt afectate."
+  },
+  "Use_current_location_name_for_burial": {
+    "message": "Folosește numele actual al locului pentru înmormântare (în loc de cel istoric)"
+  },
+  "Move_cemetery_Title": {
+    "message": "Unele înregistrări listează cimitirul ca parte a locului decesului în loc de un loc de înmormântare separat. Când este activat, un nume de cimitir găsit la începutul locului decesului este mutat automat la locul de înmormântare."
+  },
+  "Move_cemetery_info_from_death_to_burial_location": {
+    "message": "Mută cimitirul din locul decesului în locul înmormântării"
+  },
+  "Naming": {
+    "message": "Nume"
+  },
+  "Auto_populate_empty_birth_name_fields": {
+    "message": "Completează automat câmpurile goale pentru numele de naștere"
+  },
+  "Auto_fill_married_last_name": {
+    "message": "Completează automat numele de familie după căsătorie"
+  },
+  "Parse_for_middle_names_automatically": {
+    "message": "Detectează automat al doilea prenume"
+  },
+  "Auto_adjust_the_names_for_mixed_case": {
+    "message": "Ajustează automat literele mari/mici în nume"
+  },
+  "Force_compound_lastname_to_lowercase": {
+    "message": "Forțează numele de familie compuse la litere mici"
+  },
+  "Default_children_to_likely_Geni_parent": {
+    "message": "Asociază implicit copiii cu părintele Geni cel mai probabil"
+  },
+  "Default_deceased_profiles_to_public": {
+    "message": "Setează implicit profilurile persoanelor decedate ca publice"
+  },
+  "Add_reference_to_Geni_s_About_section": {
+    "message": "Adaugă o sursă în secțiunea Despre din Geni"
+  },
+  "Display_the_Geni_side_data_by_default": {
+    "message": "Afișează implicit datele din partea Geni"
+  },
+  "Family_Data": {
+    "message": "Date familiale"
+  },
+  "Deep_Research_for_full_details_takes_longer": {
+    "message": "Cercetare aprofundată pentru detalii complete (durează mai mult)"
+  },
+  "Estimate_birth_years": {
+    "message": "Estimează anii de naștere/căsătorie/deces/înmormântare"
+  },
+  "Average_generational_gap_years": {
+    "message": "Diferența medie de generație (ani):"
+  },
+  "Average_spousal_age_gap_years": {
+    "message": "Diferența medie de vârstă între soți (ani):"
+  },
+  "Show_birth_death_years_in_dropdowns": {
+    "message": "Afișează anii de naștere/deces în listele derulante"
+  },
+  "Note_Dates_that_contain_Between_Before_and_After___": {
+    "message": "Notă: Datele care conțin „Între”, „Înainte” și „După” nu sunt comparate în verificările de consistență. Datele marcate „Aproximativ” sunt considerate date exacte."
+  },
+  "Run_consistency_checks_when_viewing_Geni_profiles": {
+    "message": "Rulează verificările de consistență la vizualizarea profilurilor Geni."
+  },
+  "Consistency_Check_Information": {
+    "message": "Informații despre verificarea de consistență"
+  },
+  "Age_difference_between_partners_is_significant": {
+    "message": "Diferența de vârstă dintre parteneri este semnificativă"
+  },
+  "Maiden_name_same_as_husbands_last_name": {
+    "message": "Numele de naștere este același cu numele de familie al soțului"
+  },
+  "Husband_and_wife_death_dates_the_same": {
+    "message": "Datele decesului soțului și soției sunt identice"
+  },
+  "Husband_death_date_same_as_marriage_date": {
+    "message": "Data decesului soțului este aceeași cu data căsătoriei"
+  },
+  "Wife_death_date_same_as_marriage_date": {
+    "message": "Data decesului soției este aceeași cu data căsătoriei"
+  },
+  "Born_after_marriage": {
+    "message": "Născut(ă) după căsătorie"
+  },
+  "Died_before_marriage": {
+    "message": "Decedat(ă) înainte de căsătorie"
+  },
+  "Implausible_marriage_age_too_young": {
+    "message": "Vârstă improbabilă la căsătorie: prea tânăr(ă)"
+  },
+  "Siblings_ages_too_close_together": {
+    "message": "Vârstele fraților/surorilor sunt prea apropiate"
+  },
+  "Born_before_parent_birth": {
+    "message": "Născut(ă) înainte de nașterea părintelui"
+  },
+  "Born_after_parent_death": {
+    "message": "Născut(ă) după decesul părintelui"
+  },
+  "Death_before_baptism_date": {
+    "message": "Deces înainte de data botezului"
+  },
+  "Death_after_burial_date": {
+    "message": "Deces după data înmormântării"
+  },
+  "Parent_too_young_for_childs_birth": {
+    "message": "Părintele era prea tânăr la nașterea copilului"
+  },
+  "Mother_too_old_for_childs_birth": {
+    "message": "Mama era prea în vârstă la nașterea copilului"
+  },
+  "Born_before_parent_marriage": {
+    "message": "Născut(ă) înainte de căsătoria părinților"
+  },
+  "Excessive_Age": {
+    "message": "Vârstă excesivă"
+  },
+  "Born_after_death": {
+    "message": "Născut(ă) după deces"
+  },
+  "Name_contains_double_space": {
+    "message": "Numele conține un spațiu dublu"
+  },
+  "Name_contains_alias": {
+    "message": "Numele conține un alias"
+  },
+  "Name_contains_improper_use_of_uppercase_lowercase": {
+    "message": "Numele conține folosirea incorectă a literelor mari/mici"
+  },
+  "First_Name_ends_in_suffix_eg___": {
+    "message": "Prenumele se termină cu un sufix (de ex. 'i','ii','iii','iv','jr','sr')"
+  },
+  "Salutation_or_relationship_in_title_eg___": {
+    "message": "Formulă de adresare sau relație în titlu (de ex. 'Mr', 'Mrs')"
+  },
+  "Salutation_or_relationship_in_suffix_eg___": {
+    "message": "Formulă de adresare sau relație în sufix (de ex. 'Mr', 'Mrs')"
+  },
+  "Relationship_cycle_in_immediate_family": {
+    "message": "Ciclu de relație în familia apropiată"
+  },
+  "Check_date_formatting_for_inconsistent_values": {
+    "message": "Verifică formatarea datelor pentru valori inconsistente"
+  },
+  "Check_for_pending_data_conflict_resolution": {
+    "message": "Verifică dacă există conflicte de date în așteptarea rezolvării"
+  },
+  "Self_check_profile_for_inconsistent_dates_and_values": {
+    "message": "Verifică automat profilul pentru date și valori inconsistente."
+  },
+  "Check_name_fields_for_improper_values": {
+    "message": "Verifică câmpurile de nume pentru valori incorecte"
+  },
+  "Check_name_fields_for_living_profiles": {
+    "message": "Exclude profilurile persoanelor în viață din corectarea rapidă"
+  },
+  "Check_profile_for_pending_data_conflicts": {
+    "message": "Verifică profilul pentru conflicte de date în așteptare"
+  },
+  "Check_date_values_for_irregular_formatting": {
+    "message": "Verifică valorile datelor pentru formatare neregulată"
+  },
+  "Check_when_location_is_missing_a_country": {
+    "message": "Verifică atunci când unei locații îi lipsește țara"
+  },
+  "Maximum_year_to_be_private": {
+    "message": "Anul maxim pentru profil privat:"
+  },
+  "Maximum_age": {
+    "message": "Vârsta maximă:"
+  },
+  "Check_the_dates_of_children_against_their_parents": {
+    "message": "Compară datele copiilor cu cele ale părinților."
+  },
+  "Check_child_is_born_after_parent_marriage": {
+    "message": "Verifică dacă copilul s-a născut după căsătoria părinților"
+  },
+  "Age_the_parent_is_too_young_to_have_a_child": {
+    "message": "Vârsta sub care părintele este considerat prea tânăr pentru a avea un copil"
+  },
+  "Age_the_mother_is_too_old_to_have_a_child": {
+    "message": "Vârsta peste care mama este considerată prea în vârstă pentru a avea un copil"
+  },
+  "Check_the_values_of_partner_spouses_against_each_other": {
+    "message": "Compară între ele valorile partenerilor/soților."
+  },
+  "Identify_possible_maiden_name_copy_issues": {
+    "message": "Identifică posibile probleme la copierea numelui de naștere"
+  },
+  "Age_the_spouse_is_too_young_to_be_married": {
+    "message": "Vârsta sub care soțul/soția este considerat(ă) prea tânăr(ă) pentru căsătorie"
+  },
+  "Maximum_age_difference_between_spouses": {
+    "message": "Diferența maximă de vârstă între soți"
+  },
+  "Check_siblings_birth_are_over_": {
+    "message": "Verifică dacă nașterile fraților/surorilor sunt la mai mult de "
+  },
+  "_months_apart_excl_twins": {
+    "message": " luni distanță (cu excepția gemenilor)."
+  },
+  "Display_Add_Biography_button_in_About": {
+    "message": "Afișează butonul Adaugă biografie în Despre"
+  },
+  "Requires_a_page_refresh_to_take_effect": {
+    "message": "Necesită reîmprospătarea paginii pentru a intra în vigoare"
+  },
+  "Export_Profiles_button_on_Project_Actions": {
+    "message": "Afișează butonul Exportă profiluri în Acțiuni proiect"
+  },
+  "Developed_by": {
+    "message": "Dezvoltat de"
+  },
+  "Special_Thanks": {
+    "message": "Mulțumiri speciale:"
+  },
+  "Design": {
+    "message": "Design"
+  },
+  "Testing": {
+    "message": "Testare"
+  },
+  "Documentation": {
+    "message": "Documentație"
+  },
+  "Support": {
+    "message": "Suport"
+  },
+  "Infrastructure": {
+    "message": "Infrastructură"
+  },
+  "Geni_Curator": {
+    "message": "Curator Geni"
+  },
+  "Programming": {
+    "message": "Programare"
+  },
+  "Disclaimer": {
+    "message": "Declinare a responsabilității:"
+  },
+  "Disclaimer_text1": {
+    "message": "Nu trebuie să utilizați acest software în scopuri ilegale și, în special, sunteți de acord să nu copiați / postați în Geni niciun conținut care încalcă drepturile de autor, este defăimător, obscen, abuziv, indecent sau încalcă viața privată a oricărei persoane sau încalcă în alt mod orice termeni de serviciu."
+  },
+  "Disclaimer_text2": {
+    "message": "Sunteți responsabil pentru obținerea oricărei permisiuni necesare de la creatorul unei opere, cum ar fi biografii sau imagini, atunci când copiați conținut genealogic. Acest software este distribuit pe baza „CA ATARE”, FĂRĂ GARANȚII, CONDIȚII SAU RĂSPUNDERI DE NICIUN FEL, fie exprese, fie implicite."
+  },
+  "Disclaimer_text3": {
+    "message": "Acest software utilizează API-ul Geni, dar nu este operat sau sponsorizat de Geni, Inc."
+  },
+  "Help": {
+    "message": "Ajutor"
+  },
+  "Privacy_Policy": {
+    "message": "Politica de confidențialitate"
+  },
+  "Logout": {
+    "message": "Deconectare"
+  },
+  "Set": {
+    "message": "Setează"
+  },
+  "Submit": {
+    "message": "Trimite"
+  },
+  "Location_Update": {
+    "message": "Actualizare locație"
+  },
+  "FamilySearch_lookup_year": {
+    "message": "Anul căutării FamilySearch:"
+  },
+  "Pick_a_different_Geni_profile": {
+    "message": "Alege un alt profil Geni în care să copiezi"
+  },
+  "geoupdate_usingCurrentYearTitle": {
+    "message": "Se folosește anul curent în locul datei istorice, conform setării „Folosește numele actual al locului pentru înmormântare”."
+  },
+  "Suggest_a_New_Place_FamilySearch": {
+    "message": "Sugerează un loc nou (FamilySearch)"
+  },
+  "Restore_Original_Location": {
+    "message": "Restaurează locația originală"
+  },
+  "Geni_is_reporting_a_pending_Tree_Match": {
+    "message": "Geni raportează o potrivire de arbore în așteptare"
+  },
+  "Profile_Data": {
+    "message": "Date profil"
+  },
+  "Update_Profile": {
+    "message": "Actualizează profilul"
+  },
+  "Geni_Data": {
+    "message": "Date Geni"
+  },
+  "Warning_Geni_Data1": {
+    "message": "Utilizarea SmartCopy pe acest site este experimentală și poate să nu fie pe deplin acceptată. Te rugăm să fii precaut și să verifici temeinic datele înainte de trimitere. Raportează problemele în "
+  },
+  "Warning_Geni_Data2": {
+    "message": "discuția SmartCopy de pe Geni"
+  },
+  "One_pending_Tree_Match": {
+    "message": "O potrivire de arbore în așteptare"
+  },
+  "Family_Members": {
+    "message": "Membri ai familiei"
+  },
+  "Parents": {
+    "message": "Părinți"
+  },
+  "expand_all": {
+    "message": "extinde tot"
+  },
+  "Search_Geni_for_Parents": {
+    "message": "Caută părinți în Geni"
+  },
+  "Siblings": {
+    "message": "Frați și surori"
+  },
+  "Partners": {
+    "message": "Parteneri"
+  },
+  "Children": {
+    "message": "Copii"
+  },
+  "Unknown_Relations": {
+    "message": "Relații necunoscute"
+  },
+  "Reading_Family_Data": {
+    "message": "Se citesc datele familiale"
+  },
+  "Skip_Deep_Research_for_this_run": {
+    "message": "Omite cercetarea aprofundată"
+  },
+  "Updating_Geni": {
+    "message": "Se actualizează Geni"
+  },
+  "Please_log": {
+    "message": "Te rugăm să te conectezi la contul tău Geni pentru a utiliza SmartCopy."
+  },
+  "Log_in_with_Geni": {
+    "message": "Conectează-te cu Geni"
+  },
+  "A_login_window_opened": {
+    "message": "S-a deschis o fereastră de conectare. Finalizează conectarea acolo, apoi fă clic din nou pe pictograma SmartCopy."
+  },
+  "Add_to_History": {
+    "message": "Adaugă în istoric"
+  },
+  "Show_History": {
+    "message": "Arată istoricul"
+  },
+  "Clear_History": {
+    "message": "Șterge istoricul"
+  },
+  "File4": {
+    "message": "====================popup.js ========================================"
+  },
+  "switchOn": {
+    "message": "PORNIT"
+  },
+  "switchOff": {
+    "message": "OPRIT"
+  },
+  "circa": {
+    "message": "aproximativ"
+  },
+  "range": {
+    "message": "interval"
+  },
+  "day": {
+    "message": "zi"
+  },
+  "month": {
+    "message": "lună"
+  },
+  "year": {
+    "message": "an"
+  },
+  "end_circa": {
+    "message": "sfârșit aproximativ"
+  },
+  "end_day": {
+    "message": "ziua de sfârșit"
+  },
+  "end_month": {
+    "message": "luna de sfârșit"
+  },
+  "end_year": {
+    "message": "anul de sfârșit"
+  },
+  "place_name": {
+    "message": "numele locului"
+  },
+  "nicknames": {
+    "message": "porecle"
+  },
+  "maiden_name": {
+    "message": "nume de fată"
+  },
+  "is_alive": {
+    "message": "este în viață"
+  },
+  "Notice___Please_Read": {
+    "message": "Notificare - Te rugăm să citești"
+  },
+  "SmartCopy_will_no_longer_do_geo_location_lookups___": {
+    "message": "SmartCopy nu va mai efectua automat căutări de geolocație din cauza costului serviciului Google. Deși aceasta este o veste neplăcută, Geni a oferit recent posibilitatea de a efectua căutări de geolocație <i>după</i> trimitere. Când o locație este trimisă prin câmpul pentru loc, Geni efectuează interogarea și completează câmpurile de locație pe site. Alternativ, poți specifica propria cheie Google API în configurare. De asemenea, poți completa în continuare manual datele de locație în SmartCopy făcând clic pe pictograma glob $globe_icon$, iar dacă dorești să dezactivezi căutarea de geolocație Geni, o poți face din configurarea SmartCopy.",
+    "placeholders": {
+      "globe_icon": {
+        "content": "$1"
+      }
+    }
+  },
+  "Close": {
+    "message": "Închide"
+  },
+  "SmartCopy_does_not_currently_support_parsing": {
+    "message": "SmartCopy nu acceptă în prezent analizarea acestei pagini / acestui site / acestei colecții."
+  },
+  "SmartCopy_was_unable_to_read": {
+    "message": "SmartCopy nu a putut citi răspunsul de acces la contul Geni. Încearcă din nou."
+  },
+  "This_profile_is_not_in_the_World_Family_Tree": {
+    "message": "Acest profil nu se află în Arborele Familial Mondial."
+  },
+  "Limited_Right": {
+    "message": "Acest utilizator are drepturi limitate în SmartCopy."
+  },
+  "Grant_Tree_Building": {
+    "message": "Acordă drepturi de construire a arborelui"
+  },
+  "Granting_tree_building_rights": {
+    "message": "Acordarea drepturilor de construire a arborelui va oferi acestui utilizator capacitatea de a adăuga profiluri în arborele Geni prin SmartCopy. Dacă observi că nu sunt responsabili cu instrumentul, poți revoca drepturile."
+  },
+  "This_user_has_rights": {
+    "message": "Acest utilizator are drepturi de construire a arborelui în SmartCopy."
+  },
+  "Revoke_Tree_Building": {
+    "message": "Revocă drepturile de construire a arborelui"
+  },
+  "Tree_building_rights_were_granted_by": {
+    "message": "Drepturile de construire a arborelui au fost acordate de "
+  },
+  "Restore_Tree_Building": {
+    "message": "Restaurează drepturile de construire a arborelui"
+  },
+  "Tree_building_rights_were_revoked_by": {
+    "message": "Drepturile de construire a arborelui au fost revocate de "
+  },
+  "Continue_to_Research_this_Person": {
+    "message": "Continuă cercetarea acestei persoane"
+  },
+  "Invalid_Profile_Id": {
+    "message": "ID de profil invalid - Încearcă din nou"
+  },
+  "Research_this_Person": {
+    "message": "Cercetează această persoană"
+  },
+  "Loading___": {
+    "message": "Se încarcă..."
+  },
+  "SmartCopy_is_having_difficulty_reading_the_page": {
+    "message": "SmartCopy întâmpină dificultăți la citirea paginii. Încearcă să reîmprospătezi pagina."
+  },
+  "This_website_is_not_yet_supported_by_SmartCopy": {
+    "message": "Acest site nu este încă acceptat de SmartCopy."
+  },
+  "The_URL_or_ID_entered_failed_to_resolve": {
+    "message": "URL-ul sau ID-ul introdus nu a putut fi rezolvat."
+  },
+  "SmartCopy_was_unable_to_retrieve": {
+    "message": "SmartCopy nu a putut prelua datele profilului/familiei focale din Geni "
+  },
+  "Try_Again": {
+    "message": "Încearcă din nou"
+  },
+  "Invalid_Response": {
+    "message": "(răspuns invalid)."
+  },
+  "Geni_Message": {
+    "message": "Mesaj Geni : "
+  },
+  "No_Permissions": {
+    "message": "Geni răspunde că nu ai permisiuni pe profilul focal. Profilul poate fi privat și inaccesibil sau ar putea fi necesar să reautentifici SmartCopy pe Geni."
+  },
+  "Reauthenticate": {
+    "message": "Poți reautentifica "
+  },
+  "Clicking_Here": {
+    "message": "făcând clic aici"
+  },
+  "Rerunning_SC": {
+    "message": "și rulând din nou SmartCopy."
+  },
+  "Problem_with_the_collection": {
+    "message": "A apărut o problemă cu colecția - te rugăm să raportezi cu un link către pagină."
+  },
+  "Use_of_SmartCopy": {
+    "message": "Utilizarea SmartCopy pentru copierea membrilor familiei în Geni este gestionată. Poți "
+  },
+  "Request_for_a_Curator": {
+    "message": " solicita această abilitate de la un Curator"
+  },
+  "SmartCopy_was_unable_to_determine": {
+    "message": "SmartCopy nu a putut determina profilul Geni de utilizat ca destinație de copiere."
+  },
+  "Select_the_profile_on_Geni": {
+    "message": "Selectează profilul din Geni care corespunde persoanei focale de pe această pagină."
+  },
+  "Set_Geni_Destination_Profile": {
+    "message": "Setează profilul destinație Geni"
+  },
+  "Relatives": {
+    "message": "Rude"
+  },
+  "SmartCopy": {
+    "message": "SmartCopy"
+  },
+  "History": {
+    "message": "Istoric:"
+  },
+  "Error_injecting_script": {
+    "message": "A apărut o eroare la injectarea scriptului :"
+  },
+  "Loading_Geni_Relatives": {
+    "message": "Se încarcă rudele Geni"
+  },
+  "Geni_ID_or_URL": {
+    "message": "ID sau URL Geni"
+  },
+  "Set_Destination": {
+    "message": "Setează destinația"
+  },
+  "Select_from_History": {
+    "message": "Selectează din istoric"
+  },
+  "Geni_has": {
+    "message": "Geni are"
+  },
+  "HistoryLink_unreachable_message": {
+    "message": "Serviciul de autentificare HistoryLink nu a putut fi accesat. Verifică conexiunea la internet și încearcă din nou."
+  },
+  "collapse_all": {
+    "message": "restrânge tot"
+  },
+  "Hide_History": {
+    "message": "Ascunde istoricul"
+  },
+  "Leaving_Window": {
+    "message": "Părăsirea acestei ferestre înainte de finalizare poate duce la o copie incompletă a datelor"
+  },
+  "Geni_permission_denied_update": {
+    "message": "Geni a refuzat permisiunea - Nicio permisiune de actualizare pe: "
+  },
+  "Geni_permission_denied_add": {
+    "message": "Geni a refuzat permisiunea - Nicio permisiune de adăugare pe: "
+  },
+  "Skipped_No_Name": {
+    "message": ": omis, niciun nume selectat. Frate/soră vitreg(ă)? Sincronizează mai întâi celălalt soț al părintelui comun, apoi încearcă din nou."
+  },
+  "Add_Photo_Denied": {
+    "message": "Geni a refuzat permisiunea de a adăuga fotografie pe: "
+  },
+  "Geni_Tree_Updated": {
+    "message": "Arborele Geni a fost actualizat"
+  },
+  "Reminder_Duplicate": {
+    "message": "Memento: duplicat posibil"
+  },
+  "View_Profile": {
+    "message": "Vezi profilul"
+  },
+  "Tree_View": {
+    "message": "Vizualizare arbore"
+  },
+  "View_Profil": {
+    "message": "Vezi profilul"
+  },
+  "Invalid_ID": {
+    "message": "ID de profil invalid - Încearcă din nou"
+  },
+  "This_update": {
+    "message": "Această actualizare: "
+  },
+  "Cancel_Change": {
+    "message": "Anulează schimbarea focalizării"
+  },
+  "Change_Focus": {
+    "message": "Schimbă profilul focal"
+  },
+  "Deep_Research_skipped_for_this_run": {
+    "message": "Se omit căutările rămase..."
+  },
+  "File5": {
+    "message": "====================research.js========================================"
+  },
+  "Other_Resources": {
+    "message": "Alte resurse"
+  },
+  "Unable_to_create_research_links_on_this_profile": {
+    "message": "Nu se pot crea linkuri de cercetare pentru acest profil."
+  },
+  "Google_Search": {
+    "message": "Căutare Google"
+  },
+  "NewsPapers": {
+    "message": "Ziare"
+  },
+  "Books": {
+    "message": "Cărți"
+  },
+  "Genealogy": {
+    "message": "Genealogie"
+  },
+  "Obituaries": {
+    "message": "Necrologuri"
+  },
+  "Genealogies": {
+    "message": "Genealogii"
+  },
+  "MessageBoard": {
+    "message": "Forum"
+  },
+  "Geni_Search": {
+    "message": "Căutare Geni"
+  },
+  "Collections": {
+    "message": "Colecții"
+  },
+  "Records": {
+    "message": "Înregistrări"
+  },
+  "Gravestones": {
+    "message": "Pietre funerare"
+  },
+  "Publications": {
+    "message": "Publicații"
+  },
+  "Name_Search": {
+    "message": "Căutare după nume"
+  },
+  "All_Collections": {
+    "message": "Toate colecțiile"
+  },
+  "Holocaust": {
+    "message": "Holocaust"
+  }
 }

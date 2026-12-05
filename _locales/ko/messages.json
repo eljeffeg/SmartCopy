@@ -1,761 +1,1282 @@
 {
-    "appName": {
-        "message": "SmartCopy"
-    },
-    "appShortName": {
-        "message": "SmartCopy"
-    },
-    "appDesc": {
-        "message": "계보 데이터를 Geni로 복사하는 도구입니다."
-    },
-    "switchOn": {
-        "message": "켜짐"
-    },
-    "switchOff": {
-        "message": "꺼짐"
-    },
-    "consistencyCheck": {
-        "message": "일관성 검사"
-    },
-    "contains_incorrect_uppercase_lowercase_in_name": {
-        "message": "$person$의 $pronoun$ 이름에 대문자/소문자가 잘못 사용되었습니다($lang$).",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            },
-            "lang": {
-                "content": "$3"
-            }
-        }
-    },
-    "contains_incorrect_uppercase_lowercase_in_name_default": {
-        "message": "$person$의 $pronoun$ 이름에 대문자/소문자가 잘못 사용되었습니다.",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            }
-        }
-    },
-    "contains_patronym_in_first_name": {
-        "message": "$person$의 $pronoun$ 이름에 부칭/모칭이 포함되어 있습니다($lang$).",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            },
-            "lang": {
-                "content": "$3"
-            }
-        }
-    },
-    "contains_patronym_in_first_name_default": {
-        "message": "$person$의 $pronoun$ 이름에 부칭/모칭이 포함되어 있습니다.",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            }
-        }
-    },
-    "contains_non_patronym_in_middle_name": {
-        "message": "$person$의 $pronoun$ 중간 이름에 부칭/모칭이 아닌 내용이 포함되어 있습니다($lang$).",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            },
-            "lang": {
-                "content": "$3"
-            }
-        }
-    },
-    "contains_non_patronym_in_middle_name_default": {
-        "message": "$person$의 $pronoun$ 중간 이름에 부칭/모칭이 아닌 내용이 포함되어 있습니다.",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            }
-        }
-    },
-    "consistencyCheckLiving": {
-        "message": "생존"
-    },
-    "claimed": {
-        "message": "등록됨"
-    },
-    "fixCase": {
-        "message": "대소문자 수정"
-    },
-    "fixed": {
-        "message": "수정됨"
-    },
-    "fixName": {
-        "message": "이름 수정"
-    },
-    "fixSpace": {
-        "message": "공백 수정"
-    },
-    "fixSuffix": {
-        "message": "접미사 수정"
-    },
-    "fixTitle": {
-        "message": "호칭 수정"
-    },
-    "noPermission": {
-        "message": "수정 권한 없음"
-    },
-    "makePublic": {
-        "message": "공개로 설정"
-    },
-    "numFamilyMembersBornBeforeYearAreSetAsPrivate": {
-        "message": "$count$명의 가족 구성원이 약 $year$년 이전에 태어났으며 비공개로 설정되어 있습니다.",
-        "placeholders": {
-            "count": {
-                "content": "$1"
-            },
-            "year": {
-                "content": "$2"
-            }
-        }
-    },
-    "personWasBornBeforeYearAndIsSetAsPrivate": {
-        "message": "$person$은(는) 약 $year$년 이전에 태어났으며 비공개로 설정되어 있습니다.",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "year": {
-                "content": "$2"
-            }
-        }
-    },
-    "Research_this_Person": {
-        "message": "이 인물 조사"
-    },
-    "All_Collections": {
-        "message": "모든 컬렉션"
-    },
-    "Collections": {
-        "message": "컬렉션"
-    },
-    "Publications": {
-        "message": "출판물"
-    },
-    "Holocaust": {
-        "message": "홀로코스트"
-    },
-    "Name_Search": {
-        "message": "이름 검색"
-    },
-    "Gravestones": {
-        "message": "묘비"
-    },
-    "Genealogies": {
-        "message": "계보"
-    },
-    "Genealogy": {
-        "message": "계보"
-    },
-    "Geni_Search": {
-        "message": "Geni 검색"
-    },
-    "Google_Search": {
-        "message": "Google 검색"
-    },
-    "Records": {
-        "message": "기록"
-    },
-    "Messageboard": {
-        "message": "게시판"
-    },
-    "Newspapers": {
-        "message": "신문"
-    },
-    "Books": {
-        "message": "도서"
-    },
-    "Obituaries": {
-        "message": "부고"
-    },
-    "Other_Resources": {
-        "message": "기타 자료"
-    },
-    "Unable_to_create_research_links_on_this_profile": {
-        "message": "이 프로필에 조사 링크를 만들 수 없습니다."
-    },
-    "Loading___": {
-        "message": "불러오는 중..."
-    },
-    "HistoryLink_unreachable_message": {
-        "message": "HistoryLink 로그인 서비스에 연결할 수 없습니다. 인터넷 연결을 확인한 후 다시 시도하세요."
-    },
-    "HistoryLink": {
-        "message": "HistoryLink 도구"
-    },
-    "Ancestor_Graph": {
-        "message": "조상 그래프"
-    },
-    "Descendant_Graph": {
-        "message": "후손 그래프"
-    },
-    "History_Search": {
-        "message": "역사 검색"
-    },
-    "Forest_Density_Calculator": {
-        "message": "밀도 계산기"
-    },
-    "Path_To_User": {
-        "message": "사용자까지의 경로"
-    },
-    "Configuration": {
-        "message": "설정"
-    },
-    "Copy_Preferences": {
-        "message": "복사 환경설정"
-    },
-    "Consistency_Checks": {
-        "message": "일관성 검사"
-    },
-    "Geni_Customization": {
-        "message": "Geni 사용자 지정"
-    },
-    "Note_Dates_that_contain_Between_Before_and_After___": {
-        "message": "참고: \"사이\", \"이전\", \"이후\"가 포함된 날짜는 일관성 검사에서 비교하지 않습니다. \"약\"으로 표시된 날짜는 정확한 날짜로 간주합니다."
-    },
-    "Run_consistency_checks_when_viewing_Geni_profiles": {
-        "message": "Geni 프로필을 볼 때 일관성 검사를 실행합니다."
-    },
-    "Age_difference_between_partners_is_significant": {
-        "message": "배우자/파트너 간 나이 차이가 큽니다"
-    },
-    "Maiden_name_same_as_husbands_last_name": {
-        "message": "출생 성이 남편의 성과 같습니다"
-    },
-    "Husband_and_wife_death_dates_the_same": {
-        "message": "남편과 아내의 사망일이 같습니다"
-    },
-    "Husband_death_date_same_as_marriage_date": {
-        "message": "남편의 사망일이 결혼일과 같습니다"
-    },
-    "Wife_death_date_same_as_marriage_date": {
-        "message": "아내의 사망일이 결혼일과 같습니다"
-    },
-    "Born_after_marriage": {
-        "message": "결혼 후 출생"
-    },
-    "Died_before_marriage": {
-        "message": "결혼 전 사망"
-    },
-    "Implausible_marriage_age_too_young": {
-        "message": "결혼 연령이 비현실적입니다: 너무 어림"
-    },
-    "Siblings_ages_too_close_together": {
-        "message": "형제자매의 나이 차이가 너무 작습니다"
-    },
-    "Born_before_parent_birth": {
-        "message": "부모가 태어나기 전에 출생"
-    },
-    "Born_after_parent_death": {
-        "message": "부모가 사망한 후 출생"
-    },
-    "Death_before_baptism_date": {
-        "message": "세례일 이전에 사망"
-    },
-    "Death_after_burial_date": {
-        "message": "매장일 이후에 사망"
-    },
-    "Parent_too_young_for_childs_birth": {
-        "message": "자녀 출생 당시 부모가 너무 어립니다"
-    },
-    "Mother_too_old_for_childs_birth": {
-        "message": "자녀 출생 당시 어머니의 나이가 너무 많습니다"
-    },
-    "Born_before_parent_marriage": {
-        "message": "부모의 결혼 이전에 출생"
-    },
-    "Excessive_Age": {
-        "message": "지나치게 높은 나이"
-    },
-    "Born_after_death": {
-        "message": "사망 후 출생"
-    },
-    "Name_contains_double_space": {
-        "message": "이름에 연속된 공백이 있습니다"
-    },
-    "Name_contains_alias": {
-        "message": "이름에 별칭이 포함되어 있습니다"
-    },
-    "Name_contains_improper_use_of_uppercase_lowercase": {
-        "message": "이름에 대문자/소문자가 잘못 사용되었습니다"
-    },
-    "First_Name_ends_in_suffix_eg___": {
-        "message": "이름이 접미사로 끝납니다(예: 'i','ii','iii','iv','jr','sr')"
-    },
-    "Salutation_or_relationship_in_title_eg___": {
-        "message": "호칭 필드에 경칭 또는 관계가 포함되어 있습니다(예: 'Mr', 'Mrs')"
-    },
-    "Salutation_or_relationship_in_suffix_eg___": {
-        "message": "접미사 필드에 경칭 또는 관계가 포함되어 있습니다(예: 'Mr', 'Mrs')"
-    },
-    "Relationship_cycle_in_immediate_family": {
-        "message": "직계 가족 내 관계 순환이 있습니다"
-    },
-    "Check_date_formatting_for_inconsistent_values": {
-        "message": "날짜 형식에 일관되지 않은 값이 있는지 확인"
-    },
-    "Check_for_pending_data_conflict_resolution": {
-        "message": "해결 대기 중인 데이터 충돌 확인"
-    },
-    "Self_check_profile_for_inconsistent_dates_and_values": {
-        "message": "프로필의 날짜와 값이 일관되는지 자동으로 확인합니다."
-    },
-    "Check_name_fields_for_improper_values": {
-        "message": "이름 필드에 부적절한 값이 있는지 확인"
-    },
-    "Check_name_fields_for_living_profiles": {
-        "message": "빠른 수정에서 생존자 프로필 제외"
-    },
-    "Check_profile_for_pending_data_conflicts": {
-        "message": "프로필에 대기 중인 데이터 충돌이 있는지 확인"
-    },
-    "Check_date_values_for_irregular_formatting": {
-        "message": "날짜 값의 비정상적인 형식 확인"
-    },
-    "Check_when_location_is_missing_a_country": {
-        "message": "위치에 국가가 누락된 경우 확인"
-    },
-    "Maximum_year_to_be_private": {
-        "message": "비공개로 유지할 최대 연도:"
-    },
-    "Maximum_age": {
-        "message": "최대 나이:"
-    },
-    "Check_the_dates_of_children_against_their_parents": {
-        "message": "자녀의 날짜를 부모의 날짜와 비교합니다."
-    },
-    "Check_child_is_born_after_parent_marriage": {
-        "message": "자녀가 부모의 결혼 후 태어났는지 확인"
-    },
-    "Age_the_parent_is_too_young_to_have_a_child": {
-        "message": "부모가 자녀를 두기에는 너무 어리다고 판단하는 나이"
-    },
-    "Age_the_mother_is_too_old_to_have_a_child": {
-        "message": "어머니가 자녀를 두기에는 너무 많다고 판단하는 나이"
-    },
-    "Check_the_values_of_partner_spouses_against_each_other": {
-        "message": "파트너/배우자의 값을 서로 비교합니다."
-    },
-    "Identify_possible_maiden_name_copy_issues": {
-        "message": "출생 성 복사에서 발생할 수 있는 문제 식별"
-    },
-    "Age_the_spouse_is_too_young_to_be_married": {
-        "message": "배우자가 결혼하기에는 너무 어리다고 판단하는 나이"
-    },
-    "Maximum_age_difference_between_spouses": {
-        "message": "배우자 간 최대 나이 차이"
-    },
-    "Check_siblings_birth_are_over_": {
-        "message": "형제자매의 출생 간격이 "
-    },
-    "_months_apart_excl_twins": {
-        "message": " 개월을 초과하는지 확인(쌍둥이 제외)."
-    },
-    "Future_options_to_add_features_to_Geni": {
-        "message": "향후 Geni에 기능을 추가하기 위한 옵션입니다."
-    },
-    "This_profile_is_not_in_the_World_Family_Tree": {
-        "message": "이 프로필은 세계 가족 트리에 포함되어 있지 않습니다."
-    },
-    "Add_to_History": {
-        "message": "기록에 추가"
-    },
-    "Show_History": {
-        "message": "기록 표시"
-    },
-    "Hide_History": {
-        "message": "기록 숨기기"
-    },
-    "Clear_History": {
-        "message": "기록 지우기"
-    },
-    "Notice___Please_Read": {
-        "message": "알림 - 읽어 주세요"
-    },
-    "SmartCopy_will_no_longer_do_geo_location_lookups___": {
-        "message": "Google 서비스 비용으로 인해 SmartCopy는 더 이상 지리 위치 조회를 자동으로 수행하지 않습니다. 아쉬운 소식이지만, Geni는 최근 제출 <i>후</i> 지리 위치 조회를 수행하는 기능을 제공하기 시작했습니다. 장소 필드를 통해 위치를 제출하면 Geni가 조회를 수행하고 웹사이트의 위치 필드를 채웁니다. 또는 설정에서 자신의 Google API 키를 지정할 수 있습니다. 지구본 아이콘 $globe_icon$을 클릭하여 SmartCopy에서 위치 데이터를 수동으로 입력할 수도 있으며, Geni의 지리 위치 조회를 비활성화하려면 SmartCopy 설정에서 변경할 수 있습니다.",
-        "placeholders": {
-            "globe_icon": {
-                "content": "$1"
-            }
-        }
-    },
-    "Close": {
-        "message": "닫기"
-    },
-    "Display_Add_Biography_button_in_About": {
-        "message": "정보에 \"전기 추가\" 버튼 표시"
-    },
-    "Add_Biography": {
-        "message": "전기 추가"
-    },
-    "Export_Profiles_button_on_Project_Actions": {
-        "message": "프로젝트 작업에 \"프로필 내보내기\" 버튼 표시"
-    },
-    "Export_Profiles": {
-        "message": "프로필 내보내기"
-    },
-    "SmartCopy_does_not_currently_support_parsing": {
-        "message": "SmartCopy는 현재 이 페이지 / 사이트 / 컬렉션의 분석을 지원하지 않습니다."
-    },
-    "SmartCopy_is_having_difficulty_reading_the_page": {
-        "message": "SmartCopy가 페이지를 읽는 데 문제가 있습니다. 페이지를 새로 고쳐 보세요."
-    },
-    "This_website_is_not_yet_supported_by_SmartCopy": {
-        "message": "이 웹사이트는 아직 SmartCopy에서 지원되지 않습니다."
-    },
-    "Selection": {
-        "message": "선택"
-    },
-    "Simplify_form_by_hiding_unused_fields": {
-        "message": "사용하지 않는 필드를 숨겨 양식 간소화"
-    },
-    "Enable_photo_checkbox_auto_selection": {
-        "message": "사진 체크박스 자동 선택 활성화"
-    },
-    "Reminder_user_responsible": {
-        "message": "알림: 이미지를 복사할 때 필요한<br>사진작가의 허가를 받는 책임은<br>사용자에게 있습니다."
-    },
-    "Exclude_private_profile_auto_select": {
-        "message": "<private> 프로필 자동 선택 제외"
-    },
-    "Est_burial_date_from_death_if_location": {
-        "message": "위치가 있으면 사망일을 기준으로 매장일 추정"
-    },
-    "This_change_will_take_effect_at_next_use": {
-        "message": "이 변경 사항은 다음 사용 시 적용됩니다."
-    },
-    "Location": {
-        "message": "위치"
-    },
-    "Enable_Geolocation": {
-        "message": "지리 위치 활성화"
-    },
-    "API_Key": {
-        "message": "API 키"
-    },
-    "Location_fields_auto_select_one_select_all": {
-        "message": "위치 필드에서 하나를 선택하면 모두 선택"
-    },
-    "Naming": {
-        "message": "이름"
-    },
-    "Auto_populate_empty_birth_name_fields": {
-        "message": "빈 출생 이름 필드 자동 채우기"
-    },
-    "Auto_fill_married_last_name": {
-        "message": "결혼 후 성 자동 채우기"
-    },
-    "Parse_for_middle_names_automatically": {
-        "message": "중간 이름 자동 인식"
-    },
-    "Auto_adjust_the_names_for_mixed_case": {
-        "message": "이름의 대문자/소문자 자동 조정"
-    },
-    "Force_compound_lastname_to_lowercase": {
-        "message": "복합 성을 소문자로 강제 변환"
-    },
-    "Default_children_to_likely_Geni_parent": {
-        "message": "자녀를 가장 가능성이 높은 Geni 부모에 기본 연결"
-    },
-    "Default_deceased_profiles_to_public": {
-        "message": "사망자 프로필을 기본적으로 공개로 설정"
-    },
-    "Add_reference_to_Geni_s_About_section": {
-        "message": "Geni의 정보 섹션에 출처 추가"
-    },
-    "Display_the_Geni_side_data_by_default": {
-        "message": "기본적으로 Geni 쪽 데이터 표시"
-    },
-    "Please_select_one_of_the_Matches": {
-        "message": "이 결과 페이지에서 일치 항목 중 하나를 선택하세요."
-    },
-    "_year_age_difference_between_": {
-        "message": " 세의 나이 차이: "
-    },
-    "Birth_Surname_of_": {
-        "message": "출생 성: "
-    },
-    "_is_the_same_as_the_last_name_of_": {
-        "message": " 의 성과 같습니다: "
-    },
-    "Death_date_of_": {
-        "message": "사망일: "
-    },
-    "_is_the_same_as_the_death_date_of_": {
-        "message": " 의 사망일과 같습니다: "
-    },
-    "_is_the_same_as_": {
-        "message": " 와(과) 같습니다: "
-    },
-    "_marriage_date": {
-        "message": " 결혼일"
-    },
-    "_born_after_": {
-        "message": " 이후 출생 "
-    },
-    "_died_before_": {
-        "message": " 이전 사망 "
-    },
-    "_years_old_for_": {
-        "message": " 세, "
-    },
-    "_marriage": {
-        "message": " 결혼"
-    },
-    "Birth_date_of_": {
-        "message": "출생일: "
-    },
-    "_and_": {
-        "message": " 및 "
-    },
-    "_are_within_": {
-        "message": " 의 차이가 "
-    },
-    "_months": {
-        "message": " 개월 이내"
-    },
-    "_born_before_the_birth_of_": {
-        "message": " 의 출생 이전에 출생 "
-    },
-    "death": {
-        "message": "사망"
-    },
-    "_born_after_the_death_of_": {
-        "message": " 의 사망 이후에 출생 "
-    },
-    "_is_under_": {
-        "message": " 미만 "
-    },
-    "_years_old_for_the_birth_of_": {
-        "message": " 세, 다음 사람의 출생 당시: "
-    },
-    "_is_over_": {
-        "message": " 초과 "
-    },
-    "_born_before_the_marriage_of_": {
-        "message": " 의 결혼 이전에 출생 "
-    },
-    "_parents_": {
-        "message": " 부모 "
-    },
-    "_has_pending_": {
-        "message": " 대기 중인 "
-    },
-    "data_conflicts": {
-        "message": "데이터 충돌"
-    },
-    "The_age_of_": {
-        "message": "나이: "
-    },
-    "_exceeds_": {
-        "message": " 초과 "
-    },
-    "_years": {
-        "message": " 세"
-    },
-    "_is_after_": {
-        "message": " 보다 이후 "
-    },
-    "_death_date": {
-        "message": " 사망일"
-    },
-    "Baptism_date_of_": {
-        "message": "세례일: "
-    },
-    "_is_before_": {
-        "message": " 보다 이전 "
-    },
-    "_birth_date": {
-        "message": " 출생일"
-    },
-    "_burial_date": {
-        "message": " 매장일"
-    },
-    "_contains_a_double_space_in_": {
-        "message": " 다음 필드에 연속된 공백이 있습니다: "
-    },
-    "first_name": {
-        "message": "이름"
-    },
-    "_contains_a_double_or_trailing_space_in_": {
-        "message": " 다음 필드에 연속된 공백 또는 끝 공백이 있습니다: "
-    },
-    "_names": {
-        "message": " 이름"
-    },
-    "_contains_an_alias_in_": {
-        "message": " 다음 필드에 별칭이 있습니다: "
-    },
-    "_appears_to_contain_a_suffix_in_": {
-        "message": " 다음 필드에 접미사가 있는 것으로 보입니다: "
-    },
-    "Move_Suffix": {
-        "message": "접미사 이동"
-    },
-    "_contains_improper_use_of_salutation_in_": {
-        "message": " 다음 필드에 경칭이 잘못 사용되었습니다: "
-    },
-    "_title": {
-        "message": " 호칭"
-    },
-    "Remove_salutation": {
-        "message": "경칭 제거"
-    },
-    "_contains_improper_use_of_relationship_in_": {
-        "message": " 다음 필드에 관계가 잘못 사용되었습니다: "
-    },
-    "_suffix": {
-        "message": " 접미사"
-    },
-    "Remove_relationship": {
-        "message": "관계 제거"
-    },
-    "_contains_improper_use_of_a_numbering_scheme_in_": {
-        "message": " 다음 필드에 번호 체계가 잘못 사용되었습니다: "
-    },
-    "Remove_numeric": {
-        "message": "숫자 제거"
-    },
-    "_is_in_a_relationship_cycle_within_the_immediate_family": {
-        "message": " 직계 가족 내 관계 순환에 포함되어 있습니다"
-    },
-    "_contains_an_invalid_": {
-        "message": " 유효하지 않은 "
-    },
-    "_date_month_greater_than_12": {
-        "message": " 날짜가 있습니다. 월이 12보다 큽니다."
-    },
-    "_date_day_greater_than_31": {
-        "message": " 날짜가 있습니다. 일이 31보다 큽니다."
-    },
-    "_date": {
-        "message": " 날짜"
-    },
-    "_contains_an_incomplete_": {
-        "message": " 불완전한 "
-    },
-    "_date_missing_month": {
-        "message": " 날짜가 있습니다. 월이 없습니다."
-    },
-    "_date_missing_year": {
-        "message": " 날짜가 있습니다. 연도가 없습니다."
-    },
-    "_contains_a_": {
-        "message": " 포함: "
-    },
-    "_location_without_a_country": {
-        "message": " 국가가 없는 위치"
-    },
-    "his": {
-        "message": "그의"
-    },
-    "her": {
-        "message": "그녀의"
-    },
-    "their": {
-        "message": "그들의"
-    },
-    "mother": {
-        "message": "어머니"
-    },
-    "father": {
-        "message": "아버지"
-    },
-    "parent": {
-        "message": "부모"
-    },
-    "brother": {
-        "message": "형제"
-    },
-    "sibling": {
-        "message": "형제자매"
-    },
-    "wife": {
-        "message": "아내"
-    },
-    "husband": {
-        "message": "남편"
-    },
-    "partner": {
-        "message": "파트너"
-    },
-    "Enable_Google_Geocoding": {
-        "message": "Google 지오코딩 사용"
-    },
-    "Parse_locations_with_FamilySearch_Places": {
-        "message": "FamilySearch Places로 위치 분석 (실험적 기능)"
-    },
-    "Use_current_location_name_for_burial": {
-        "message": "매장지에 현재 지명 사용 (역사적 지명 대신)"
-    },
-    "Move_cemetery_info_from_death_to_burial_location": {
-        "message": "묘지 정보를 사망 장소에서 매장 장소로 이동"
-    },
-    "Family_Data": {
-        "message": "가족 데이터"
-    },
-    "Deep_Research_for_full_details_takes_longer": {
-        "message": "전체 세부정보를 위한 심층 조사 (시간이 더 걸림)"
-    },
-    "Skip_Deep_Research_for_this_run": {
-        "message": "심층 조사 건너뛰기"
-    },
-    "Deep_Research_skipped_for_this_run": {
-        "message": "나머지 조회를 건너뛰는 중..."
-    },
-    "Estimate_birth_years": {
-        "message": "출생/결혼/사망/매장 연도 추정"
-    },
-    "Average_generational_gap_years": {
-        "message": "평균 세대 간격 (년):"
-    },
-    "Average_spousal_age_gap_years": {
-        "message": "배우자 간 평균 나이 차이 (년):"
-    },
-    "Show_birth_death_years_in_dropdowns": {
-        "message": "드롭다운에 출생/사망 연도 표시"
-    },
-    "Male": {
-        "message": "남성"
-    },
-    "Female": {
-        "message": "여성"
-    },
-    "Unknown": {
-        "message": "알 수 없음"
-    },
-    "Living": {
-        "message": "생존"
-    },
-    "Deceased": {
-        "message": "사망"
-    },
-    "Fix_All_Case_Issues": {
-        "message": "모두 수정"
+  "File0": {
+    "message": "====================manifest.json & background.js===KO=v4.18.1===================================="
+  },
+  "appName": {
+    "message": "SmartCopy"
+  },
+  "appShortName": {
+    "message": "SmartCopy"
+  },
+  "appDesc": {
+    "message": "계보 데이터를 Geni로 복사하는 도구입니다."
+  },
+  "SC_Experimental": {
+    "message": "SmartCopy - 사이트 실험적 지원, 결과를 다시 확인하세요"
+  },
+  "SC_Supported": {
+    "message": "SmartCopy - 지원되는 사이트"
+  },
+  "File1": {
+    "message": "====================buildform.js========================================"
+  },
+  "Determining_Locations": {
+    "message": "위치 확인 중"
+  },
+  "Title": {
+    "message": "호칭"
+  },
+  "FFirst_Name": {
+    "message": "이름"
+  },
+  "Middle_Name": {
+    "message": "중간 이름"
+  },
+  "Last_Name": {
+    "message": "성"
+  },
+  "Birth_Name": {
+    "message": "출생 이름"
+  },
+  "suffix": {
+    "message": "접미사"
+  },
+  "Display_Name": {
+    "message": "표시 이름"
+  },
+  "Also_Known_As": {
+    "message": "다른 이름"
+  },
+  "Gender": {
+    "message": "성별"
+  },
+  "Male": {
+    "message": "남성"
+  },
+  "Female": {
+    "message": "여성"
+  },
+  "Unknown": {
+    "message": "알 수 없음"
+  },
+  "Deceased": {
+    "message": "사망"
+  },
+  "Living": {
+    "message": "생존"
+  },
+  "Vital": {
+    "message": "필수"
+  },
+  "LLiving": {
+    "message": "생존"
+  },
+  "Privacy": {
+    "message": "개인정보"
+  },
+  "City": {
+    "message": "시"
+  },
+  "County": {
+    "message": "군"
+  },
+  "State": {
+    "message": "주/지역"
+  },
+  "Country": {
+    "message": "국가"
+  },
+  "Latitude": {
+    "message": "위도:"
+  },
+  "Longitude": {
+    "message": "경도:"
+  },
+  "Birth": {
+    "message": "출생"
+  },
+  "Death": {
+    "message": "사망"
+  },
+  "Alias": {
+    "message": "별칭"
+  },
+  "names": {
+    "message": "이름"
+  },
+  "living_status": {
+    "message": "생존 상태"
+  },
+  "Birth_Date": {
+    "message": "출생일:"
+  },
+  "Baptism_Date": {
+    "message": "세례일:"
+  },
+  "Death_Date": {
+    "message": "사망일:"
+  },
+  "Burial_Date": {
+    "message": "매장일:"
+  },
+  "Marriage_Date": {
+    "message": "결혼일:"
+  },
+  "Divorce_Date": {
+    "message": "이혼일:"
+  },
+  "Birth_Location": {
+    "message": "출생지:"
+  },
+  "Baptism_Location": {
+    "message": "세례지:"
+  },
+  "Death_Location": {
+    "message": "사망지:"
+  },
+  "Burial_Location": {
+    "message": "매장지:"
+  },
+  "Marriage_Location": {
+    "message": "결혼지:"
+  },
+  "Divorce_Location": {
+    "message": "이혼지:"
+  },
+  "Death_Cause": {
+    "message": "사망 원인:"
+  },
+  "Hiding_Unused_Fields": {
+    "message": " ▾ 사용하지 않는 필드 숨기기"
+  },
+  "Showing_All_Fields": {
+    "message": " ▸ 모든 필드 표시"
+  },
+  "About": {
+    "message": "정보"
+  },
+  "Location_lookup_may_be_incorrect": {
+    "message": "위치 조회가 올바르지 않을 수 있습니다."
+  },
+  "Location_lookup_failed": {
+    "message": "위치 조회에 실패했습니다."
+  },
+  "Toggle_Geolocation": {
+    "message": "지리 위치 전환"
+  },
+  "Edit_Location": {
+    "message": "위치 편집"
+  },
+  "Copy_Coordinates": {
+    "message": "좌표 복사"
+  },
+  "Disabled": {
+    "message": "비활성화됨"
+  },
+  "Profile_Update_Disabled": {
+    "message": "프로필 업데이트 비활성화됨: 1600년 이전 또는 1000년 이전 (큐레이터)"
+  },
+  "Pre_1600": {
+    "message": "1600년 이전 - 비활성화됨"
+  },
+  "Half_sibling": {
+    "message": "이복 형제자매"
+  },
+  "Ambiguous_Date": {
+    "message": "모호한 날짜"
+  },
+  "Action": {
+    "message": "작업:"
+  },
+  "This_profile_is_locked": {
+    "message": "이 프로필은 잠겨 있습니다 - 편집 권한이 없으므로 모든 필드가 비활성화되어 있습니다"
+  },
+  "Place": {
+    "message": "장소"
+  },
+  "Update_location_resubmit_to_FamilySearch": {
+    "message": "위치 및/또는 연도를 업데이트한 후 FamilySearch의 역사적 장소 조회에 다시 제출하세요."
+  },
+  "Update_location_resubmit_to_Google": {
+    "message": "위치를 업데이트하고 지리 위치를 위해 Google에 다시 제출하세요."
+  },
+  "PParent": {
+    "message": "부모"
+  },
+  "SSibling": {
+    "message": "형제자매"
+  },
+  "Spouse": {
+    "message": "배우자"
+  },
+  "Child": {
+    "message": "자녀"
+  },
+  "FFather": {
+    "message": "아버지"
+  },
+  "BBrother": {
+    "message": "형제"
+  },
+  "HHusband": {
+    "message": "남편"
+  },
+  "Son": {
+    "message": "아들"
+  },
+  "MMother": {
+    "message": "어머니"
+  },
+  "Sister": {
+    "message": "자매"
+  },
+  "WWife": {
+    "message": "아내"
+  },
+  "Daughter": {
+    "message": "딸"
+  },
+  "Update": {
+    "message": "업데이트"
+  },
+  "Add": {
+    "message": "추가"
+  },
+  "Add_Profile": {
+    "message": "프로필 추가"
+  },
+  "Public": {
+    "message": "공개"
+  },
+  "Private": {
+    "message": "비공개"
+  },
+  "File2": {
+    "message": "====================content.js========================================"
+  },
+  "Add_Biography": {
+    "message": "전기 추가"
+  },
+  "Actions": {
+    "message": "작업"
+  },
+  "Export_Profiles": {
+    "message": "프로필 내보내기"
+  },
+  "numFamilyMembersBornBeforeYearAreSetAsPrivate": {
+    "message": "$count$명의 가족 구성원이 약 $year$년 이전에 태어났으며 비공개로 설정되어 있습니다.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "year": {
+        "content": "$2"
+      }
     }
+  },
+  "makePublic": {
+    "message": "공개로 설정"
+  },
+  "personWasBornBeforeYearAndIsSetAsPrivate": {
+    "message": "$person$은(는) 약 $year$년 이전에 태어났으며 비공개로 설정되어 있습니다.",
+    "placeholders": {
+      "person": {
+        "content": "$1"
+      },
+      "year": {
+        "content": "$2"
+      }
+    }
+  },
+  "More_than_": {
+    "message": "초과: "
+  },
+  "_year_age_difference_between_": {
+    "message": " 세의 나이 차이: "
+  },
+  "_and_": {
+    "message": " 및 "
+  },
+  "Birth_Surname_of_": {
+    "message": "출생 성: "
+  },
+  "_is_the_same_as_the_last_name_of_": {
+    "message": " 의 성과 같습니다: "
+  },
+  "Death_date_of_": {
+    "message": "사망일: "
+  },
+  "_is_the_same_as_the_death_date_of_": {
+    "message": " 의 사망일과 같습니다: "
+  },
+  "_is_the_same_as_": {
+    "message": " 와(과) 같습니다: "
+  },
+  "_marriage_date": {
+    "message": " 결혼일"
+  },
+  "_born_after_": {
+    "message": " 이후 출생 "
+  },
+  "_died_before_": {
+    "message": " 이전 사망 "
+  },
+  "_is_under_": {
+    "message": " 미만 "
+  },
+  "_years_old_for_": {
+    "message": " 세, "
+  },
+  "_marriage": {
+    "message": " 결혼"
+  },
+  "Birth_date_of_": {
+    "message": "출생일: "
+  },
+  "_are_within_": {
+    "message": " 의 차이가 "
+  },
+  "_months": {
+    "message": " 개월 이내"
+  },
+  "_born_before_the_birth_of_": {
+    "message": " 의 출생 이전에 출생 "
+  },
+  "_born_after_the_death_of_": {
+    "message": " 의 사망 이후에 출생 "
+  },
+  "_years_old_for_the_birth_of_": {
+    "message": " 세, 다음 사람의 출생 당시: "
+  },
+  "_is_over_": {
+    "message": " 초과 "
+  },
+  "_born_before_the_marriage_of_": {
+    "message": " 의 결혼 이전에 출생 "
+  },
+  "_parents_": {
+    "message": " 부모 "
+  },
+  "_has_pending_": {
+    "message": " 대기 중인 "
+  },
+  "data_conflicts": {
+    "message": "데이터 충돌"
+  },
+  "The_age_of_": {
+    "message": "나이: "
+  },
+  "_exceeds_": {
+    "message": " 초과 "
+  },
+  "_years": {
+    "message": " 세"
+  },
+  "_is_after_": {
+    "message": " 보다 이후 "
+  },
+  "_death_date": {
+    "message": " 사망일"
+  },
+  "Baptism_date_of_": {
+    "message": "세례일: "
+  },
+  "_is_before_": {
+    "message": " 보다 이전 "
+  },
+  "_birth_date": {
+    "message": " 출생일"
+  },
+  "_burial_date": {
+    "message": " 매장일"
+  },
+  "_contains_a_double_space_in_": {
+    "message": " 다음 필드에 연속된 공백이 있습니다: "
+  },
+  "fixSpace": {
+    "message": "공백 수정"
+  },
+  "noPermission": {
+    "message": "수정 권한 없음"
+  },
+  "_contains_a_double_or_trailing_space_in_": {
+    "message": " 다음 필드에 연속된 공백 또는 끝 공백이 있습니다: "
+  },
+  "_names": {
+    "message": " 이름"
+  },
+  "_contains_an_alias_in_": {
+    "message": " 다음 필드에 별칭이 있습니다: "
+  },
+  "first_name": {
+    "message": "이름"
+  },
+  "contains_incorrect_uppercase_lowercase_in_name_default": {
+    "message": "$person$의 $pronoun$ 이름에 대문자/소문자가 잘못 사용되었습니다.",
+    "placeholders": {
+      "person": {
+        "content": "$1"
+      },
+      "pronoun": {
+        "content": "$2"
+      }
+    }
+  },
+  "fixCase": {
+    "message": "대소문자 수정"
+  },
+  "_appears_to_contain_a_suffix_in_": {
+    "message": " 다음 필드에 접미사가 있는 것으로 보입니다: "
+  },
+  "_first_name": {
+    "message": " 이름"
+  },
+  "fixSuffix": {
+    "message": "접미사 수정"
+  },
+  "contains_improper_use_of_salutation_in_": {
+    "message": "다음 필드에 경칭이 잘못 사용되었습니다:"
+  },
+  "_title": {
+    "message": " 호칭"
+  },
+  "fixTitle": {
+    "message": "호칭 수정"
+  },
+  "_contains_improper_use_of_relationship_in_": {
+    "message": " 다음 필드에 관계가 잘못 사용되었습니다: "
+  },
+  "_contains_improper_use_of_a_numbering_scheme_in_": {
+    "message": " 다음 필드에 번호 체계가 잘못 사용되었습니다: "
+  },
+  "_birth_surname": {
+    "message": " 출생 성"
+  },
+  "fixName": {
+    "message": "이름 수정"
+  },
+  "_contains_improper_use_of_salutation_in_": {
+    "message": " 다음 필드에 경칭이 잘못 사용되었습니다: "
+  },
+  "_suffix": {
+    "message": " 접미사"
+  },
+  "claimed": {
+    "message": "등록됨"
+  },
+  "consistencyCheckLiving": {
+    "message": "생존"
+  },
+  "_is_in_a_relationship_cycle_within_the_immediate_family": {
+    "message": " 직계 가족 내 관계 순환에 포함되어 있습니다"
+  },
+  "_contains_an_invalid_": {
+    "message": " 유효하지 않은 "
+  },
+  "_date_month_greater_than_12": {
+    "message": " 날짜가 있습니다. 월이 12보다 큽니다."
+  },
+  "_date_day_greater_than_31": {
+    "message": " 날짜가 있습니다. 일이 31보다 큽니다."
+  },
+  "_date": {
+    "message": " 날짜"
+  },
+  "_contains_an_incomplete_": {
+    "message": " 불완전한 "
+  },
+  "_date_missing_month": {
+    "message": " 날짜가 있습니다. 월이 없습니다."
+  },
+  "_date_missing_year": {
+    "message": " 날짜가 있습니다. 연도가 없습니다."
+  },
+  "_contains_a_": {
+    "message": " 포함: "
+  },
+  "_location_without_a_country": {
+    "message": " 국가가 없는 위치"
+  },
+  "Fix_All_Case_Issues": {
+    "message": "모두 수정"
+  },
+  "consistencyCheck": {
+    "message": "일관성 검사"
+  },
+  "fixed": {
+    "message": "수정됨"
+  },
+  "her": {
+    "message": "그녀의"
+  },
+  "his": {
+    "message": "그의"
+  },
+  "their": {
+    "message": "그들의"
+  },
+  "mother": {
+    "message": "어머니"
+  },
+  "father": {
+    "message": "아버지"
+  },
+  "parent": {
+    "message": "부모"
+  },
+  "sister": {
+    "message": "자매"
+  },
+  "brother": {
+    "message": "형제"
+  },
+  "sibling": {
+    "message": "형제자매"
+  },
+  "partner": {
+    "message": "파트너"
+  },
+  "wife": {
+    "message": "아내"
+  },
+  "husband": {
+    "message": "남편"
+  },
+  "File3": {
+    "message": "====================popup.html========================================"
+  },
+  "Discussion": {
+    "message": "토론"
+  },
+  "Information": {
+    "message": "정보"
+  },
+  "Leaderboard": {
+    "message": "리더보드"
+  },
+  "HistoryLink": {
+    "message": "HistoryLink 도구"
+  },
+  "Forest_Density_Calculator": {
+    "message": "밀도 계산기"
+  },
+  "History_Search": {
+    "message": "역사 검색"
+  },
+  "Ancestor_Graph": {
+    "message": "조상 그래프"
+  },
+  "Descendant_Graph": {
+    "message": "후손 그래프"
+  },
+  "Path_To_User": {
+    "message": "사용자까지의 경로"
+  },
+  "Configuration": {
+    "message": "설정"
+  },
+  "Copy_Preferences": {
+    "message": "복사 환경설정"
+  },
+  "Consistency_Checks": {
+    "message": "일관성 검사"
+  },
+  "Geni_Customization": {
+    "message": "Geni 사용자 지정"
+  },
+  "Selection": {
+    "message": "선택"
+  },
+  "Simplify_form_by_hiding_unused_fields": {
+    "message": "사용하지 않는 필드를 숨겨 양식 간소화"
+  },
+  "Enable_photo_checkbox_auto_selection": {
+    "message": "사진 체크박스 자동 선택 활성화"
+  },
+  "Reminder_user_responsible": {
+    "message": "알림: 이미지를 복사할 때 필요한<br>사진작가의 허가를 받는 책임은<br>사용자에게 있습니다."
+  },
+  "Exclude_private_profile_auto_select": {
+    "message": "<private> 프로필 자동 선택 제외"
+  },
+  "Est_burial_date_from_death_if_location": {
+    "message": "위치가 있으면 사망일을 기준으로 매장일 추정"
+  },
+  "This_change_will_take_effect_at_next_use": {
+    "message": "이 변경 사항은 다음 사용 시 적용됩니다."
+  },
+  "Location": {
+    "message": "위치"
+  },
+  "Enable_Google_Geocoding": {
+    "message": "Google 지오코딩 사용"
+  },
+  "API_key": {
+    "message": "API 키"
+  },
+  "Save": {
+    "message": "저장"
+  },
+  "Location_edit_Title": {
+    "message": "꺼짐(기본값): 위치 편집 시 실제로 값이 확인된 필드만 미리 선택하여 Geni의 더 풍부한 기존 데이터를 보호합니다. 켜짐: 비어 있는 것으로 확인된 필드를 포함하여 모든 필드를 미리 선택하므로 수정 시 오래된 이전 값도 항상 지워집니다."
+  },
+  "Location_edit_pre_selects_all_fields": {
+    "message": "위치 편집 시 모든 필드 미리 선택"
+  },
+  "Parse_locations_Title": {
+    "message": "실험적: 지원 보장이 없는 인증되지 않은 FamilySearch 베타 엔드포인트를 사용합니다 - 예고 없이 변경되거나 작동이 중단될 수 있습니다."
+  },
+  "Parse_locations_with_FamilySearch_Places": {
+    "message": "FamilySearch Places로 위치 분석 (실험적 기능)"
+  },
+  "Burial_locations_Title": {
+    "message": "매장지는 일반적으로 사망 당시의 역사적 이름이 아닌 현재 사용되는 지명으로 기록됩니다 - 실제로 묘지를 방문할 경우 유용합니다. FamilySearch의 매장지 조회에만 영향을 미치며, 원본 매장일과 추정 매장일은 영향을 받지 않습니다."
+  },
+  "Use_current_location_name_for_burial": {
+    "message": "매장지에 현재 지명 사용 (역사적 지명 대신)"
+  },
+  "Move_cemetery_Title": {
+    "message": "일부 기록에서는 묘지가 별도의 매장지가 아닌 사망 장소의 일부로 나열됩니다. 이 기능을 켜면 사망 장소 시작 부분에서 발견된 묘지 이름이 자동으로 매장지로 이동됩니다."
+  },
+  "Move_cemetery_info_from_death_to_burial_location": {
+    "message": "묘지 정보를 사망 장소에서 매장 장소로 이동"
+  },
+  "Naming": {
+    "message": "이름"
+  },
+  "Auto_populate_empty_birth_name_fields": {
+    "message": "빈 출생 이름 필드 자동 채우기"
+  },
+  "Auto_fill_married_last_name": {
+    "message": "결혼 후 성 자동 채우기"
+  },
+  "Parse_for_middle_names_automatically": {
+    "message": "중간 이름 자동 인식"
+  },
+  "Auto_adjust_the_names_for_mixed_case": {
+    "message": "이름의 대문자/소문자 자동 조정"
+  },
+  "Force_compound_lastname_to_lowercase": {
+    "message": "복합 성을 소문자로 강제 변환"
+  },
+  "Default_children_to_likely_Geni_parent": {
+    "message": "자녀를 가장 가능성이 높은 Geni 부모에 기본 연결"
+  },
+  "Default_deceased_profiles_to_public": {
+    "message": "사망자 프로필을 기본적으로 공개로 설정"
+  },
+  "Add_reference_to_Geni_s_About_section": {
+    "message": "Geni의 정보 섹션에 출처 추가"
+  },
+  "Display_the_Geni_side_data_by_default": {
+    "message": "기본적으로 Geni 쪽 데이터 표시"
+  },
+  "Family_Data": {
+    "message": "가족 데이터"
+  },
+  "Deep_Research_for_full_details_takes_longer": {
+    "message": "전체 세부정보를 위한 심층 조사 (시간이 더 걸림)"
+  },
+  "Estimate_birth_years": {
+    "message": "출생/결혼/사망/매장 연도 추정"
+  },
+  "Average_generational_gap_years": {
+    "message": "평균 세대 간격 (년):"
+  },
+  "Average_spousal_age_gap_years": {
+    "message": "배우자 간 평균 나이 차이 (년):"
+  },
+  "Show_birth_death_years_in_dropdowns": {
+    "message": "드롭다운에 출생/사망 연도 표시"
+  },
+  "Note_Dates_that_contain_Between_Before_and_After___": {
+    "message": "참고: \"사이\", \"이전\", \"이후\"가 포함된 날짜는 일관성 검사에서 비교하지 않습니다. \"약\"으로 표시된 날짜는 정확한 날짜로 간주합니다."
+  },
+  "Run_consistency_checks_when_viewing_Geni_profiles": {
+    "message": "Geni 프로필을 볼 때 일관성 검사를 실행합니다."
+  },
+  "Consistency_Check_Information": {
+    "message": "일관성 검사 정보"
+  },
+  "Age_difference_between_partners_is_significant": {
+    "message": "배우자/파트너 간 나이 차이가 큽니다"
+  },
+  "Maiden_name_same_as_husbands_last_name": {
+    "message": "출생 성이 남편의 성과 같습니다"
+  },
+  "Husband_and_wife_death_dates_the_same": {
+    "message": "남편과 아내의 사망일이 같습니다"
+  },
+  "Husband_death_date_same_as_marriage_date": {
+    "message": "남편의 사망일이 결혼일과 같습니다"
+  },
+  "Wife_death_date_same_as_marriage_date": {
+    "message": "아내의 사망일이 결혼일과 같습니다"
+  },
+  "Born_after_marriage": {
+    "message": "결혼 후 출생"
+  },
+  "Died_before_marriage": {
+    "message": "결혼 전 사망"
+  },
+  "Implausible_marriage_age_too_young": {
+    "message": "결혼 연령이 비현실적입니다: 너무 어림"
+  },
+  "Siblings_ages_too_close_together": {
+    "message": "형제자매의 나이 차이가 너무 작습니다"
+  },
+  "Born_before_parent_birth": {
+    "message": "부모가 태어나기 전에 출생"
+  },
+  "Born_after_parent_death": {
+    "message": "부모가 사망한 후 출생"
+  },
+  "Death_before_baptism_date": {
+    "message": "세례일 이전에 사망"
+  },
+  "Death_after_burial_date": {
+    "message": "매장일 이후에 사망"
+  },
+  "Parent_too_young_for_childs_birth": {
+    "message": "자녀 출생 당시 부모가 너무 어립니다"
+  },
+  "Mother_too_old_for_childs_birth": {
+    "message": "자녀 출생 당시 어머니의 나이가 너무 많습니다"
+  },
+  "Born_before_parent_marriage": {
+    "message": "부모의 결혼 이전에 출생"
+  },
+  "Excessive_Age": {
+    "message": "지나치게 높은 나이"
+  },
+  "Born_after_death": {
+    "message": "사망 후 출생"
+  },
+  "Name_contains_double_space": {
+    "message": "이름에 연속된 공백이 있습니다"
+  },
+  "Name_contains_alias": {
+    "message": "이름에 별칭이 포함되어 있습니다"
+  },
+  "Name_contains_improper_use_of_uppercase_lowercase": {
+    "message": "이름에 대문자/소문자가 잘못 사용되었습니다"
+  },
+  "First_Name_ends_in_suffix_eg___": {
+    "message": "이름이 접미사로 끝납니다(예: 'i','ii','iii','iv','jr','sr')"
+  },
+  "Salutation_or_relationship_in_title_eg___": {
+    "message": "호칭 필드에 경칭 또는 관계가 포함되어 있습니다(예: 'Mr', 'Mrs')"
+  },
+  "Salutation_or_relationship_in_suffix_eg___": {
+    "message": "접미사 필드에 경칭 또는 관계가 포함되어 있습니다(예: 'Mr', 'Mrs')"
+  },
+  "Relationship_cycle_in_immediate_family": {
+    "message": "직계 가족 내 관계 순환이 있습니다"
+  },
+  "Check_date_formatting_for_inconsistent_values": {
+    "message": "날짜 형식에 일관되지 않은 값이 있는지 확인"
+  },
+  "Check_for_pending_data_conflict_resolution": {
+    "message": "해결 대기 중인 데이터 충돌 확인"
+  },
+  "Self_check_profile_for_inconsistent_dates_and_values": {
+    "message": "프로필의 날짜와 값이 일관되는지 자동으로 확인합니다."
+  },
+  "Check_name_fields_for_improper_values": {
+    "message": "이름 필드에 부적절한 값이 있는지 확인"
+  },
+  "Check_name_fields_for_living_profiles": {
+    "message": "빠른 수정에서 생존자 프로필 제외"
+  },
+  "Check_profile_for_pending_data_conflicts": {
+    "message": "프로필에 대기 중인 데이터 충돌이 있는지 확인"
+  },
+  "Check_date_values_for_irregular_formatting": {
+    "message": "날짜 값의 비정상적인 형식 확인"
+  },
+  "Check_when_location_is_missing_a_country": {
+    "message": "위치에 국가가 누락된 경우 확인"
+  },
+  "Maximum_year_to_be_private": {
+    "message": "비공개로 유지할 최대 연도:"
+  },
+  "Maximum_age": {
+    "message": "최대 나이:"
+  },
+  "Check_the_dates_of_children_against_their_parents": {
+    "message": "자녀의 날짜를 부모의 날짜와 비교합니다."
+  },
+  "Check_child_is_born_after_parent_marriage": {
+    "message": "자녀가 부모의 결혼 후 태어났는지 확인"
+  },
+  "Age_the_parent_is_too_young_to_have_a_child": {
+    "message": "부모가 자녀를 두기에는 너무 어리다고 판단하는 나이"
+  },
+  "Age_the_mother_is_too_old_to_have_a_child": {
+    "message": "어머니가 자녀를 두기에는 너무 많다고 판단하는 나이"
+  },
+  "Check_the_values_of_partner_spouses_against_each_other": {
+    "message": "파트너/배우자의 값을 서로 비교합니다."
+  },
+  "Identify_possible_maiden_name_copy_issues": {
+    "message": "출생 성 복사에서 발생할 수 있는 문제 식별"
+  },
+  "Age_the_spouse_is_too_young_to_be_married": {
+    "message": "배우자가 결혼하기에는 너무 어리다고 판단하는 나이"
+  },
+  "Maximum_age_difference_between_spouses": {
+    "message": "배우자 간 최대 나이 차이"
+  },
+  "Check_siblings_birth_are_over_": {
+    "message": "형제자매의 출생 간격이 "
+  },
+  "_months_apart_excl_twins": {
+    "message": " 개월을 초과하는지 확인(쌍둥이 제외)."
+  },
+  "Display_Add_Biography_button_in_About": {
+    "message": "정보에 \"전기 추가\" 버튼 표시"
+  },
+  "Requires_a_page_refresh_to_take_effect": {
+    "message": "적용하려면 페이지를 새로 고쳐야 합니다"
+  },
+  "Export_Profiles_button_on_Project_Actions": {
+    "message": "프로젝트 작업에 \"프로필 내보내기\" 버튼 표시"
+  },
+  "Developed_by": {
+    "message": "개발"
+  },
+  "Special_Thanks": {
+    "message": "특별 감사:"
+  },
+  "Design": {
+    "message": "디자인"
+  },
+  "Testing": {
+    "message": "테스트"
+  },
+  "Documentation": {
+    "message": "문서"
+  },
+  "Support": {
+    "message": "지원"
+  },
+  "Infrastructure": {
+    "message": "인프라"
+  },
+  "Geni_Curator": {
+    "message": "Geni 큐레이터"
+  },
+  "Programming": {
+    "message": "프로그래밍"
+  },
+  "Disclaimer": {
+    "message": "면책 조항:"
+  },
+  "Disclaimer_text1": {
+    "message": "귀하는 이 소프트웨어를 불법적인 목적으로 사용해서는 안 되며, 특히 저작권을 침해하거나, 명예훼손적이거나, 음란하거나, 모욕적이거나, 외설적이거나, 타인의 사생활을 침해하거나, 기타 서비스 약관을 위반하는 콘텐츠를 Geni에 복사/게시하지 않을 것에 동의합니다."
+  },
+  "Disclaimer_text2": {
+    "message": "계보 콘텐츠를 복사할 때 전기나 이미지 등 저작물의 작성자로부터 필요한 모든 허가를 받을 책임은 귀하에게 있습니다. 이 소프트웨어는 명시적이든 묵시적이든 어떠한 종류의 보증, 조건 또는 책임도 없이 «있는 그대로» 제공됩니다."
+  },
+  "Disclaimer_text3": {
+    "message": "이 소프트웨어는 Geni API를 사용하지만 Geni, Inc.에서 운영하거나 후원하지 않습니다."
+  },
+  "Help": {
+    "message": "도움말"
+  },
+  "Privacy_Policy": {
+    "message": "개인정보 보호정책"
+  },
+  "Logout": {
+    "message": "로그아웃"
+  },
+  "Set": {
+    "message": "설정"
+  },
+  "Submit": {
+    "message": "제출"
+  },
+  "Location_Update": {
+    "message": "위치 업데이트"
+  },
+  "FamilySearch_lookup_year": {
+    "message": "FamilySearch 조회 연도:"
+  },
+  "Pick_a_different_Geni_profile": {
+    "message": "복사할 다른 Geni 프로필 선택"
+  },
+  "geoupdate_usingCurrentYearTitle": {
+    "message": "'매장지에 현재 지명 사용' 설정에 따라 역사적 날짜 대신 현재 연도를 사용합니다."
+  },
+  "Suggest_a_New_Place_FamilySearch": {
+    "message": "새 장소 제안 (FamilySearch)"
+  },
+  "Restore_Original_Location": {
+    "message": "원래 위치 복원"
+  },
+  "Geni_is_reporting_a_pending_Tree_Match": {
+    "message": "Geni가 대기 중인 트리 일치를 보고하고 있습니다"
+  },
+  "Profile_Data": {
+    "message": "프로필 데이터"
+  },
+  "Update_Profile": {
+    "message": "프로필 업데이트"
+  },
+  "Geni_Data": {
+    "message": "Geni 데이터"
+  },
+  "Warning_Geni_Data1": {
+    "message": "이 웹사이트에서 SmartCopy 사용은 실험적이며 완전히 지원되지 않을 수 있습니다. 주의하고 제출 전에 데이터를 철저히 검토하세요. 문제는 다음에서 보고하세요: "
+  },
+  "Warning_Geni_Data2": {
+    "message": "Geni의 SmartCopy 토론"
+  },
+  "One_pending_Tree_Match": {
+    "message": "대기 중인 트리 일치 1건"
+  },
+  "Family_Members": {
+    "message": "가족 구성원"
+  },
+  "Parents": {
+    "message": "부모"
+  },
+  "expand_all": {
+    "message": "모두 펼치기"
+  },
+  "Search_Geni_for_Parents": {
+    "message": "Geni에서 부모 검색"
+  },
+  "Siblings": {
+    "message": "형제자매"
+  },
+  "Partners": {
+    "message": "파트너"
+  },
+  "Children": {
+    "message": "자녀"
+  },
+  "Unknown_Relations": {
+    "message": "알 수 없는 관계"
+  },
+  "Reading_Family_Data": {
+    "message": "가족 데이터 읽는 중"
+  },
+  "Skip_Deep_Research_for_this_run": {
+    "message": "심층 조사 건너뛰기"
+  },
+  "Updating_Geni": {
+    "message": "Geni 업데이트 중"
+  },
+  "Please_log": {
+    "message": "SmartCopy를 사용하려면 Geni 계정에 로그인하세요."
+  },
+  "Log_in_with_Geni": {
+    "message": "Geni로 로그인"
+  },
+  "A_login_window_opened": {
+    "message": "로그인 창이 열렸습니다. 거기서 로그인을 완료한 후 SmartCopy 아이콘을 다시 클릭하세요."
+  },
+  "Add_to_History": {
+    "message": "기록에 추가"
+  },
+  "Show_History": {
+    "message": "기록 표시"
+  },
+  "Clear_History": {
+    "message": "기록 지우기"
+  },
+  "File4": {
+    "message": "====================popup.js ========================================"
+  },
+  "switchOn": {
+    "message": "켜짐"
+  },
+  "switchOff": {
+    "message": "꺼짐"
+  },
+  "circa": {
+    "message": "약"
+  },
+  "range": {
+    "message": "범위"
+  },
+  "day": {
+    "message": "일"
+  },
+  "month": {
+    "message": "월"
+  },
+  "year": {
+    "message": "년"
+  },
+  "end_circa": {
+    "message": "종료 약"
+  },
+  "end_day": {
+    "message": "종료일"
+  },
+  "end_month": {
+    "message": "종료월"
+  },
+  "end_year": {
+    "message": "종료년"
+  },
+  "place_name": {
+    "message": "지명"
+  },
+  "nicknames": {
+    "message": "애칭"
+  },
+  "maiden_name": {
+    "message": "결혼 전 성"
+  },
+  "is_alive": {
+    "message": "생존"
+  },
+  "Notice___Please_Read": {
+    "message": "알림 - 읽어 주세요"
+  },
+  "SmartCopy_will_no_longer_do_geo_location_lookups___": {
+    "message": "Google 서비스 비용으로 인해 SmartCopy는 더 이상 지리 위치 조회를 자동으로 수행하지 않습니다. 아쉬운 소식이지만, Geni는 최근 제출 <i>후</i> 지리 위치 조회를 수행하는 기능을 제공하기 시작했습니다. 장소 필드를 통해 위치를 제출하면 Geni가 조회를 수행하고 웹사이트의 위치 필드를 채웁니다. 또는 설정에서 자신의 Google API 키를 지정할 수 있습니다. 지구본 아이콘 $globe_icon$을 클릭하여 SmartCopy에서 위치 데이터를 수동으로 입력할 수도 있으며, Geni의 지리 위치 조회를 비활성화하려면 SmartCopy 설정에서 변경할 수 있습니다.",
+    "placeholders": {
+      "globe_icon": {
+        "content": "$1"
+      }
+    }
+  },
+  "Close": {
+    "message": "닫기"
+  },
+  "SmartCopy_does_not_currently_support_parsing": {
+    "message": "SmartCopy는 현재 이 페이지 / 사이트 / 컬렉션의 분석을 지원하지 않습니다."
+  },
+  "SmartCopy_was_unable_to_read": {
+    "message": "SmartCopy가 Geni의 계정 액세스 응답을 읽을 수 없습니다. 다시 시도하세요."
+  },
+  "This_profile_is_not_in_the_World_Family_Tree": {
+    "message": "이 프로필은 세계 가족 트리에 포함되어 있지 않습니다."
+  },
+  "Limited_Right": {
+    "message": "이 사용자는 SmartCopy에서 제한된 권한을 가지고 있습니다."
+  },
+  "Grant_Tree_Building": {
+    "message": "트리 구축 권한 부여"
+  },
+  "Granting_tree_building_rights": {
+    "message": "트리 구축 권한을 부여하면 이 사용자가 SmartCopy를 통해 Geni 트리에 프로필을 추가할 수 있습니다. 도구를 책임감 있게 사용하지 않는 경우 권한을 취소할 수 있습니다."
+  },
+  "This_user_has_rights": {
+    "message": "이 사용자는 SmartCopy에서 트리 구축 권한을 가지고 있습니다."
+  },
+  "Revoke_Tree_Building": {
+    "message": "트리 구축 권한 취소"
+  },
+  "Tree_building_rights_were_granted_by": {
+    "message": "트리 구축 권한 부여: "
+  },
+  "Restore_Tree_Building": {
+    "message": "트리 구축 권한 복원"
+  },
+  "Tree_building_rights_were_revoked_by": {
+    "message": "트리 구축 권한 취소: "
+  },
+  "Continue_to_Research_this_Person": {
+    "message": "이 인물 조사 계속"
+  },
+  "Invalid_Profile_Id": {
+    "message": "잘못된 프로필 ID - 다시 시도하세요"
+  },
+  "Research_this_Person": {
+    "message": "이 인물 조사"
+  },
+  "Loading___": {
+    "message": "불러오는 중..."
+  },
+  "SmartCopy_is_having_difficulty_reading_the_page": {
+    "message": "SmartCopy가 페이지를 읽는 데 문제가 있습니다. 페이지를 새로 고쳐 보세요."
+  },
+  "This_website_is_not_yet_supported_by_SmartCopy": {
+    "message": "이 웹사이트는 아직 SmartCopy에서 지원되지 않습니다."
+  },
+  "The_URL_or_ID_entered_failed_to_resolve": {
+    "message": "입력한 URL 또는 ID를 확인할 수 없습니다."
+  },
+  "SmartCopy_was_unable_to_retrieve": {
+    "message": "SmartCopy가 Geni에서 포커스 프로필/가족 데이터를 가져올 수 없습니다 "
+  },
+  "Try_Again": {
+    "message": "다시 시도"
+  },
+  "Invalid_Response": {
+    "message": "(잘못된 응답)."
+  },
+  "Geni_Message": {
+    "message": "Geni 메시지 : "
+  },
+  "No_Permissions": {
+    "message": "Geni가 포커스 프로필에 대한 권한이 없다고 응답합니다. 프로필이 비공개이고 액세스할 수 없거나 Geni에서 SmartCopy를 다시 인증해야 할 수 있습니다."
+  },
+  "Reauthenticate": {
+    "message": "다음을 통해 다시 인증할 수 있습니다: "
+  },
+  "Clicking_Here": {
+    "message": "여기를 클릭"
+  },
+  "Rerunning_SC": {
+    "message": "하고 SmartCopy를 다시 실행하세요."
+  },
+  "Problem_with_the_collection": {
+    "message": "컬렉션에 문제가 발생했습니다 - 페이지 링크와 함께 보고해 주세요."
+  },
+  "Use_of_SmartCopy": {
+    "message": "가족 구성원을 Geni로 복사하기 위한 SmartCopy 사용은 관리됩니다. 다음과 같이 할 수 있습니다: "
+  },
+  "Request_for_a_Curator": {
+    "message": " 큐레이터에게 이 기능을 요청하세요"
+  },
+  "SmartCopy_was_unable_to_determine": {
+    "message": "SmartCopy가 복사 대상으로 사용할 Geni 프로필을 결정할 수 없습니다."
+  },
+  "Select_the_profile_on_Geni": {
+    "message": "이 페이지의 포커스 인물과 일치하는 Geni의 프로필을 선택하세요."
+  },
+  "Set_Geni_Destination_Profile": {
+    "message": "Geni 대상 프로필 설정"
+  },
+  "Relatives": {
+    "message": "친척"
+  },
+  "SmartCopy": {
+    "message": "SmartCopy"
+  },
+  "History": {
+    "message": "기록:"
+  },
+  "Error_injecting_script": {
+    "message": "스크립트 주입 중 오류가 발생했습니다 :"
+  },
+  "Loading_Geni_Relatives": {
+    "message": "Geni 친척 불러오는 중"
+  },
+  "Geni_ID_or_URL": {
+    "message": "Geni ID 또는 URL"
+  },
+  "Set_Destination": {
+    "message": "대상 설정"
+  },
+  "Select_from_History": {
+    "message": "기록에서 선택"
+  },
+  "Geni_has": {
+    "message": "Geni에 있음"
+  },
+  "HistoryLink_unreachable_message": {
+    "message": "HistoryLink 로그인 서비스에 연결할 수 없습니다. 인터넷 연결을 확인한 후 다시 시도하세요."
+  },
+  "collapse_all": {
+    "message": "모두 접기"
+  },
+  "Hide_History": {
+    "message": "기록 숨기기"
+  },
+  "Leaving_Window": {
+    "message": "완료 전에 이 창을 떠나면 데이터 복사가 불완전해질 수 있습니다"
+  },
+  "Geni_permission_denied_update": {
+    "message": "Geni가 권한을 거부했습니다 - 업데이트 권한 없음: "
+  },
+  "Geni_permission_denied_add": {
+    "message": "Geni가 권한을 거부했습니다 - 추가 권한 없음: "
+  },
+  "Skipped_No_Name": {
+    "message": ": 건너뜀, 이름이 선택되지 않았습니다. 이복 형제자매입니까? 먼저 공통 부모의 다른 배우자를 동기화한 후 다시 시도하세요."
+  },
+  "Add_Photo_Denied": {
+    "message": "Geni가 사진 추가 권한을 거부했습니다: "
+  },
+  "Geni_Tree_Updated": {
+    "message": "Geni 트리 업데이트됨"
+  },
+  "Reminder_Duplicate": {
+    "message": "알림: 중복 가능성"
+  },
+  "View_Profile": {
+    "message": "프로필 보기"
+  },
+  "Tree_View": {
+    "message": "트리 보기"
+  },
+  "View_Profil": {
+    "message": "프로필 보기"
+  },
+  "Invalid_ID": {
+    "message": "잘못된 프로필 ID - 다시 시도하세요"
+  },
+  "This_update": {
+    "message": "이번 업데이트: "
+  },
+  "Cancel_Change": {
+    "message": "포커스 변경 취소"
+  },
+  "Change_Focus": {
+    "message": "포커스 프로필 변경"
+  },
+  "Deep_Research_skipped_for_this_run": {
+    "message": "나머지 조회를 건너뛰는 중..."
+  },
+  "File5": {
+    "message": "====================research.js========================================"
+  },
+  "Other_Resources": {
+    "message": "기타 자료"
+  },
+  "Unable_to_create_research_links_on_this_profile": {
+    "message": "이 프로필에 조사 링크를 만들 수 없습니다."
+  },
+  "Google_Search": {
+    "message": "Google 검색"
+  },
+  "NewsPapers": {
+    "message": "신문"
+  },
+  "Books": {
+    "message": "도서"
+  },
+  "Genealogy": {
+    "message": "계보"
+  },
+  "Obituaries": {
+    "message": "부고"
+  },
+  "Genealogies": {
+    "message": "계보"
+  },
+  "MessageBoard": {
+    "message": "게시판"
+  },
+  "Geni_Search": {
+    "message": "Geni 검색"
+  },
+  "Collections": {
+    "message": "컬렉션"
+  },
+  "Records": {
+    "message": "기록"
+  },
+  "Gravestones": {
+    "message": "묘비"
+  },
+  "Publications": {
+    "message": "출판물"
+  },
+  "Name_Search": {
+    "message": "이름 검색"
+  },
+  "All_Collections": {
+    "message": "모든 컬렉션"
+  },
+  "Holocaust": {
+    "message": "홀로코스트"
+  }
 }

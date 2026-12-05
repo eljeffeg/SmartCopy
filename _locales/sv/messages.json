@@ -1,761 +1,1282 @@
 {
-    "appName": {
-        "message": "SmartCopy"
-    },
-    "appShortName": {
-        "message": "SmartCopy"
-    },
-    "appDesc": {
-        "message": "Verktyg för att kopiera genealogiska data till Geni."
-    },
-    "switchOn": {
-        "message": "PÅ"
-    },
-    "switchOff": {
-        "message": "AV"
-    },
-    "consistencyCheck": {
-        "message": "Konsekvenskontroll"
-    },
-    "contains_incorrect_uppercase_lowercase_in_name": {
-        "message": "$person$ innehåller felaktig användning av stora/små bokstäver i $pronoun$ namn ($lang$).",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            },
-            "lang": {
-                "content": "$3"
-            }
-        }
-    },
-    "contains_incorrect_uppercase_lowercase_in_name_default": {
-        "message": "$person$ innehåller felaktig användning av stora/små bokstäver i $pronoun$ namn.",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            }
-        }
-    },
-    "contains_patronym_in_first_name": {
-        "message": "$person$ innehåller ett patronymikon/matronymikon i $pronoun$ förnamn ($lang$).",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            },
-            "lang": {
-                "content": "$3"
-            }
-        }
-    },
-    "contains_patronym_in_first_name_default": {
-        "message": "$person$ innehåller ett patronymikon/matronymikon i $pronoun$ förnamn.",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            }
-        }
-    },
-    "contains_non_patronym_in_middle_name": {
-        "message": "$person$ innehåller något som inte är ett patronymikon/matronymikon i $pronoun$ mellannamn ($lang$).",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            },
-            "lang": {
-                "content": "$3"
-            }
-        }
-    },
-    "contains_non_patronym_in_middle_name_default": {
-        "message": "$person$ innehåller något som inte är ett patronymikon/matronymikon i $pronoun$ mellannamn.",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            }
-        }
-    },
-    "consistencyCheckLiving": {
-        "message": "levande"
-    },
-    "claimed": {
-        "message": "övertagen"
-    },
-    "fixCase": {
-        "message": "korrigera skiftläge"
-    },
-    "fixed": {
-        "message": "korrigerad"
-    },
-    "fixName": {
-        "message": "korrigera namn"
-    },
-    "fixSpace": {
-        "message": "korrigera mellanslag"
-    },
-    "fixSuffix": {
-        "message": "korrigera suffix"
-    },
-    "fixTitle": {
-        "message": "korrigera titel"
-    },
-    "noPermission": {
-        "message": "ingen behörighet att korrigera"
-    },
-    "makePublic": {
-        "message": "gör offentlig"
-    },
-    "numFamilyMembersBornBeforeYearAreSetAsPrivate": {
-        "message": "$count$ familjemedlemmar födda före ca $year$ är inställda som privata.",
-        "placeholders": {
-            "count": {
-                "content": "$1"
-            },
-            "year": {
-                "content": "$2"
-            }
-        }
-    },
-    "personWasBornBeforeYearAndIsSetAsPrivate": {
-        "message": "$person$ föddes före ca $year$ och är inställd som privat.",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "year": {
-                "content": "$2"
-            }
-        }
-    },
-    "Research_this_Person": {
-        "message": "Undersök den här personen"
-    },
-    "All_Collections": {
-        "message": "Alla samlingar"
-    },
-    "Collections": {
-        "message": "Samlingar"
-    },
-    "Publications": {
-        "message": "Publikationer"
-    },
-    "Holocaust": {
-        "message": "Förintelsen"
-    },
-    "Name_Search": {
-        "message": "Namnsökning"
-    },
-    "Gravestones": {
-        "message": "Gravstenar"
-    },
-    "Genealogies": {
-        "message": "Genealogier"
-    },
-    "Genealogy": {
-        "message": "Genealogi"
-    },
-    "Geni_Search": {
-        "message": "Sök i Geni"
-    },
-    "Google_Search": {
-        "message": "Sök i Google"
-    },
-    "Records": {
-        "message": "Poster"
-    },
-    "Messageboard": {
-        "message": "Anslagstavla"
-    },
-    "Newspapers": {
-        "message": "Tidningar"
-    },
-    "Books": {
-        "message": "Böcker"
-    },
-    "Obituaries": {
-        "message": "Dödsannonser"
-    },
-    "Other_Resources": {
-        "message": "Andra resurser"
-    },
-    "Unable_to_create_research_links_on_this_profile": {
-        "message": "Det gick inte att skapa forskningslänkar för den här profilen."
-    },
-    "Loading___": {
-        "message": "Läser in..."
-    },
-    "HistoryLink_unreachable_message": {
-        "message": "Det gick inte att nå HistoryLinks inloggningstjänst. Kontrollera internetanslutningen och försök igen."
-    },
-    "HistoryLink": {
-        "message": "HistoryLink-verktyg"
-    },
-    "Ancestor_Graph": {
-        "message": "Antavla"
-    },
-    "Descendant_Graph": {
-        "message": "Ättlingdiagram"
-    },
-    "History_Search": {
-        "message": "Historiksökning"
-    },
-    "Forest_Density_Calculator": {
-        "message": "Densitetskalkylator"
-    },
-    "Path_To_User": {
-        "message": "Väg till användaren"
-    },
-    "Configuration": {
-        "message": "Konfiguration"
-    },
-    "Copy_Preferences": {
-        "message": "Kopieringsinställningar"
-    },
-    "Consistency_Checks": {
-        "message": "Konsekvenskontroller"
-    },
-    "Geni_Customization": {
-        "message": "Anpassning av Geni"
-    },
-    "Note_Dates_that_contain_Between_Before_and_After___": {
-        "message": "Obs! Datum som innehåller Mellan, Före och Efter jämförs inte i konsekvenskontroller. Datum med Cirka behandlas som exakta datum."
-    },
-    "Run_consistency_checks_when_viewing_Geni_profiles": {
-        "message": "Kör konsekvenskontroller när Geni-profiler visas."
-    },
-    "Age_difference_between_partners_is_significant": {
-        "message": "Åldersskillnaden mellan partner är betydande"
-    },
-    "Maiden_name_same_as_husbands_last_name": {
-        "message": "Födelsenamnet är samma som makens efternamn"
-    },
-    "Husband_and_wife_death_dates_the_same": {
-        "message": "Makens och hustruns dödsdatum är samma"
-    },
-    "Husband_death_date_same_as_marriage_date": {
-        "message": "Makens dödsdatum är samma som vigseldatumet"
-    },
-    "Wife_death_date_same_as_marriage_date": {
-        "message": "Hustruns dödsdatum är samma som vigseldatumet"
-    },
-    "Born_after_marriage": {
-        "message": "Född efter vigseln"
-    },
-    "Died_before_marriage": {
-        "message": "Avliden före vigseln"
-    },
-    "Implausible_marriage_age_too_young": {
-        "message": "Osannolik ålder vid vigsel: för ung"
-    },
-    "Siblings_ages_too_close_together": {
-        "message": "Syskonens åldrar ligger för nära varandra"
-    },
-    "Born_before_parent_birth": {
-        "message": "Född före förälderns födelse"
-    },
-    "Born_after_parent_death": {
-        "message": "Född efter förälderns död"
-    },
-    "Death_before_baptism_date": {
-        "message": "Död före dopdatum"
-    },
-    "Death_after_burial_date": {
-        "message": "Död efter begravningsdatum"
-    },
-    "Parent_too_young_for_childs_birth": {
-        "message": "Föräldern var för ung vid barnets födelse"
-    },
-    "Mother_too_old_for_childs_birth": {
-        "message": "Modern var för gammal vid barnets födelse"
-    },
-    "Born_before_parent_marriage": {
-        "message": "Född före föräldrarnas vigsel"
-    },
-    "Excessive_Age": {
-        "message": "Orimligt hög ålder"
-    },
-    "Born_after_death": {
-        "message": "Född efter dödsfallet"
-    },
-    "Name_contains_double_space": {
-        "message": "Namnet innehåller dubbla mellanslag"
-    },
-    "Name_contains_alias": {
-        "message": "Namnet innehåller ett alias"
-    },
-    "Name_contains_improper_use_of_uppercase_lowercase": {
-        "message": "Namnet innehåller felaktig användning av stora/små bokstäver"
-    },
-    "First_Name_ends_in_suffix_eg___": {
-        "message": "Förnamnet slutar med ett suffix (t.ex. 'i','ii','iii','iv','jr','sr')"
-    },
-    "Salutation_or_relationship_in_title_eg___": {
-        "message": "Tilltal eller släktskapsrelation i titeln (t.ex. 'Mr', 'Mrs')"
-    },
-    "Salutation_or_relationship_in_suffix_eg___": {
-        "message": "Tilltal eller släktskapsrelation i suffixet (t.ex. 'Mr', 'Mrs')"
-    },
-    "Relationship_cycle_in_immediate_family": {
-        "message": "Relationscykel inom den närmaste familjen"
-    },
-    "Check_date_formatting_for_inconsistent_values": {
-        "message": "Kontrollera datumformat för inkonsekventa värden"
-    },
-    "Check_for_pending_data_conflict_resolution": {
-        "message": "Kontrollera om det finns olösta datakonflikter"
-    },
-    "Self_check_profile_for_inconsistent_dates_and_values": {
-        "message": "Kontrollera profilen automatiskt för inkonsekventa datum och värden."
-    },
-    "Check_name_fields_for_improper_values": {
-        "message": "Kontrollera namnfält för felaktiga värden"
-    },
-    "Check_name_fields_for_living_profiles": {
-        "message": "Uteslut profiler för levande personer från snabbkorrigering"
-    },
-    "Check_profile_for_pending_data_conflicts": {
-        "message": "Kontrollera profilen för väntande datakonflikter"
-    },
-    "Check_date_values_for_irregular_formatting": {
-        "message": "Kontrollera datumvärden för avvikande formatering"
-    },
-    "Check_when_location_is_missing_a_country": {
-        "message": "Kontrollera när land saknas i en plats"
-    },
-    "Maximum_year_to_be_private": {
-        "message": "Senaste år för privat profil:"
-    },
-    "Maximum_age": {
-        "message": "Maximal ålder:"
-    },
-    "Check_the_dates_of_children_against_their_parents": {
-        "message": "Jämför barnens datum med deras föräldrars."
-    },
-    "Check_child_is_born_after_parent_marriage": {
-        "message": "Kontrollera att barnet är fött efter föräldrarnas vigsel"
-    },
-    "Age_the_parent_is_too_young_to_have_a_child": {
-        "message": "Ålder under vilken föräldern anses vara för ung för att få barn"
-    },
-    "Age_the_mother_is_too_old_to_have_a_child": {
-        "message": "Ålder över vilken modern anses vara för gammal för att få barn"
-    },
-    "Check_the_values_of_partner_spouses_against_each_other": {
-        "message": "Jämför partner/makars värden med varandra."
-    },
-    "Identify_possible_maiden_name_copy_issues": {
-        "message": "Identifiera möjliga problem vid kopiering av födelsenamn"
-    },
-    "Age_the_spouse_is_too_young_to_be_married": {
-        "message": "Ålder under vilken maken/makan anses vara för ung för att gifta sig"
-    },
-    "Maximum_age_difference_between_spouses": {
-        "message": "Maximal åldersskillnad mellan makar"
-    },
-    "Check_siblings_birth_are_over_": {
-        "message": "Kontrollera att syskons födelser ligger mer än "
-    },
-    "_months_apart_excl_twins": {
-        "message": " månader från varandra (tvillingar undantagna)."
-    },
-    "Future_options_to_add_features_to_Geni": {
-        "message": "Framtida alternativ för att lägga till funktioner i Geni."
-    },
-    "This_profile_is_not_in_the_World_Family_Tree": {
-        "message": "Den här profilen finns inte i Världssläktträdet."
-    },
-    "Add_to_History": {
-        "message": "Lägg till i historiken"
-    },
-    "Show_History": {
-        "message": "Visa historik"
-    },
-    "Hide_History": {
-        "message": "Dölj historik"
-    },
-    "Clear_History": {
-        "message": "Rensa historik"
-    },
-    "Notice___Please_Read": {
-        "message": "Meddelande - Läs detta"
-    },
-    "SmartCopy_will_no_longer_do_geo_location_lookups___": {
-        "message": "SmartCopy kommer inte längre att göra automatiska geolokaliseringssökningar på grund av kostnaden för Googles tjänst. Även om detta är tråkiga nyheter har Geni nyligen lagt till möjligheten att göra geolokaliseringssökningar <i>efter</i> att uppgifterna har skickats in. När en plats skickas via platsfältet gör Geni sökningen och fyller i platsfälten på webbplatsen. Alternativt kan du ange din egen Google API-nyckel i konfigurationen. Du kan fortfarande fylla i platsuppgifterna manuellt i SmartCopy genom att klicka på jordglobsikonen $globe_icon$, och om du vill inaktivera Genis geolokaliseringssökning kan du göra det i SmartCopy-konfigurationen.",
-        "placeholders": {
-            "globe_icon": {
-                "content": "$1"
-            }
-        }
-    },
-    "Close": {
-        "message": "Stäng"
-    },
-    "Display_Add_Biography_button_in_About": {
-        "message": "Visa knappen Lägg till biografi i Om"
-    },
-    "Add_Biography": {
-        "message": "Lägg till biografi"
-    },
-    "Export_Profiles_button_on_Project_Actions": {
-        "message": "Visa knappen Exportera profiler under Projektåtgärder"
-    },
-    "Export_Profiles": {
-        "message": "Exportera profiler"
-    },
-    "SmartCopy_does_not_currently_support_parsing": {
-        "message": "SmartCopy stöder för närvarande inte tolkning av den här sidan / webbplatsen / samlingen."
-    },
-    "SmartCopy_is_having_difficulty_reading_the_page": {
-        "message": "SmartCopy har svårt att läsa sidan. Försök att uppdatera sidan."
-    },
-    "This_website_is_not_yet_supported_by_SmartCopy": {
-        "message": "Den här webbplatsen stöds ännu inte av SmartCopy."
-    },
-    "Selection": {
-        "message": "Urval"
-    },
-    "Simplify_form_by_hiding_unused_fields": {
-        "message": "Förenkla formuläret genom att dölja oanvända fält"
-    },
-    "Enable_photo_checkbox_auto_selection": {
-        "message": "Aktivera automatisk markering av fotokryssrutan"
-    },
-    "Reminder_user_responsible": {
-        "message": "Påminnelse: Användaren ansvarar för<br>att inhämta eventuellt nödvändigt tillstånd från<br>fotografen vid kopiering av bilder."
-    },
-    "Exclude_private_profile_auto_select": {
-        "message": "Uteslut <private>-profiler från automatisk markering"
-    },
-    "Est_burial_date_from_death_if_location": {
-        "message": "Uppskatta begravningsdatum från dödsdatum om plats finns"
-    },
-    "This_change_will_take_effect_at_next_use": {
-        "message": "Den här ändringen träder i kraft nästa gång funktionen används."
-    },
-    "Location": {
-        "message": "Plats"
-    },
-    "Enable_Geolocation": {
-        "message": "Aktivera geolokalisering"
-    },
-    "API_Key": {
-        "message": "API-nyckel"
-    },
-    "Location_fields_auto_select_one_select_all": {
-        "message": "I platsfälten markerar val av ett fält alla"
-    },
-    "Naming": {
-        "message": "Namngivning"
-    },
-    "Auto_populate_empty_birth_name_fields": {
-        "message": "Fyll automatiskt i tomma fält för födelsenamn"
-    },
-    "Auto_fill_married_last_name": {
-        "message": "Fyll automatiskt i efternamn efter vigsel"
-    },
-    "Parse_for_middle_names_automatically": {
-        "message": "Identifiera mellannamn automatiskt"
-    },
-    "Auto_adjust_the_names_for_mixed_case": {
-        "message": "Justera automatiskt stora/små bokstäver i namn"
-    },
-    "Force_compound_lastname_to_lowercase": {
-        "message": "Tvinga sammansatta efternamn till små bokstäver"
-    },
-    "Default_children_to_likely_Geni_parent": {
-        "message": "Koppla barn som standard till den mest sannolika Geni-föräldern"
-    },
-    "Default_deceased_profiles_to_public": {
-        "message": "Gör profiler för avlidna offentliga som standard"
-    },
-    "Add_reference_to_Geni_s_About_section": {
-        "message": "Lägg till en källa i Genis Om-sektion"
-    },
-    "Display_the_Geni_side_data_by_default": {
-        "message": "Visa data från Geni-sidan som standard"
-    },
-    "Please_select_one_of_the_Matches": {
-        "message": "Välj en av träffarna på den här resultatsidan."
-    },
-    "_year_age_difference_between_": {
-        "message": " års åldersskillnad mellan "
-    },
-    "Birth_Surname_of_": {
-        "message": "Födelsenamn för "
-    },
-    "_is_the_same_as_the_last_name_of_": {
-        "message": " är samma som efternamnet för "
-    },
-    "Death_date_of_": {
-        "message": "Dödsdatum för "
-    },
-    "_is_the_same_as_the_death_date_of_": {
-        "message": " är samma som dödsdatumet för "
-    },
-    "_is_the_same_as_": {
-        "message": " är samma som "
-    },
-    "_marriage_date": {
-        "message": " vigseldatum"
-    },
-    "_born_after_": {
-        "message": " född efter "
-    },
-    "_died_before_": {
-        "message": " avliden före "
-    },
-    "_years_old_for_": {
-        "message": " år gammal vid "
-    },
-    "_marriage": {
-        "message": " vigsel"
-    },
-    "Birth_date_of_": {
-        "message": "Födelsedatum för "
-    },
-    "_and_": {
-        "message": " och "
-    },
-    "_are_within_": {
-        "message": " ligger inom "
-    },
-    "_months": {
-        "message": " månader"
-    },
-    "_born_before_the_birth_of_": {
-        "message": " född före födelsen av "
-    },
-    "death": {
-        "message": "död"
-    },
-    "_born_after_the_death_of_": {
-        "message": " född efter dödsfallet för "
-    },
-    "_is_under_": {
-        "message": " är under "
-    },
-    "_years_old_for_the_birth_of_": {
-        "message": " år gammal vid födelsen av "
-    },
-    "_is_over_": {
-        "message": " är över "
-    },
-    "_born_before_the_marriage_of_": {
-        "message": " född före vigseln för "
-    },
-    "_parents_": {
-        "message": " föräldrar "
-    },
-    "_has_pending_": {
-        "message": " har väntande "
-    },
-    "data_conflicts": {
-        "message": "datakonflikter"
-    },
-    "The_age_of_": {
-        "message": "Åldern på "
-    },
-    "_exceeds_": {
-        "message": " överstiger "
-    },
-    "_years": {
-        "message": " år"
-    },
-    "_is_after_": {
-        "message": " är efter "
-    },
-    "_death_date": {
-        "message": " dödsdatum"
-    },
-    "Baptism_date_of_": {
-        "message": "Dopdatum för "
-    },
-    "_is_before_": {
-        "message": " är före "
-    },
-    "_birth_date": {
-        "message": " födelsedatum"
-    },
-    "_burial_date": {
-        "message": " begravningsdatum"
-    },
-    "_contains_a_double_space_in_": {
-        "message": " innehåller dubbla mellanslag i "
-    },
-    "first_name": {
-        "message": "förnamn"
-    },
-    "_contains_a_double_or_trailing_space_in_": {
-        "message": " innehåller dubbla mellanslag eller ett avslutande mellanslag i "
-    },
-    "_names": {
-        "message": " namn"
-    },
-    "_contains_an_alias_in_": {
-        "message": " innehåller ett alias i "
-    },
-    "_appears_to_contain_a_suffix_in_": {
-        "message": " verkar innehålla ett suffix i "
-    },
-    "Move_Suffix": {
-        "message": "Flytta suffix"
-    },
-    "_contains_improper_use_of_salutation_in_": {
-        "message": " innehåller felaktig användning av tilltal i "
-    },
-    "_title": {
-        "message": " titel"
-    },
-    "Remove_salutation": {
-        "message": "Ta bort tilltal"
-    },
-    "_contains_improper_use_of_relationship_in_": {
-        "message": " innehåller felaktig användning av släktskapsrelation i "
-    },
-    "_suffix": {
-        "message": " suffix"
-    },
-    "Remove_relationship": {
-        "message": "Ta bort släktskapsrelation"
-    },
-    "_contains_improper_use_of_a_numbering_scheme_in_": {
-        "message": " innehåller felaktig användning av numrering i "
-    },
-    "Remove_numeric": {
-        "message": "Ta bort siffror"
-    },
-    "_is_in_a_relationship_cycle_within_the_immediate_family": {
-        "message": " ingår i en relationscykel inom den närmaste familjen"
-    },
-    "_contains_an_invalid_": {
-        "message": " innehåller ett ogiltigt "
-    },
-    "_date_month_greater_than_12": {
-        "message": " datum, månaden är större än 12."
-    },
-    "_date_day_greater_than_31": {
-        "message": " datum, dagen är större än 31."
-    },
-    "_date": {
-        "message": " datum"
-    },
-    "_contains_an_incomplete_": {
-        "message": " innehåller ett ofullständigt "
-    },
-    "_date_missing_month": {
-        "message": " datum, månad saknas."
-    },
-    "_date_missing_year": {
-        "message": " datum, år saknas."
-    },
-    "_contains_a_": {
-        "message": " innehåller ett "
-    },
-    "_location_without_a_country": {
-        "message": " plats utan land"
-    },
-    "his": {
-        "message": "hans"
-    },
-    "her": {
-        "message": "hennes"
-    },
-    "their": {
-        "message": "deras"
-    },
-    "mother": {
-        "message": "mor"
-    },
-    "father": {
-        "message": "far"
-    },
-    "parent": {
-        "message": "förälder"
-    },
-    "brother": {
-        "message": "bror"
-    },
-    "sibling": {
-        "message": "syskon"
-    },
-    "wife": {
-        "message": "hustru"
-    },
-    "husband": {
-        "message": "make"
-    },
-    "partner": {
-        "message": "partner"
-    },
-    "Enable_Google_Geocoding": {
-        "message": "Aktivera Google Geocoding"
-    },
-    "Parse_locations_with_FamilySearch_Places": {
-        "message": "Tolka platser med FamilySearch Places (experimentell)"
-    },
-    "Use_current_location_name_for_burial": {
-        "message": "Använd nuvarande platsnamn för gravplats (istället för historiskt)"
-    },
-    "Move_cemetery_info_from_death_to_burial_location": {
-        "message": "Flytta kyrkogård från dödsort till gravplats"
-    },
-    "Family_Data": {
-        "message": "Familjedata"
-    },
-    "Deep_Research_for_full_details_takes_longer": {
-        "message": "Djupforskning för fullständiga detaljer (tar längre tid)"
-    },
-    "Skip_Deep_Research_for_this_run": {
-        "message": "Hoppa över djupforskning"
-    },
-    "Deep_Research_skipped_for_this_run": {
-        "message": "Hoppar över återstående sökningar..."
-    },
-    "Estimate_birth_years": {
-        "message": "Uppskatta födelse-/gifte-/döds-/begravningsår"
-    },
-    "Average_generational_gap_years": {
-        "message": "Genomsnittligt generationsavstånd (år):"
-    },
-    "Average_spousal_age_gap_years": {
-        "message": "Genomsnittlig åldersskillnad mellan makar (år):"
-    },
-    "Show_birth_death_years_in_dropdowns": {
-        "message": "Visa födelse-/dödsår i rullgardinsmenyer"
-    },
-    "Male": {
-        "message": "Man"
-    },
-    "Female": {
-        "message": "Kvinna"
-    },
-    "Unknown": {
-        "message": "Okänd"
-    },
-    "Living": {
-        "message": "Levande"
-    },
-    "Deceased": {
-        "message": "Avliden"
-    },
-    "Fix_All_Case_Issues": {
-        "message": "Rätta alla"
+  "File0": {
+    "message": "====================manifest.json & background.js===SV=v4.18.1===================================="
+  },
+  "appName": {
+    "message": "SmartCopy"
+  },
+  "appShortName": {
+    "message": "SmartCopy"
+  },
+  "appDesc": {
+    "message": "Verktyg för att kopiera genealogiska data till Geni."
+  },
+  "SC_Experimental": {
+    "message": "SmartCopy – experimentellt stöd för webbplatsen, kontrollera resultaten"
+  },
+  "SC_Supported": {
+    "message": "SmartCopy – webbplats som stöds"
+  },
+  "File1": {
+    "message": "====================buildform.js========================================"
+  },
+  "Determining_Locations": {
+    "message": "Bestämmer platser"
+  },
+  "Title": {
+    "message": "Titel"
+  },
+  "FFirst_Name": {
+    "message": "Förnamn"
+  },
+  "Middle_Name": {
+    "message": "Mellannamn"
+  },
+  "Last_Name": {
+    "message": "Efternamn"
+  },
+  "Birth_Name": {
+    "message": "Födelsenamn"
+  },
+  "suffix": {
+    "message": "Suffix"
+  },
+  "Display_Name": {
+    "message": "Visat namn"
+  },
+  "Also_Known_As": {
+    "message": "Även känd som"
+  },
+  "Gender": {
+    "message": "Kön"
+  },
+  "Male": {
+    "message": "Man"
+  },
+  "Female": {
+    "message": "Kvinna"
+  },
+  "Unknown": {
+    "message": "Okänd"
+  },
+  "Deceased": {
+    "message": "Avliden"
+  },
+  "Living": {
+    "message": "Levande"
+  },
+  "Vital": {
+    "message": "Vital"
+  },
+  "LLiving": {
+    "message": "Levande"
+  },
+  "Privacy": {
+    "message": "Integritet"
+  },
+  "City": {
+    "message": "Stad"
+  },
+  "County": {
+    "message": "Län"
+  },
+  "State": {
+    "message": "Delstat/Region"
+  },
+  "Country": {
+    "message": "Land"
+  },
+  "Latitude": {
+    "message": "Latitud:"
+  },
+  "Longitude": {
+    "message": "Longitud:"
+  },
+  "Birth": {
+    "message": "Födelse"
+  },
+  "Death": {
+    "message": "Död"
+  },
+  "Alias": {
+    "message": "Alias"
+  },
+  "names": {
+    "message": "namn"
+  },
+  "living_status": {
+    "message": "livsstatus"
+  },
+  "Birth_Date": {
+    "message": "Födelsedatum:"
+  },
+  "Baptism_Date": {
+    "message": "Dopdatum:"
+  },
+  "Death_Date": {
+    "message": "Dödsdatum:"
+  },
+  "Burial_Date": {
+    "message": "Begravningsdatum:"
+  },
+  "Marriage_Date": {
+    "message": "Vigseldatum:"
+  },
+  "Divorce_Date": {
+    "message": "Skilsmässodatum:"
+  },
+  "Birth_Location": {
+    "message": "Födelseplats:"
+  },
+  "Baptism_Location": {
+    "message": "Dop plats:"
+  },
+  "Death_Location": {
+    "message": "Dödsplats:"
+  },
+  "Burial_Location": {
+    "message": "Begravningsplats:"
+  },
+  "Marriage_Location": {
+    "message": "Vigselplats:"
+  },
+  "Divorce_Location": {
+    "message": "Skilsmässoplats:"
+  },
+  "Death_Cause": {
+    "message": "Dödsorsak:"
+  },
+  "Hiding_Unused_Fields": {
+    "message": " ▾ Dölj oanvända fält"
+  },
+  "Showing_All_Fields": {
+    "message": " ▸ Visa alla fält"
+  },
+  "About": {
+    "message": "Om"
+  },
+  "Location_lookup_may_be_incorrect": {
+    "message": "Platssökningen kan vara felaktig."
+  },
+  "Location_lookup_failed": {
+    "message": "Platssökningen misslyckades."
+  },
+  "Toggle_Geolocation": {
+    "message": "Växla geolokalisering"
+  },
+  "Edit_Location": {
+    "message": "Redigera plats"
+  },
+  "Copy_Coordinates": {
+    "message": "Kopiera koordinater"
+  },
+  "Disabled": {
+    "message": "Inaktiverad"
+  },
+  "Profile_Update_Disabled": {
+    "message": "Profiluppdatering inaktiverad: före 1600 eller före 1000 (Kurator)"
+  },
+  "Pre_1600": {
+    "message": "före 1600 – inaktiverad"
+  },
+  "Half_sibling": {
+    "message": "halvsyskon"
+  },
+  "Ambiguous_Date": {
+    "message": "Tvetydigt datum"
+  },
+  "Action": {
+    "message": "Åtgärd:"
+  },
+  "This_profile_is_locked": {
+    "message": "Den här profilen är låst – du har inte redigeringsbehörighet, så alla fält är inaktiverade"
+  },
+  "Place": {
+    "message": "Plats"
+  },
+  "Update_location_resubmit_to_FamilySearch": {
+    "message": "Uppdatera platsen och/eller året och skicka sedan igen till FamilySearchs sökning efter historiska platser."
+  },
+  "Update_location_resubmit_to_Google": {
+    "message": "Uppdatera platsen och skicka den igen till Google för geolokalisering."
+  },
+  "PParent": {
+    "message": "Förälder"
+  },
+  "SSibling": {
+    "message": "Syskon"
+  },
+  "Spouse": {
+    "message": "Make/Maka"
+  },
+  "Child": {
+    "message": "Barn"
+  },
+  "FFather": {
+    "message": "Far"
+  },
+  "BBrother": {
+    "message": "Bror"
+  },
+  "HHusband": {
+    "message": "Make"
+  },
+  "Son": {
+    "message": "Son"
+  },
+  "MMother": {
+    "message": "Mor"
+  },
+  "Sister": {
+    "message": "Syster"
+  },
+  "WWife": {
+    "message": "Hustru"
+  },
+  "Daughter": {
+    "message": "Dotter"
+  },
+  "Update": {
+    "message": "Uppdatera"
+  },
+  "Add": {
+    "message": "Lägg till"
+  },
+  "Add_Profile": {
+    "message": "Lägg till profil"
+  },
+  "Public": {
+    "message": "Offentlig"
+  },
+  "Private": {
+    "message": "Privat"
+  },
+  "File2": {
+    "message": "====================content.js========================================"
+  },
+  "Add_Biography": {
+    "message": "Lägg till biografi"
+  },
+  "Actions": {
+    "message": "Åtgärder"
+  },
+  "Export_Profiles": {
+    "message": "Exportera profiler"
+  },
+  "numFamilyMembersBornBeforeYearAreSetAsPrivate": {
+    "message": "$count$ familjemedlemmar födda före ca $year$ är inställda som privata.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "year": {
+        "content": "$2"
+      }
     }
+  },
+  "makePublic": {
+    "message": "gör offentlig"
+  },
+  "personWasBornBeforeYearAndIsSetAsPrivate": {
+    "message": "$person$ föddes före ca $year$ och är inställd som privat.",
+    "placeholders": {
+      "person": {
+        "content": "$1"
+      },
+      "year": {
+        "content": "$2"
+      }
+    }
+  },
+  "More_than_": {
+    "message": "Mer än "
+  },
+  "_year_age_difference_between_": {
+    "message": " års åldersskillnad mellan "
+  },
+  "_and_": {
+    "message": " och "
+  },
+  "Birth_Surname_of_": {
+    "message": "Födelsenamn för "
+  },
+  "_is_the_same_as_the_last_name_of_": {
+    "message": " är samma som efternamnet för "
+  },
+  "Death_date_of_": {
+    "message": "Dödsdatum för "
+  },
+  "_is_the_same_as_the_death_date_of_": {
+    "message": " är samma som dödsdatumet för "
+  },
+  "_is_the_same_as_": {
+    "message": " är samma som "
+  },
+  "_marriage_date": {
+    "message": " vigseldatum"
+  },
+  "_born_after_": {
+    "message": " född efter "
+  },
+  "_died_before_": {
+    "message": " avliden före "
+  },
+  "_is_under_": {
+    "message": " är under "
+  },
+  "_years_old_for_": {
+    "message": " år gammal vid "
+  },
+  "_marriage": {
+    "message": " vigsel"
+  },
+  "Birth_date_of_": {
+    "message": "Födelsedatum för "
+  },
+  "_are_within_": {
+    "message": " ligger inom "
+  },
+  "_months": {
+    "message": " månader"
+  },
+  "_born_before_the_birth_of_": {
+    "message": " född före födelsen av "
+  },
+  "_born_after_the_death_of_": {
+    "message": " född efter dödsfallet för "
+  },
+  "_years_old_for_the_birth_of_": {
+    "message": " år gammal vid födelsen av "
+  },
+  "_is_over_": {
+    "message": " är över "
+  },
+  "_born_before_the_marriage_of_": {
+    "message": " född före vigseln för "
+  },
+  "_parents_": {
+    "message": " föräldrar "
+  },
+  "_has_pending_": {
+    "message": " har väntande "
+  },
+  "data_conflicts": {
+    "message": "datakonflikter"
+  },
+  "The_age_of_": {
+    "message": "Åldern på "
+  },
+  "_exceeds_": {
+    "message": " överstiger "
+  },
+  "_years": {
+    "message": " år"
+  },
+  "_is_after_": {
+    "message": " är efter "
+  },
+  "_death_date": {
+    "message": " dödsdatum"
+  },
+  "Baptism_date_of_": {
+    "message": "Dopdatum för "
+  },
+  "_is_before_": {
+    "message": " är före "
+  },
+  "_birth_date": {
+    "message": " födelsedatum"
+  },
+  "_burial_date": {
+    "message": " begravningsdatum"
+  },
+  "_contains_a_double_space_in_": {
+    "message": " innehåller dubbla mellanslag i "
+  },
+  "fixSpace": {
+    "message": "korrigera mellanslag"
+  },
+  "noPermission": {
+    "message": "ingen behörighet att korrigera"
+  },
+  "_contains_a_double_or_trailing_space_in_": {
+    "message": " innehåller dubbla mellanslag eller ett avslutande mellanslag i "
+  },
+  "_names": {
+    "message": " namn"
+  },
+  "_contains_an_alias_in_": {
+    "message": " innehåller ett alias i "
+  },
+  "first_name": {
+    "message": "förnamn"
+  },
+  "contains_incorrect_uppercase_lowercase_in_name_default": {
+    "message": "$person$ innehåller felaktig användning av stora/små bokstäver i $pronoun$ namn.",
+    "placeholders": {
+      "person": {
+        "content": "$1"
+      },
+      "pronoun": {
+        "content": "$2"
+      }
+    }
+  },
+  "fixCase": {
+    "message": "korrigera skiftläge"
+  },
+  "_appears_to_contain_a_suffix_in_": {
+    "message": " verkar innehålla ett suffix i "
+  },
+  "_first_name": {
+    "message": " förnamn"
+  },
+  "fixSuffix": {
+    "message": "korrigera suffix"
+  },
+  "contains_improper_use_of_salutation_in_": {
+    "message": "innehåller felaktig användning av tilltal i"
+  },
+  "_title": {
+    "message": " titel"
+  },
+  "fixTitle": {
+    "message": "korrigera titel"
+  },
+  "_contains_improper_use_of_relationship_in_": {
+    "message": " innehåller felaktig användning av släktskapsrelation i "
+  },
+  "_contains_improper_use_of_a_numbering_scheme_in_": {
+    "message": " innehåller felaktig användning av numrering i "
+  },
+  "_birth_surname": {
+    "message": " födelsenamn"
+  },
+  "fixName": {
+    "message": "korrigera namn"
+  },
+  "_contains_improper_use_of_salutation_in_": {
+    "message": " innehåller felaktig användning av tilltal i "
+  },
+  "_suffix": {
+    "message": " suffix"
+  },
+  "claimed": {
+    "message": "övertagen"
+  },
+  "consistencyCheckLiving": {
+    "message": "levande"
+  },
+  "_is_in_a_relationship_cycle_within_the_immediate_family": {
+    "message": " ingår i en relationscykel inom den närmaste familjen"
+  },
+  "_contains_an_invalid_": {
+    "message": " innehåller ett ogiltigt "
+  },
+  "_date_month_greater_than_12": {
+    "message": " datum, månaden är större än 12."
+  },
+  "_date_day_greater_than_31": {
+    "message": " datum, dagen är större än 31."
+  },
+  "_date": {
+    "message": " datum"
+  },
+  "_contains_an_incomplete_": {
+    "message": " innehåller ett ofullständigt "
+  },
+  "_date_missing_month": {
+    "message": " datum, månad saknas."
+  },
+  "_date_missing_year": {
+    "message": " datum, år saknas."
+  },
+  "_contains_a_": {
+    "message": " innehåller ett "
+  },
+  "_location_without_a_country": {
+    "message": " plats utan land"
+  },
+  "Fix_All_Case_Issues": {
+    "message": "Rätta alla"
+  },
+  "consistencyCheck": {
+    "message": "Konsekvenskontroll"
+  },
+  "fixed": {
+    "message": "korrigerad"
+  },
+  "her": {
+    "message": "hennes"
+  },
+  "his": {
+    "message": "hans"
+  },
+  "their": {
+    "message": "deras"
+  },
+  "mother": {
+    "message": "mor"
+  },
+  "father": {
+    "message": "far"
+  },
+  "parent": {
+    "message": "förälder"
+  },
+  "sister": {
+    "message": "syster"
+  },
+  "brother": {
+    "message": "bror"
+  },
+  "sibling": {
+    "message": "syskon"
+  },
+  "partner": {
+    "message": "partner"
+  },
+  "wife": {
+    "message": "hustru"
+  },
+  "husband": {
+    "message": "make"
+  },
+  "File3": {
+    "message": "====================popup.html========================================"
+  },
+  "Discussion": {
+    "message": "Diskussion"
+  },
+  "Information": {
+    "message": "Information"
+  },
+  "Leaderboard": {
+    "message": "Topplista"
+  },
+  "HistoryLink": {
+    "message": "HistoryLink-verktyg"
+  },
+  "Forest_Density_Calculator": {
+    "message": "Densitetskalkylator"
+  },
+  "History_Search": {
+    "message": "Historiksökning"
+  },
+  "Ancestor_Graph": {
+    "message": "Antavla"
+  },
+  "Descendant_Graph": {
+    "message": "Ättlingdiagram"
+  },
+  "Path_To_User": {
+    "message": "Väg till användaren"
+  },
+  "Configuration": {
+    "message": "Konfiguration"
+  },
+  "Copy_Preferences": {
+    "message": "Kopieringsinställningar"
+  },
+  "Consistency_Checks": {
+    "message": "Konsekvenskontroller"
+  },
+  "Geni_Customization": {
+    "message": "Anpassning av Geni"
+  },
+  "Selection": {
+    "message": "Urval"
+  },
+  "Simplify_form_by_hiding_unused_fields": {
+    "message": "Förenkla formuläret genom att dölja oanvända fält"
+  },
+  "Enable_photo_checkbox_auto_selection": {
+    "message": "Aktivera automatisk markering av fotokryssrutan"
+  },
+  "Reminder_user_responsible": {
+    "message": "Påminnelse: Användaren ansvarar för<br>att inhämta eventuellt nödvändigt tillstånd från<br>fotografen vid kopiering av bilder."
+  },
+  "Exclude_private_profile_auto_select": {
+    "message": "Uteslut <private>-profiler från automatisk markering"
+  },
+  "Est_burial_date_from_death_if_location": {
+    "message": "Uppskatta begravningsdatum från dödsdatum om plats finns"
+  },
+  "This_change_will_take_effect_at_next_use": {
+    "message": "Den här ändringen träder i kraft nästa gång funktionen används."
+  },
+  "Location": {
+    "message": "Plats"
+  },
+  "Enable_Google_Geocoding": {
+    "message": "Aktivera Google Geocoding"
+  },
+  "API_key": {
+    "message": "API-nyckel"
+  },
+  "Save": {
+    "message": "Spara"
+  },
+  "Location_edit_Title": {
+    "message": "Av (standard): redigering av plats förväljer endast fält som faktiskt löstes upp till ett värde, vilket skyddar rikare befintliga Geni-data. På: förväljer alla fält, även de som löstes upp tomma, så en korrigering alltid rensar ett inaktuellt tidigare värde också."
+  },
+  "Location_edit_pre_selects_all_fields": {
+    "message": "Redigering av plats förväljer alla fält"
+  },
+  "Parse_locations_Title": {
+    "message": "Experimentell: använder en oautentiserad FamilySearch-betaändpunkt utan supportgaranti – kan ändras eller sluta fungera utan meddelande."
+  },
+  "Parse_locations_with_FamilySearch_Places": {
+    "message": "Tolka platser med FamilySearch Places (experimentell)"
+  },
+  "Burial_locations_Title": {
+    "message": "Gravplatser registreras vanligtvis under dagens platsnamn, inte det historiska namnet vid dödsfallet – användbart om du faktiskt skulle besöka graven. Påverkar endast FamilySearch-sökningen för gravplats; källdatumet för begravning och det uppskattade begravningsdatumet påverkas inte."
+  },
+  "Use_current_location_name_for_burial": {
+    "message": "Använd nuvarande platsnamn för gravplats (istället för historiskt)"
+  },
+  "Move_cemetery_Title": {
+    "message": "Vissa poster anger kyrkogården som en del av dödsorten istället för som en separat gravplats. När detta är på flyttas ett kyrkogårdsnamn som hittas i början av dödsorten automatiskt till gravplatsen."
+  },
+  "Move_cemetery_info_from_death_to_burial_location": {
+    "message": "Flytta kyrkogård från dödsort till gravplats"
+  },
+  "Naming": {
+    "message": "Namngivning"
+  },
+  "Auto_populate_empty_birth_name_fields": {
+    "message": "Fyll automatiskt i tomma fält för födelsenamn"
+  },
+  "Auto_fill_married_last_name": {
+    "message": "Fyll automatiskt i efternamn efter vigsel"
+  },
+  "Parse_for_middle_names_automatically": {
+    "message": "Identifiera mellannamn automatiskt"
+  },
+  "Auto_adjust_the_names_for_mixed_case": {
+    "message": "Justera automatiskt stora/små bokstäver i namn"
+  },
+  "Force_compound_lastname_to_lowercase": {
+    "message": "Tvinga sammansatta efternamn till små bokstäver"
+  },
+  "Default_children_to_likely_Geni_parent": {
+    "message": "Koppla barn som standard till den mest sannolika Geni-föräldern"
+  },
+  "Default_deceased_profiles_to_public": {
+    "message": "Gör profiler för avlidna offentliga som standard"
+  },
+  "Add_reference_to_Geni_s_About_section": {
+    "message": "Lägg till en källa i Genis Om-sektion"
+  },
+  "Display_the_Geni_side_data_by_default": {
+    "message": "Visa data från Geni-sidan som standard"
+  },
+  "Family_Data": {
+    "message": "Familjedata"
+  },
+  "Deep_Research_for_full_details_takes_longer": {
+    "message": "Djupforskning för fullständiga detaljer (tar längre tid)"
+  },
+  "Estimate_birth_years": {
+    "message": "Uppskatta födelse-/gifte-/döds-/begravningsår"
+  },
+  "Average_generational_gap_years": {
+    "message": "Genomsnittligt generationsavstånd (år):"
+  },
+  "Average_spousal_age_gap_years": {
+    "message": "Genomsnittlig åldersskillnad mellan makar (år):"
+  },
+  "Show_birth_death_years_in_dropdowns": {
+    "message": "Visa födelse-/dödsår i rullgardinsmenyer"
+  },
+  "Note_Dates_that_contain_Between_Before_and_After___": {
+    "message": "Obs! Datum som innehåller Mellan, Före och Efter jämförs inte i konsekvenskontroller. Datum med Cirka behandlas som exakta datum."
+  },
+  "Run_consistency_checks_when_viewing_Geni_profiles": {
+    "message": "Kör konsekvenskontroller när Geni-profiler visas."
+  },
+  "Consistency_Check_Information": {
+    "message": "Information om konsekvenskontroll"
+  },
+  "Age_difference_between_partners_is_significant": {
+    "message": "Åldersskillnaden mellan partner är betydande"
+  },
+  "Maiden_name_same_as_husbands_last_name": {
+    "message": "Födelsenamnet är samma som makens efternamn"
+  },
+  "Husband_and_wife_death_dates_the_same": {
+    "message": "Makens och hustruns dödsdatum är samma"
+  },
+  "Husband_death_date_same_as_marriage_date": {
+    "message": "Makens dödsdatum är samma som vigseldatumet"
+  },
+  "Wife_death_date_same_as_marriage_date": {
+    "message": "Hustruns dödsdatum är samma som vigseldatumet"
+  },
+  "Born_after_marriage": {
+    "message": "Född efter vigseln"
+  },
+  "Died_before_marriage": {
+    "message": "Avliden före vigseln"
+  },
+  "Implausible_marriage_age_too_young": {
+    "message": "Osannolik ålder vid vigsel: för ung"
+  },
+  "Siblings_ages_too_close_together": {
+    "message": "Syskonens åldrar ligger för nära varandra"
+  },
+  "Born_before_parent_birth": {
+    "message": "Född före förälderns födelse"
+  },
+  "Born_after_parent_death": {
+    "message": "Född efter förälderns död"
+  },
+  "Death_before_baptism_date": {
+    "message": "Död före dopdatum"
+  },
+  "Death_after_burial_date": {
+    "message": "Död efter begravningsdatum"
+  },
+  "Parent_too_young_for_childs_birth": {
+    "message": "Föräldern var för ung vid barnets födelse"
+  },
+  "Mother_too_old_for_childs_birth": {
+    "message": "Modern var för gammal vid barnets födelse"
+  },
+  "Born_before_parent_marriage": {
+    "message": "Född före föräldrarnas vigsel"
+  },
+  "Excessive_Age": {
+    "message": "Orimligt hög ålder"
+  },
+  "Born_after_death": {
+    "message": "Född efter dödsfallet"
+  },
+  "Name_contains_double_space": {
+    "message": "Namnet innehåller dubbla mellanslag"
+  },
+  "Name_contains_alias": {
+    "message": "Namnet innehåller ett alias"
+  },
+  "Name_contains_improper_use_of_uppercase_lowercase": {
+    "message": "Namnet innehåller felaktig användning av stora/små bokstäver"
+  },
+  "First_Name_ends_in_suffix_eg___": {
+    "message": "Förnamnet slutar med ett suffix (t.ex. 'i','ii','iii','iv','jr','sr')"
+  },
+  "Salutation_or_relationship_in_title_eg___": {
+    "message": "Tilltal eller släktskapsrelation i titeln (t.ex. 'Mr', 'Mrs')"
+  },
+  "Salutation_or_relationship_in_suffix_eg___": {
+    "message": "Tilltal eller släktskapsrelation i suffixet (t.ex. 'Mr', 'Mrs')"
+  },
+  "Relationship_cycle_in_immediate_family": {
+    "message": "Relationscykel inom den närmaste familjen"
+  },
+  "Check_date_formatting_for_inconsistent_values": {
+    "message": "Kontrollera datumformat för inkonsekventa värden"
+  },
+  "Check_for_pending_data_conflict_resolution": {
+    "message": "Kontrollera om det finns olösta datakonflikter"
+  },
+  "Self_check_profile_for_inconsistent_dates_and_values": {
+    "message": "Kontrollera profilen automatiskt för inkonsekventa datum och värden."
+  },
+  "Check_name_fields_for_improper_values": {
+    "message": "Kontrollera namnfält för felaktiga värden"
+  },
+  "Check_name_fields_for_living_profiles": {
+    "message": "Uteslut profiler för levande personer från snabbkorrigering"
+  },
+  "Check_profile_for_pending_data_conflicts": {
+    "message": "Kontrollera profilen för väntande datakonflikter"
+  },
+  "Check_date_values_for_irregular_formatting": {
+    "message": "Kontrollera datumvärden för avvikande formatering"
+  },
+  "Check_when_location_is_missing_a_country": {
+    "message": "Kontrollera när land saknas i en plats"
+  },
+  "Maximum_year_to_be_private": {
+    "message": "Senaste år för privat profil:"
+  },
+  "Maximum_age": {
+    "message": "Maximal ålder:"
+  },
+  "Check_the_dates_of_children_against_their_parents": {
+    "message": "Jämför barnens datum med deras föräldrars."
+  },
+  "Check_child_is_born_after_parent_marriage": {
+    "message": "Kontrollera att barnet är fött efter föräldrarnas vigsel"
+  },
+  "Age_the_parent_is_too_young_to_have_a_child": {
+    "message": "Ålder under vilken föräldern anses vara för ung för att få barn"
+  },
+  "Age_the_mother_is_too_old_to_have_a_child": {
+    "message": "Ålder över vilken modern anses vara för gammal för att få barn"
+  },
+  "Check_the_values_of_partner_spouses_against_each_other": {
+    "message": "Jämför partner/makars värden med varandra."
+  },
+  "Identify_possible_maiden_name_copy_issues": {
+    "message": "Identifiera möjliga problem vid kopiering av födelsenamn"
+  },
+  "Age_the_spouse_is_too_young_to_be_married": {
+    "message": "Ålder under vilken maken/makan anses vara för ung för att gifta sig"
+  },
+  "Maximum_age_difference_between_spouses": {
+    "message": "Maximal åldersskillnad mellan makar"
+  },
+  "Check_siblings_birth_are_over_": {
+    "message": "Kontrollera att syskons födelser ligger mer än "
+  },
+  "_months_apart_excl_twins": {
+    "message": " månader från varandra (tvillingar undantagna)."
+  },
+  "Display_Add_Biography_button_in_About": {
+    "message": "Visa knappen Lägg till biografi i Om"
+  },
+  "Requires_a_page_refresh_to_take_effect": {
+    "message": "Kräver att sidan uppdateras för att träda i kraft"
+  },
+  "Export_Profiles_button_on_Project_Actions": {
+    "message": "Visa knappen Exportera profiler under Projektåtgärder"
+  },
+  "Developed_by": {
+    "message": "Utvecklad av"
+  },
+  "Special_Thanks": {
+    "message": "Särskilt tack:"
+  },
+  "Design": {
+    "message": "Design"
+  },
+  "Testing": {
+    "message": "Testning"
+  },
+  "Documentation": {
+    "message": "Dokumentation"
+  },
+  "Support": {
+    "message": "Support"
+  },
+  "Infrastructure": {
+    "message": "Infrastruktur"
+  },
+  "Geni_Curator": {
+    "message": "Geni-kurator"
+  },
+  "Programming": {
+    "message": "Programmering"
+  },
+  "Disclaimer": {
+    "message": "Ansvarsfriskrivning:"
+  },
+  "Disclaimer_text1": {
+    "message": "Du får inte använda denna programvara för olagliga ändamål och du godkänner särskilt att du inte kommer att kopiera / publicera något innehåll på Geni som gör intrång i upphovsrätt, är ärekränkande, obscen, kränkande, oanständigt eller gör intrång i någons integritet eller på annat sätt bryter mot några användarvillkor."
+  },
+  "Disclaimer_text2": {
+    "message": "Du ansvarar för att inhämta eventuellt nödvändigt tillstånd från upphovsmannen till ett verk, till exempel biografier eller bilder, när du kopierar genealogiskt innehåll. Denna programvara distribueras i »BEFINTLIGT SKICK«, UTAN GARANTIER, VILLKOR ELLER ANSVAR AV NÅGOT SLAG, vare sig uttryckliga eller underförstådda."
+  },
+  "Disclaimer_text3": {
+    "message": "Denna programvara använder Geni API men drivs inte av och sponsras inte av Geni, Inc."
+  },
+  "Help": {
+    "message": "Hjälp"
+  },
+  "Privacy_Policy": {
+    "message": "Integritetspolicy"
+  },
+  "Logout": {
+    "message": "Logga ut"
+  },
+  "Set": {
+    "message": "Ange"
+  },
+  "Submit": {
+    "message": "Skicka"
+  },
+  "Location_Update": {
+    "message": "Platsuppdatering"
+  },
+  "FamilySearch_lookup_year": {
+    "message": "FamilySearch-sökår:"
+  },
+  "Pick_a_different_Geni_profile": {
+    "message": "Välj en annan Geni-profil att kopiera till"
+  },
+  "geoupdate_usingCurrentYearTitle": {
+    "message": "Använder aktuellt år istället för historiskt datum, enligt inställningen »Använd nuvarande platsnamn för gravplats«."
+  },
+  "Suggest_a_New_Place_FamilySearch": {
+    "message": "Föreslå en ny plats (FamilySearch)"
+  },
+  "Restore_Original_Location": {
+    "message": "Återställ ursprunglig plats"
+  },
+  "Geni_is_reporting_a_pending_Tree_Match": {
+    "message": "Geni rapporterar en väntande trädmatchning"
+  },
+  "Profile_Data": {
+    "message": "Profildata"
+  },
+  "Update_Profile": {
+    "message": "Uppdatera profil"
+  },
+  "Geni_Data": {
+    "message": "Geni-data"
+  },
+  "Warning_Geni_Data1": {
+    "message": "Användning av SmartCopy på den här webbplatsen är experimentell och kanske inte stöds fullt ut. Var försiktig och granska data noggrant innan du skickar in. Rapportera problem i "
+  },
+  "Warning_Geni_Data2": {
+    "message": "SmartCopy-diskussionen på Geni"
+  },
+  "One_pending_Tree_Match": {
+    "message": "En väntande trädmatchning"
+  },
+  "Family_Members": {
+    "message": "Familjemedlemmar"
+  },
+  "Parents": {
+    "message": "Föräldrar"
+  },
+  "expand_all": {
+    "message": "expandra alla"
+  },
+  "Search_Geni_for_Parents": {
+    "message": "Sök föräldrar i Geni"
+  },
+  "Siblings": {
+    "message": "Syskon"
+  },
+  "Partners": {
+    "message": "Partner"
+  },
+  "Children": {
+    "message": "Barn"
+  },
+  "Unknown_Relations": {
+    "message": "Okända relationer"
+  },
+  "Reading_Family_Data": {
+    "message": "Läser familjedata"
+  },
+  "Skip_Deep_Research_for_this_run": {
+    "message": "Hoppa över djupforskning"
+  },
+  "Updating_Geni": {
+    "message": "Uppdaterar Geni"
+  },
+  "Please_log": {
+    "message": "Logga in på ditt Geni-konto för att använda SmartCopy."
+  },
+  "Log_in_with_Geni": {
+    "message": "Logga in med Geni"
+  },
+  "A_login_window_opened": {
+    "message": "Ett inloggningsfönster öppnades. Slutför inloggningen där och klicka sedan på SmartCopy-ikonen igen."
+  },
+  "Add_to_History": {
+    "message": "Lägg till i historiken"
+  },
+  "Show_History": {
+    "message": "Visa historik"
+  },
+  "Clear_History": {
+    "message": "Rensa historik"
+  },
+  "File4": {
+    "message": "====================popup.js ========================================"
+  },
+  "switchOn": {
+    "message": "PÅ"
+  },
+  "switchOff": {
+    "message": "AV"
+  },
+  "circa": {
+    "message": "cirka"
+  },
+  "range": {
+    "message": "intervall"
+  },
+  "day": {
+    "message": "dag"
+  },
+  "month": {
+    "message": "månad"
+  },
+  "year": {
+    "message": "år"
+  },
+  "end_circa": {
+    "message": "slut cirka"
+  },
+  "end_day": {
+    "message": "slutdag"
+  },
+  "end_month": {
+    "message": "slutmånad"
+  },
+  "end_year": {
+    "message": "slutår"
+  },
+  "place_name": {
+    "message": "platsnamn"
+  },
+  "nicknames": {
+    "message": "smeknamn"
+  },
+  "maiden_name": {
+    "message": "flicknamn"
+  },
+  "is_alive": {
+    "message": "är levande"
+  },
+  "Notice___Please_Read": {
+    "message": "Meddelande - Läs detta"
+  },
+  "SmartCopy_will_no_longer_do_geo_location_lookups___": {
+    "message": "SmartCopy kommer inte längre att göra automatiska geolokaliseringssökningar på grund av kostnaden för Googles tjänst. Även om detta är tråkiga nyheter har Geni nyligen lagt till möjligheten att göra geolokaliseringssökningar <i>efter</i> att uppgifterna har skickats in. När en plats skickas via platsfältet gör Geni sökningen och fyller i platsfälten på webbplatsen. Alternativt kan du ange din egen Google API-nyckel i konfigurationen. Du kan fortfarande fylla i platsuppgifterna manuellt i SmartCopy genom att klicka på jordglobsikonen $globe_icon$, och om du vill inaktivera Genis geolokaliseringssökning kan du göra det i SmartCopy-konfigurationen.",
+    "placeholders": {
+      "globe_icon": {
+        "content": "$1"
+      }
+    }
+  },
+  "Close": {
+    "message": "Stäng"
+  },
+  "SmartCopy_does_not_currently_support_parsing": {
+    "message": "SmartCopy stöder för närvarande inte tolkning av den här sidan / webbplatsen / samlingen."
+  },
+  "SmartCopy_was_unable_to_read": {
+    "message": "SmartCopy kunde inte läsa Genis svar om kontobehörighet. Försök igen."
+  },
+  "This_profile_is_not_in_the_World_Family_Tree": {
+    "message": "Den här profilen finns inte i Världssläktträdet."
+  },
+  "Limited_Right": {
+    "message": "Den här användaren har begränsade rättigheter i SmartCopy."
+  },
+  "Grant_Tree_Building": {
+    "message": "Bevilja trädbyggnadsrättigheter"
+  },
+  "Granting_tree_building_rights": {
+    "message": "Att bevilja trädbyggnadsrättigheter ger den här användaren möjlighet att lägga till profiler i Geni-trädet via SmartCopy. Om du märker att de inte är ansvarsfulla med verktyget kan du återkalla rättigheterna."
+  },
+  "This_user_has_rights": {
+    "message": "Den här användaren har trädbyggnadsrättigheter i SmartCopy."
+  },
+  "Revoke_Tree_Building": {
+    "message": "Återkalla trädbyggnadsrättigheter"
+  },
+  "Tree_building_rights_were_granted_by": {
+    "message": "Trädbyggnadsrättigheter beviljades av "
+  },
+  "Restore_Tree_Building": {
+    "message": "Återställ trädbyggnadsrättigheter"
+  },
+  "Tree_building_rights_were_revoked_by": {
+    "message": "Trädbyggnadsrättigheter återkallades av "
+  },
+  "Continue_to_Research_this_Person": {
+    "message": "Fortsätt undersöka den här personen"
+  },
+  "Invalid_Profile_Id": {
+    "message": "Ogiltigt profil-ID – försök igen"
+  },
+  "Research_this_Person": {
+    "message": "Undersök den här personen"
+  },
+  "Loading___": {
+    "message": "Läser in..."
+  },
+  "SmartCopy_is_having_difficulty_reading_the_page": {
+    "message": "SmartCopy har svårt att läsa sidan. Försök att uppdatera sidan."
+  },
+  "This_website_is_not_yet_supported_by_SmartCopy": {
+    "message": "Den här webbplatsen stöds ännu inte av SmartCopy."
+  },
+  "The_URL_or_ID_entered_failed_to_resolve": {
+    "message": "Den angivna URL:en eller ID:t kunde inte matchas."
+  },
+  "SmartCopy_was_unable_to_retrieve": {
+    "message": "SmartCopy kunde inte hämta fokusprofilens/familjens data från Geni "
+  },
+  "Try_Again": {
+    "message": "Försök igen"
+  },
+  "Invalid_Response": {
+    "message": "(ogiltigt svar)."
+  },
+  "Geni_Message": {
+    "message": "Geni-meddelande : "
+  },
+  "No_Permissions": {
+    "message": "Geni svarar att du inte har behörighet på fokusprofilen. Profilen kan vara privat och otillgänglig eller så kan du behöva autentisera SmartCopy igen på Geni."
+  },
+  "Reauthenticate": {
+    "message": "Du kan autentisera igen genom att "
+  },
+  "Clicking_Here": {
+    "message": "klicka här"
+  },
+  "Rerunning_SC": {
+    "message": "och köra SmartCopy igen."
+  },
+  "Problem_with_the_collection": {
+    "message": "Det uppstod ett problem med samlingen – rapportera med en länk till sidan."
+  },
+  "Use_of_SmartCopy": {
+    "message": "Användning av SmartCopy för att kopiera familjemedlemmar till Geni hanteras. Du kan "
+  },
+  "Request_for_a_Curator": {
+    "message": " begära denna möjlighet från en Kurator"
+  },
+  "SmartCopy_was_unable_to_determine": {
+    "message": "SmartCopy kunde inte avgöra vilken Geni-profil som ska användas som kopieringsmål."
+  },
+  "Select_the_profile_on_Geni": {
+    "message": "Välj den profil på Geni som motsvarar fokuspersonen på den här sidan."
+  },
+  "Set_Geni_Destination_Profile": {
+    "message": "Ange Geni-målprofil"
+  },
+  "Relatives": {
+    "message": "Släktingar"
+  },
+  "SmartCopy": {
+    "message": "SmartCopy"
+  },
+  "History": {
+    "message": "Historik:"
+  },
+  "Error_injecting_script": {
+    "message": "Det uppstod ett fel vid injicering av skript :"
+  },
+  "Loading_Geni_Relatives": {
+    "message": "Läser in Geni-släktingar"
+  },
+  "Geni_ID_or_URL": {
+    "message": "Geni-ID eller URL"
+  },
+  "Set_Destination": {
+    "message": "Ange mål"
+  },
+  "Select_from_History": {
+    "message": "Välj från historik"
+  },
+  "Geni_has": {
+    "message": "Geni har"
+  },
+  "HistoryLink_unreachable_message": {
+    "message": "Det gick inte att nå HistoryLinks inloggningstjänst. Kontrollera internetanslutningen och försök igen."
+  },
+  "collapse_all": {
+    "message": "fäll ihop alla"
+  },
+  "Hide_History": {
+    "message": "Dölj historik"
+  },
+  "Leaving_Window": {
+    "message": "Att lämna det här fönstret före slutförande kan resultera i en ofullständig datakopia"
+  },
+  "Geni_permission_denied_update": {
+    "message": "Geni nekade behörighet – ingen uppdateringsbehörighet på: "
+  },
+  "Geni_permission_denied_add": {
+    "message": "Geni nekade behörighet – ingen tilläggsbehörighet på: "
+  },
+  "Skipped_No_Name": {
+    "message": ": överhoppad, inget namn valt. Halvsyskon? Synkronisera först den gemensamma förälderns andra make/maka och försök sedan igen."
+  },
+  "Add_Photo_Denied": {
+    "message": "Geni nekade behörighet att lägga till foto på: "
+  },
+  "Geni_Tree_Updated": {
+    "message": "Geni-trädet uppdaterat"
+  },
+  "Reminder_Duplicate": {
+    "message": "Påminnelse: möjlig dubblett"
+  },
+  "View_Profile": {
+    "message": "Visa profil"
+  },
+  "Tree_View": {
+    "message": "Trädvy"
+  },
+  "View_Profil": {
+    "message": "Visa profil"
+  },
+  "Invalid_ID": {
+    "message": "Ogiltigt profil-ID – försök igen"
+  },
+  "This_update": {
+    "message": "Den här uppdateringen: "
+  },
+  "Cancel_Change": {
+    "message": "Avbryt byte av fokus"
+  },
+  "Change_Focus": {
+    "message": "Byt fokusprofil"
+  },
+  "Deep_Research_skipped_for_this_run": {
+    "message": "Hoppar över återstående sökningar..."
+  },
+  "File5": {
+    "message": "====================research.js========================================"
+  },
+  "Other_Resources": {
+    "message": "Andra resurser"
+  },
+  "Unable_to_create_research_links_on_this_profile": {
+    "message": "Det gick inte att skapa forskningslänkar för den här profilen."
+  },
+  "Google_Search": {
+    "message": "Sök i Google"
+  },
+  "NewsPapers": {
+    "message": "Tidningar"
+  },
+  "Books": {
+    "message": "Böcker"
+  },
+  "Genealogy": {
+    "message": "Genealogi"
+  },
+  "Obituaries": {
+    "message": "Dödsannonser"
+  },
+  "Genealogies": {
+    "message": "Genealogier"
+  },
+  "MessageBoard": {
+    "message": "Anslagstavla"
+  },
+  "Geni_Search": {
+    "message": "Sök i Geni"
+  },
+  "Collections": {
+    "message": "Samlingar"
+  },
+  "Records": {
+    "message": "Poster"
+  },
+  "Gravestones": {
+    "message": "Gravstenar"
+  },
+  "Publications": {
+    "message": "Publikationer"
+  },
+  "Name_Search": {
+    "message": "Namnsökning"
+  },
+  "All_Collections": {
+    "message": "Alla samlingar"
+  },
+  "Holocaust": {
+    "message": "Förintelsen"
+  }
 }

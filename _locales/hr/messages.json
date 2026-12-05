@@ -1,761 +1,1282 @@
 {
-    "appName": {
-        "message": "SmartCopy"
-    },
-    "appShortName": {
-        "message": "SmartCopy"
-    },
-    "appDesc": {
-        "message": "Alat za kopiranje genealoških podataka u Geni."
-    },
-    "switchOn": {
-        "message": "UKLJ."
-    },
-    "switchOff": {
-        "message": "ISKLJ."
-    },
-    "consistencyCheck": {
-        "message": "Provjera dosljednosti"
-    },
-    "contains_incorrect_uppercase_lowercase_in_name": {
-        "message": "$person$ sadrži nepravilnu uporabu velikih/malih slova u $pronoun$ imenu ($lang$).",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            },
-            "lang": {
-                "content": "$3"
-            }
-        }
-    },
-    "contains_incorrect_uppercase_lowercase_in_name_default": {
-        "message": "$person$ sadrži nepravilnu uporabu velikih/malih slova u $pronoun$ imenu.",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            }
-        }
-    },
-    "contains_patronym_in_first_name": {
-        "message": "$person$ sadrži patronimik/matronimik u $pronoun$ imenu ($lang$).",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            },
-            "lang": {
-                "content": "$3"
-            }
-        }
-    },
-    "contains_patronym_in_first_name_default": {
-        "message": "$person$ sadrži patronimik/matronimik u $pronoun$ imenu.",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            }
-        }
-    },
-    "contains_non_patronym_in_middle_name": {
-        "message": "$person$ sadrži vrijednost koja nije patronimik/matronimik u $pronoun$ srednjem imenu ($lang$).",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            },
-            "lang": {
-                "content": "$3"
-            }
-        }
-    },
-    "contains_non_patronym_in_middle_name_default": {
-        "message": "$person$ sadrži vrijednost koja nije patronimik/matronimik u $pronoun$ srednjem imenu.",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "pronoun": {
-                "content": "$2"
-            }
-        }
-    },
-    "consistencyCheckLiving": {
-        "message": "živ"
-    },
-    "claimed": {
-        "message": "preuzet"
-    },
-    "fixCase": {
-        "message": "ispravi velika/mala slova"
-    },
-    "fixed": {
-        "message": "ispravljeno"
-    },
-    "fixName": {
-        "message": "ispravi ime"
-    },
-    "fixSpace": {
-        "message": "ispravi razmak"
-    },
-    "fixSuffix": {
-        "message": "ispravi sufiks"
-    },
-    "fixTitle": {
-        "message": "ispravi titulu"
-    },
-    "noPermission": {
-        "message": "nema dopuštenja za ispravak"
-    },
-    "makePublic": {
-        "message": "učini javnim"
-    },
-    "numFamilyMembersBornBeforeYearAreSetAsPrivate": {
-        "message": "$count$ članova obitelji rođenih prije otprilike $year$. postavljeno je kao privatno.",
-        "placeholders": {
-            "count": {
-                "content": "$1"
-            },
-            "year": {
-                "content": "$2"
-            }
-        }
-    },
-    "personWasBornBeforeYearAndIsSetAsPrivate": {
-        "message": "$person$ je rođen/a prije otprilike $year$. i postavljen/a je kao privatan/privatna.",
-        "placeholders": {
-            "person": {
-                "content": "$1"
-            },
-            "year": {
-                "content": "$2"
-            }
-        }
-    },
-    "Research_this_Person": {
-        "message": "Istraži ovu osobu"
-    },
-    "All_Collections": {
-        "message": "Sve zbirke"
-    },
-    "Collections": {
-        "message": "Zbirke"
-    },
-    "Publications": {
-        "message": "Publikacije"
-    },
-    "Holocaust": {
-        "message": "Holokaust"
-    },
-    "Name_Search": {
-        "message": "Pretraživanje imena"
-    },
-    "Gravestones": {
-        "message": "Nadgrobni spomenici"
-    },
-    "Genealogies": {
-        "message": "Genealogije"
-    },
-    "Genealogy": {
-        "message": "Genealogija"
-    },
-    "Geni_Search": {
-        "message": "Pretraži Geni"
-    },
-    "Google_Search": {
-        "message": "Pretraži Google"
-    },
-    "Records": {
-        "message": "Zapisi"
-    },
-    "Messageboard": {
-        "message": "Oglasna ploča"
-    },
-    "Newspapers": {
-        "message": "Novine"
-    },
-    "Books": {
-        "message": "Knjige"
-    },
-    "Obituaries": {
-        "message": "Osmrtnice"
-    },
-    "Other_Resources": {
-        "message": "Ostali izvori"
-    },
-    "Unable_to_create_research_links_on_this_profile": {
-        "message": "Nije moguće izraditi poveznice za istraživanje na ovom profilu."
-    },
-    "Loading___": {
-        "message": "Učitavanje..."
-    },
-    "HistoryLink_unreachable_message": {
-        "message": "Nije moguće pristupiti usluzi prijave HistoryLink. Provjerite internetsku vezu i pokušajte ponovno."
-    },
-    "HistoryLink": {
-        "message": "HistoryLink alati"
-    },
-    "Ancestor_Graph": {
-        "message": "Graf predaka"
-    },
-    "Descendant_Graph": {
-        "message": "Graf potomaka"
-    },
-    "History_Search": {
-        "message": "Povijesno pretraživanje"
-    },
-    "Forest_Density_Calculator": {
-        "message": "Kalkulator gustoće"
-    },
-    "Path_To_User": {
-        "message": "Put do korisnika"
-    },
-    "Configuration": {
-        "message": "Postavke"
-    },
-    "Copy_Preferences": {
-        "message": "Postavke kopiranja"
-    },
-    "Consistency_Checks": {
-        "message": "Provjere dosljednosti"
-    },
-    "Geni_Customization": {
-        "message": "Prilagodba Genija"
-    },
-    "Note_Dates_that_contain_Between_Before_and_After___": {
-        "message": "Napomena: datumi koji sadrže „Između“, „Prije“ i „Poslije“ ne uspoređuju se u provjerama dosljednosti. Datumi s oznakom „Oko“ smatraju se točnim datumima."
-    },
-    "Run_consistency_checks_when_viewing_Geni_profiles": {
-        "message": "Pokreni provjere dosljednosti pri pregledavanju Geni profila."
-    },
-    "Age_difference_between_partners_is_significant": {
-        "message": "Razlika u dobi između partnera je značajna"
-    },
-    "Maiden_name_same_as_husbands_last_name": {
-        "message": "Djevojačko prezime jednako je prezimenu muža"
-    },
-    "Husband_and_wife_death_dates_the_same": {
-        "message": "Datumi smrti muža i žene su jednaki"
-    },
-    "Husband_death_date_same_as_marriage_date": {
-        "message": "Datum smrti muža jednak je datumu vjenčanja"
-    },
-    "Wife_death_date_same_as_marriage_date": {
-        "message": "Datum smrti žene jednak je datumu vjenčanja"
-    },
-    "Born_after_marriage": {
-        "message": "Rođen/a nakon vjenčanja"
-    },
-    "Died_before_marriage": {
-        "message": "Umro/la prije vjenčanja"
-    },
-    "Implausible_marriage_age_too_young": {
-        "message": "Nevjerojatna dob pri vjenčanju: premlada"
-    },
-    "Siblings_ages_too_close_together": {
-        "message": "Dob braće/sestara previše je bliska"
-    },
-    "Born_before_parent_birth": {
-        "message": "Rođen/a prije rođenja roditelja"
-    },
-    "Born_after_parent_death": {
-        "message": "Rođen/a nakon smrti roditelja"
-    },
-    "Death_before_baptism_date": {
-        "message": "Smrt prije datuma krštenja"
-    },
-    "Death_after_burial_date": {
-        "message": "Smrt nakon datuma ukopa"
-    },
-    "Parent_too_young_for_childs_birth": {
-        "message": "Roditelj je bio premlad pri rođenju djeteta"
-    },
-    "Mother_too_old_for_childs_birth": {
-        "message": "Majka je bila prestara pri rođenju djeteta"
-    },
-    "Born_before_parent_marriage": {
-        "message": "Rođen/a prije vjenčanja roditelja"
-    },
-    "Excessive_Age": {
-        "message": "Previsoka dob"
-    },
-    "Born_after_death": {
-        "message": "Rođen/a nakon smrti"
-    },
-    "Name_contains_double_space": {
-        "message": "Ime sadrži dvostruki razmak"
-    },
-    "Name_contains_alias": {
-        "message": "Ime sadrži nadimak"
-    },
-    "Name_contains_improper_use_of_uppercase_lowercase": {
-        "message": "Ime sadrži nepravilnu uporabu velikih/malih slova"
-    },
-    "First_Name_ends_in_suffix_eg___": {
-        "message": "Ime završava sufiksom (npr. 'i','ii','iii','iv','jr','sr')"
-    },
-    "Salutation_or_relationship_in_title_eg___": {
-        "message": "Oslovljavanje ili rodbinski odnos u tituli (npr. 'Mr', 'Mrs')"
-    },
-    "Salutation_or_relationship_in_suffix_eg___": {
-        "message": "Oslovljavanje ili rodbinski odnos u sufiksu (npr. 'Mr', 'Mrs')"
-    },
-    "Relationship_cycle_in_immediate_family": {
-        "message": "Ciklus rodbinskih odnosa u užoj obitelji"
-    },
-    "Check_date_formatting_for_inconsistent_values": {
-        "message": "Provjeri format datuma zbog nedosljednih vrijednosti"
-    },
-    "Check_for_pending_data_conflict_resolution": {
-        "message": "Provjeri postoje li neriješeni sukobi podataka"
-    },
-    "Self_check_profile_for_inconsistent_dates_and_values": {
-        "message": "Automatski provjeri profil zbog nedosljednih datuma i vrijednosti."
-    },
-    "Check_name_fields_for_improper_values": {
-        "message": "Provjeri polja imena zbog neispravnih vrijednosti"
-    },
-    "Check_name_fields_for_living_profiles": {
-        "message": "Isključi profile živih osoba iz brzog ispravka"
-    },
-    "Check_profile_for_pending_data_conflicts": {
-        "message": "Provjeri profil zbog neriješenih sukoba podataka"
-    },
-    "Check_date_values_for_irregular_formatting": {
-        "message": "Provjeri vrijednosti datuma zbog nepravilnog formatiranja"
-    },
-    "Check_when_location_is_missing_a_country": {
-        "message": "Provjeri kada lokaciji nedostaje država"
-    },
-    "Maximum_year_to_be_private": {
-        "message": "Najkasnija godina za privatni profil:"
-    },
-    "Maximum_age": {
-        "message": "Najveća dob:"
-    },
-    "Check_the_dates_of_children_against_their_parents": {
-        "message": "Usporedi datume djece s datumima njihovih roditelja."
-    },
-    "Check_child_is_born_after_parent_marriage": {
-        "message": "Provjeri je li dijete rođeno nakon vjenčanja roditelja"
-    },
-    "Age_the_parent_is_too_young_to_have_a_child": {
-        "message": "Dob ispod koje se roditelj smatra premladim za dijete"
-    },
-    "Age_the_mother_is_too_old_to_have_a_child": {
-        "message": "Dob iznad koje se majka smatra prestarom za dijete"
-    },
-    "Check_the_values_of_partner_spouses_against_each_other": {
-        "message": "Usporedi vrijednosti partnera/supružnika međusobno."
-    },
-    "Identify_possible_maiden_name_copy_issues": {
-        "message": "Prepoznaj moguće probleme pri kopiranju djevojačkog prezimena"
-    },
-    "Age_the_spouse_is_too_young_to_be_married": {
-        "message": "Dob ispod koje se supružnik smatra premladim za brak"
-    },
-    "Maximum_age_difference_between_spouses": {
-        "message": "Najveća razlika u dobi između supružnika"
-    },
-    "Check_siblings_birth_are_over_": {
-        "message": "Provjeri jesu li rođenja braće/sestara međusobno udaljena više od "
-    },
-    "_months_apart_excl_twins": {
-        "message": " mjeseci (osim blizanaca)."
-    },
-    "Future_options_to_add_features_to_Geni": {
-        "message": "Buduće mogućnosti za dodavanje značajki u Geni."
-    },
-    "This_profile_is_not_in_the_World_Family_Tree": {
-        "message": "Ovaj profil nije u Svjetskom obiteljskom stablu."
-    },
-    "Add_to_History": {
-        "message": "Dodaj u povijest"
-    },
-    "Show_History": {
-        "message": "Prikaži povijest"
-    },
-    "Hide_History": {
-        "message": "Sakrij povijest"
-    },
-    "Clear_History": {
-        "message": "Izbriši povijest"
-    },
-    "Notice___Please_Read": {
-        "message": "Obavijest – molimo pročitajte"
-    },
-    "SmartCopy_will_no_longer_do_geo_location_lookups___": {
-        "message": "SmartCopy više neće automatski obavljati pretraživanja geolokacije zbog troška Googleove usluge. Iako je to loša vijest, Geni je nedavno omogućio pretraživanje geolokacije <i>nakon</i> slanja. Kada se lokacija pošalje putem polja mjesta, Geni će izvršiti upit i popuniti polja lokacije na web-mjestu. Kao alternativu, u postavkama možete navesti vlastiti Google API ključ. I dalje možete ručno popuniti podatke o lokaciji u SmartCopyju klikom na ikonu globusa $globe_icon$, a ako želite onemogućiti Genijevo pretraživanje geolokacije, to možete učiniti u postavkama SmartCopyja.",
-        "placeholders": {
-            "globe_icon": {
-                "content": "$1"
-            }
-        }
-    },
-    "Close": {
-        "message": "Zatvori"
-    },
-    "Display_Add_Biography_button_in_About": {
-        "message": "Prikaži gumb Dodaj biografiju u odjeljku O profilu"
-    },
-    "Add_Biography": {
-        "message": "Dodaj biografiju"
-    },
-    "Export_Profiles_button_on_Project_Actions": {
-        "message": "Prikaži gumb Izvezi profile u Radnjama projekta"
-    },
-    "Export_Profiles": {
-        "message": "Izvezi profile"
-    },
-    "SmartCopy_does_not_currently_support_parsing": {
-        "message": "SmartCopy trenutačno ne podržava raščlanjivanje ove stranice / web-mjesta / zbirke."
-    },
-    "SmartCopy_is_having_difficulty_reading_the_page": {
-        "message": "SmartCopy ima poteškoća s čitanjem stranice. Pokušajte osvježiti stranicu."
-    },
-    "This_website_is_not_yet_supported_by_SmartCopy": {
-        "message": "SmartCopy još ne podržava ovo web-mjesto."
-    },
-    "Selection": {
-        "message": "Odabir"
-    },
-    "Simplify_form_by_hiding_unused_fields": {
-        "message": "Pojednostavi obrazac skrivanjem neiskorištenih polja"
-    },
-    "Enable_photo_checkbox_auto_selection": {
-        "message": "Omogući automatski odabir potvrdnog okvira fotografije"
-    },
-    "Reminder_user_responsible": {
-        "message": "Podsjetnik: korisnik je odgovoran za<br>dobivanje svih potrebnih dopuštenja od<br>fotografa pri kopiranju slika."
-    },
-    "Exclude_private_profile_auto_select": {
-        "message": "Isključi profile <private> iz automatskog odabira"
-    },
-    "Est_burial_date_from_death_if_location": {
-        "message": "Procijeni datum ukopa prema datumu smrti ako postoji lokacija"
-    },
-    "This_change_will_take_effect_at_next_use": {
-        "message": "Ova će promjena stupiti na snagu pri sljedećem korištenju."
-    },
-    "Location": {
-        "message": "Lokacija"
-    },
-    "Enable_Geolocation": {
-        "message": "Omogući geolokaciju"
-    },
-    "API_Key": {
-        "message": "API ključ"
-    },
-    "Location_fields_auto_select_one_select_all": {
-        "message": "U poljima lokacije odabir jednoga odabire sve"
-    },
-    "Naming": {
-        "message": "Imena"
-    },
-    "Auto_populate_empty_birth_name_fields": {
-        "message": "Automatski popuni prazna polja imena pri rođenju"
-    },
-    "Auto_fill_married_last_name": {
-        "message": "Automatski popuni prezime nakon vjenčanja"
-    },
-    "Parse_for_middle_names_automatically": {
-        "message": "Automatski prepoznaj srednja imena"
-    },
-    "Auto_adjust_the_names_for_mixed_case": {
-        "message": "Automatski prilagodi velika/mala slova u imenima"
-    },
-    "Force_compound_lastname_to_lowercase": {
-        "message": "Prisili složena prezimena na mala slova"
-    },
-    "Default_children_to_likely_Geni_parent": {
-        "message": "Prema zadanim postavkama poveži djecu s najvjerojatnijim Geni roditeljem"
-    },
-    "Default_deceased_profiles_to_public": {
-        "message": "Prema zadanim postavkama profile preminulih postavi kao javne"
-    },
-    "Add_reference_to_Geni_s_About_section": {
-        "message": "Dodaj izvor u Genijev odjeljak O profilu"
-    },
-    "Display_the_Geni_side_data_by_default": {
-        "message": "Prema zadanim postavkama prikaži podatke sa strane Genija"
-    },
-    "Please_select_one_of_the_Matches": {
-        "message": "Odaberite jedno od podudaranja na ovoj stranici rezultata."
-    },
-    "_year_age_difference_between_": {
-        "message": " godina razlike u dobi između "
-    },
-    "Birth_Surname_of_": {
-        "message": "Prezime pri rođenju osobe "
-    },
-    "_is_the_same_as_the_last_name_of_": {
-        "message": " jednako je prezimenu osobe "
-    },
-    "Death_date_of_": {
-        "message": "Datum smrti osobe "
-    },
-    "_is_the_same_as_the_death_date_of_": {
-        "message": " jednak je datumu smrti osobe "
-    },
-    "_is_the_same_as_": {
-        "message": " jednako je "
-    },
-    "_marriage_date": {
-        "message": " datum vjenčanja"
-    },
-    "_born_after_": {
-        "message": " rođen/a nakon "
-    },
-    "_died_before_": {
-        "message": " umro/la prije "
-    },
-    "_years_old_for_": {
-        "message": " godina pri "
-    },
-    "_marriage": {
-        "message": " vjenčanje"
-    },
-    "Birth_date_of_": {
-        "message": "Datum rođenja osobe "
-    },
-    "_and_": {
-        "message": " i "
-    },
-    "_are_within_": {
-        "message": " razlikuju se manje od "
-    },
-    "_months": {
-        "message": " mjeseci"
-    },
-    "_born_before_the_birth_of_": {
-        "message": " rođen/a prije rođenja osobe "
-    },
-    "death": {
-        "message": "smrt"
-    },
-    "_born_after_the_death_of_": {
-        "message": " rođen/a nakon smrti osobe "
-    },
-    "_is_under_": {
-        "message": " ima manje od "
-    },
-    "_years_old_for_the_birth_of_": {
-        "message": " godina pri rođenju osobe "
-    },
-    "_is_over_": {
-        "message": " ima više od "
-    },
-    "_born_before_the_marriage_of_": {
-        "message": " rođen/a prije vjenčanja osobe "
-    },
-    "_parents_": {
-        "message": " roditelji "
-    },
-    "_has_pending_": {
-        "message": " ima neriješene "
-    },
-    "data_conflicts": {
-        "message": "sukobe podataka"
-    },
-    "The_age_of_": {
-        "message": "Dob osobe "
-    },
-    "_exceeds_": {
-        "message": " premašuje "
-    },
-    "_years": {
-        "message": " godina"
-    },
-    "_is_after_": {
-        "message": " je nakon "
-    },
-    "_death_date": {
-        "message": " datum smrti"
-    },
-    "Baptism_date_of_": {
-        "message": "Datum krštenja osobe "
-    },
-    "_is_before_": {
-        "message": " je prije "
-    },
-    "_birth_date": {
-        "message": " datum rođenja"
-    },
-    "_burial_date": {
-        "message": " datum ukopa"
-    },
-    "_contains_a_double_space_in_": {
-        "message": " sadrži dvostruki razmak u "
-    },
-    "first_name": {
-        "message": "ime"
-    },
-    "_contains_a_double_or_trailing_space_in_": {
-        "message": " sadrži dvostruki ili završni razmak u "
-    },
-    "_names": {
-        "message": " imena"
-    },
-    "_contains_an_alias_in_": {
-        "message": " sadrži nadimak u "
-    },
-    "_appears_to_contain_a_suffix_in_": {
-        "message": " čini se da sadrži sufiks u "
-    },
-    "Move_Suffix": {
-        "message": "Premjesti sufiks"
-    },
-    "_contains_improper_use_of_salutation_in_": {
-        "message": " sadrži nepravilnu uporabu oslovljavanja u "
-    },
-    "_title": {
-        "message": " titula"
-    },
-    "Remove_salutation": {
-        "message": "Ukloni oslovljavanje"
-    },
-    "_contains_improper_use_of_relationship_in_": {
-        "message": " sadrži nepravilnu uporabu rodbinskog odnosa u "
-    },
-    "_suffix": {
-        "message": " sufiks"
-    },
-    "Remove_relationship": {
-        "message": "Ukloni rodbinski odnos"
-    },
-    "_contains_improper_use_of_a_numbering_scheme_in_": {
-        "message": " sadrži nepravilnu uporabu numeriranja u "
-    },
-    "Remove_numeric": {
-        "message": "Ukloni broj"
-    },
-    "_is_in_a_relationship_cycle_within_the_immediate_family": {
-        "message": " nalazi se u ciklusu rodbinskih odnosa unutar uže obitelji"
-    },
-    "_contains_an_invalid_": {
-        "message": " sadrži nevažeći "
-    },
-    "_date_month_greater_than_12": {
-        "message": " datum, mjesec je veći od 12."
-    },
-    "_date_day_greater_than_31": {
-        "message": " datum, dan je veći od 31."
-    },
-    "_date": {
-        "message": " datum"
-    },
-    "_contains_an_incomplete_": {
-        "message": " sadrži nepotpuni "
-    },
-    "_date_missing_month": {
-        "message": " datum, nedostaje mjesec."
-    },
-    "_date_missing_year": {
-        "message": " datum, nedostaje godina."
-    },
-    "_contains_a_": {
-        "message": " sadrži "
-    },
-    "_location_without_a_country": {
-        "message": " lokaciju bez države"
-    },
-    "his": {
-        "message": "njegovo"
-    },
-    "her": {
-        "message": "njezino"
-    },
-    "their": {
-        "message": "njihovo"
-    },
-    "mother": {
-        "message": "majka"
-    },
-    "father": {
-        "message": "otac"
-    },
-    "parent": {
-        "message": "roditelj"
-    },
-    "brother": {
-        "message": "brat"
-    },
-    "sibling": {
-        "message": "brat/sestra"
-    },
-    "wife": {
-        "message": "supruga"
-    },
-    "husband": {
-        "message": "suprug"
-    },
-    "partner": {
-        "message": "partner"
-    },
-    "Enable_Google_Geocoding": {
-        "message": "Omogući Google Geocoding"
-    },
-    "Parse_locations_with_FamilySearch_Places": {
-        "message": "Obradi lokacije pomoću FamilySearch Places (eksperimentalno)"
-    },
-    "Use_current_location_name_for_burial": {
-        "message": "Koristi trenutni naziv mjesta za pokop (umjesto povijesnog)"
-    },
-    "Move_cemetery_info_from_death_to_burial_location": {
-        "message": "Premjesti groblje s mjesta smrti na mjesto pokopa"
-    },
-    "Family_Data": {
-        "message": "Obiteljski podaci"
-    },
-    "Deep_Research_for_full_details_takes_longer": {
-        "message": "Dubinsko istraživanje za potpune detalje (traje dulje)"
-    },
-    "Skip_Deep_Research_for_this_run": {
-        "message": "Preskoči dubinsko istraživanje"
-    },
-    "Deep_Research_skipped_for_this_run": {
-        "message": "Preskačem preostala pretraživanja..."
-    },
-    "Estimate_birth_years": {
-        "message": "Procijeni godine rođenja/vjenčanja/smrti/pokopa"
-    },
-    "Average_generational_gap_years": {
-        "message": "Prosječni generacijski razmak (godine):"
-    },
-    "Average_spousal_age_gap_years": {
-        "message": "Prosječna razlika u dobi supružnika (godine):"
-    },
-    "Show_birth_death_years_in_dropdowns": {
-        "message": "Prikaži godine rođenja/smrti u padajućim izbornicima"
-    },
-    "Male": {
-        "message": "Muško"
-    },
-    "Female": {
-        "message": "Žensko"
-    },
-    "Unknown": {
-        "message": "Nepoznato"
-    },
-    "Living": {
-        "message": "Živ"
-    },
-    "Deceased": {
-        "message": "Preminuo"
-    },
-    "Fix_All_Case_Issues": {
-        "message": "Popravi sve"
+  "File0": {
+    "message": "====================manifest.json & background.js===HR=v4.18.1===================================="
+  },
+  "appName": {
+    "message": "SmartCopy"
+  },
+  "appShortName": {
+    "message": "SmartCopy"
+  },
+  "appDesc": {
+    "message": "Alat za kopiranje genealoških podataka u Geni."
+  },
+  "SC_Experimental": {
+    "message": "SmartCopy - eksperimentalna podrška za web-mjesta, provjerite rezultate"
+  },
+  "SC_Supported": {
+    "message": "SmartCopy - podržano web-mjesto"
+  },
+  "File1": {
+    "message": "====================buildform.js========================================"
+  },
+  "Determining_Locations": {
+    "message": "Određivanje lokacija"
+  },
+  "Title": {
+    "message": "Titula"
+  },
+  "FFirst_Name": {
+    "message": "Ime"
+  },
+  "Middle_Name": {
+    "message": "Srednje ime"
+  },
+  "Last_Name": {
+    "message": "Prezime"
+  },
+  "Birth_Name": {
+    "message": "Ime pri rođenju"
+  },
+  "suffix": {
+    "message": "Sufiks"
+  },
+  "Display_Name": {
+    "message": "Prikazano ime"
+  },
+  "Also_Known_As": {
+    "message": "Također poznat/a kao"
+  },
+  "Gender": {
+    "message": "Spol"
+  },
+  "Male": {
+    "message": "Muško"
+  },
+  "Female": {
+    "message": "Žensko"
+  },
+  "Unknown": {
+    "message": "Nepoznato"
+  },
+  "Deceased": {
+    "message": "Preminuo"
+  },
+  "Living": {
+    "message": "Živ"
+  },
+  "Vital": {
+    "message": "Vitalno"
+  },
+  "LLiving": {
+    "message": "Živ"
+  },
+  "Privacy": {
+    "message": "Privatnost"
+  },
+  "City": {
+    "message": "Grad"
+  },
+  "County": {
+    "message": "Okrug"
+  },
+  "State": {
+    "message": "Država/Regija"
+  },
+  "Country": {
+    "message": "Zemlja"
+  },
+  "Latitude": {
+    "message": "Geografska širina:"
+  },
+  "Longitude": {
+    "message": "Geografska dužina:"
+  },
+  "Birth": {
+    "message": "Rođenje"
+  },
+  "Death": {
+    "message": "Smrt"
+  },
+  "Alias": {
+    "message": "Nadimak"
+  },
+  "names": {
+    "message": "imena"
+  },
+  "living_status": {
+    "message": "status života"
+  },
+  "Birth_Date": {
+    "message": "Datum rođenja:"
+  },
+  "Baptism_Date": {
+    "message": "Datum krštenja:"
+  },
+  "Death_Date": {
+    "message": "Datum smrti:"
+  },
+  "Burial_Date": {
+    "message": "Datum ukopa:"
+  },
+  "Marriage_Date": {
+    "message": "Datum vjenčanja:"
+  },
+  "Divorce_Date": {
+    "message": "Datum razvoda:"
+  },
+  "Birth_Location": {
+    "message": "Mjesto rođenja:"
+  },
+  "Baptism_Location": {
+    "message": "Mjesto krštenja:"
+  },
+  "Death_Location": {
+    "message": "Mjesto smrti:"
+  },
+  "Burial_Location": {
+    "message": "Mjesto ukopa:"
+  },
+  "Marriage_Location": {
+    "message": "Mjesto vjenčanja:"
+  },
+  "Divorce_Location": {
+    "message": "Mjesto razvoda:"
+  },
+  "Death_Cause": {
+    "message": "Uzrok smrti:"
+  },
+  "Hiding_Unused_Fields": {
+    "message": " ▾ Sakrij neiskorištena polja"
+  },
+  "Showing_All_Fields": {
+    "message": " ▸ Prikaži sva polja"
+  },
+  "About": {
+    "message": "O profilu"
+  },
+  "Location_lookup_may_be_incorrect": {
+    "message": "Pretraživanje lokacije može biti netočno."
+  },
+  "Location_lookup_failed": {
+    "message": "Pretraživanje lokacije nije uspjelo."
+  },
+  "Toggle_Geolocation": {
+    "message": "Uključi/isključi geolokaciju"
+  },
+  "Edit_Location": {
+    "message": "Uredi lokaciju"
+  },
+  "Copy_Coordinates": {
+    "message": "Kopiraj koordinate"
+  },
+  "Disabled": {
+    "message": "Onemogućeno"
+  },
+  "Profile_Update_Disabled": {
+    "message": "Ažuriranje profila onemogućeno: prije 1600. ili prije 1000. (Kustos)"
+  },
+  "Pre_1600": {
+    "message": "prije 1600. - onemogućeno"
+  },
+  "Half_sibling": {
+    "message": "polubrat/polusestra"
+  },
+  "Ambiguous_Date": {
+    "message": "Dvosmislen datum"
+  },
+  "Action": {
+    "message": "Radnja:"
+  },
+  "This_profile_is_locked": {
+    "message": "Ovaj je profil zaključan - nemate dopuštenje za uređivanje pa su sva polja onemogućena"
+  },
+  "Place": {
+    "message": "Mjesto"
+  },
+  "Update_location_resubmit_to_FamilySearch": {
+    "message": "Ažurirajte lokaciju i/ili godinu, zatim ponovno pošaljite na FamilySearch pretraživanje povijesnih mjesta."
+  },
+  "Update_location_resubmit_to_Google": {
+    "message": "Ažurirajte lokaciju i ponovno je pošaljite Googleu za geolokaciju."
+  },
+  "PParent": {
+    "message": "Roditelj"
+  },
+  "SSibling": {
+    "message": "Brat/Sestra"
+  },
+  "Spouse": {
+    "message": "Supružnik"
+  },
+  "Child": {
+    "message": "Dijete"
+  },
+  "FFather": {
+    "message": "Otac"
+  },
+  "BBrother": {
+    "message": "Brat"
+  },
+  "HHusband": {
+    "message": "Suprug"
+  },
+  "Son": {
+    "message": "Sin"
+  },
+  "MMother": {
+    "message": "Majka"
+  },
+  "Sister": {
+    "message": "Sestra"
+  },
+  "WWife": {
+    "message": "Supruga"
+  },
+  "Daughter": {
+    "message": "Kći"
+  },
+  "Update": {
+    "message": "Ažuriraj"
+  },
+  "Add": {
+    "message": "Dodaj"
+  },
+  "Add_Profile": {
+    "message": "Dodaj profil"
+  },
+  "Public": {
+    "message": "Javno"
+  },
+  "Private": {
+    "message": "Privatno"
+  },
+  "File2": {
+    "message": "====================content.js========================================"
+  },
+  "Add_Biography": {
+    "message": "Dodaj biografiju"
+  },
+  "Actions": {
+    "message": "Radnje"
+  },
+  "Export_Profiles": {
+    "message": "Izvezi profile"
+  },
+  "numFamilyMembersBornBeforeYearAreSetAsPrivate": {
+    "message": "$count$ članova obitelji rođenih prije otprilike $year$. postavljeno je kao privatno.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      },
+      "year": {
+        "content": "$2"
+      }
     }
+  },
+  "makePublic": {
+    "message": "učini javnim"
+  },
+  "personWasBornBeforeYearAndIsSetAsPrivate": {
+    "message": "$person$ je rođen/a prije otprilike $year$. i postavljen/a je kao privatan/privatna.",
+    "placeholders": {
+      "person": {
+        "content": "$1"
+      },
+      "year": {
+        "content": "$2"
+      }
+    }
+  },
+  "More_than_": {
+    "message": "Više od "
+  },
+  "_year_age_difference_between_": {
+    "message": " godina razlike u dobi između "
+  },
+  "_and_": {
+    "message": " i "
+  },
+  "Birth_Surname_of_": {
+    "message": "Prezime pri rođenju osobe "
+  },
+  "_is_the_same_as_the_last_name_of_": {
+    "message": " jednako je prezimenu osobe "
+  },
+  "Death_date_of_": {
+    "message": "Datum smrti osobe "
+  },
+  "_is_the_same_as_the_death_date_of_": {
+    "message": " jednak je datumu smrti osobe "
+  },
+  "_is_the_same_as_": {
+    "message": " jednako je "
+  },
+  "_marriage_date": {
+    "message": " datum vjenčanja"
+  },
+  "_born_after_": {
+    "message": " rođen/a nakon "
+  },
+  "_died_before_": {
+    "message": " umro/la prije "
+  },
+  "_is_under_": {
+    "message": " ima manje od "
+  },
+  "_years_old_for_": {
+    "message": " godina pri "
+  },
+  "_marriage": {
+    "message": " vjenčanje"
+  },
+  "Birth_date_of_": {
+    "message": "Datum rođenja osobe "
+  },
+  "_are_within_": {
+    "message": " razlikuju se manje od "
+  },
+  "_months": {
+    "message": " mjeseci"
+  },
+  "_born_before_the_birth_of_": {
+    "message": " rođen/a prije rođenja osobe "
+  },
+  "_born_after_the_death_of_": {
+    "message": " rođen/a nakon smrti osobe "
+  },
+  "_years_old_for_the_birth_of_": {
+    "message": " godina pri rođenju osobe "
+  },
+  "_is_over_": {
+    "message": " ima više od "
+  },
+  "_born_before_the_marriage_of_": {
+    "message": " rođen/a prije vjenčanja osobe "
+  },
+  "_parents_": {
+    "message": " roditelji "
+  },
+  "_has_pending_": {
+    "message": " ima neriješene "
+  },
+  "data_conflicts": {
+    "message": "sukobe podataka"
+  },
+  "The_age_of_": {
+    "message": "Dob osobe "
+  },
+  "_exceeds_": {
+    "message": " premašuje "
+  },
+  "_years": {
+    "message": " godina"
+  },
+  "_is_after_": {
+    "message": " je nakon "
+  },
+  "_death_date": {
+    "message": " datum smrti"
+  },
+  "Baptism_date_of_": {
+    "message": "Datum krštenja osobe "
+  },
+  "_is_before_": {
+    "message": " je prije "
+  },
+  "_birth_date": {
+    "message": " datum rođenja"
+  },
+  "_burial_date": {
+    "message": " datum ukopa"
+  },
+  "_contains_a_double_space_in_": {
+    "message": " sadrži dvostruki razmak u "
+  },
+  "fixSpace": {
+    "message": "ispravi razmak"
+  },
+  "noPermission": {
+    "message": "nema dopuštenja za ispravak"
+  },
+  "_contains_a_double_or_trailing_space_in_": {
+    "message": " sadrži dvostruki ili završni razmak u "
+  },
+  "_names": {
+    "message": " imena"
+  },
+  "_contains_an_alias_in_": {
+    "message": " sadrži nadimak u "
+  },
+  "first_name": {
+    "message": "ime"
+  },
+  "contains_incorrect_uppercase_lowercase_in_name_default": {
+    "message": "$person$ sadrži nepravilnu uporabu velikih/malih slova u $pronoun$ imenu.",
+    "placeholders": {
+      "person": {
+        "content": "$1"
+      },
+      "pronoun": {
+        "content": "$2"
+      }
+    }
+  },
+  "fixCase": {
+    "message": "ispravi velika/mala slova"
+  },
+  "_appears_to_contain_a_suffix_in_": {
+    "message": " čini se da sadrži sufiks u "
+  },
+  "_first_name": {
+    "message": " ime"
+  },
+  "fixSuffix": {
+    "message": "ispravi sufiks"
+  },
+  "contains_improper_use_of_salutation_in_": {
+    "message": "sadrži nepravilnu uporabu oslovljavanja u"
+  },
+  "_title": {
+    "message": " titula"
+  },
+  "fixTitle": {
+    "message": "ispravi titulu"
+  },
+  "_contains_improper_use_of_relationship_in_": {
+    "message": " sadrži nepravilnu uporabu rodbinskog odnosa u "
+  },
+  "_contains_improper_use_of_a_numbering_scheme_in_": {
+    "message": " sadrži nepravilnu uporabu numeriranja u "
+  },
+  "_birth_surname": {
+    "message": " prezime pri rođenju"
+  },
+  "fixName": {
+    "message": "ispravi ime"
+  },
+  "_contains_improper_use_of_salutation_in_": {
+    "message": " sadrži nepravilnu uporabu oslovljavanja u "
+  },
+  "_suffix": {
+    "message": " sufiks"
+  },
+  "claimed": {
+    "message": "preuzet"
+  },
+  "consistencyCheckLiving": {
+    "message": "živ"
+  },
+  "_is_in_a_relationship_cycle_within_the_immediate_family": {
+    "message": " nalazi se u ciklusu rodbinskih odnosa unutar uže obitelji"
+  },
+  "_contains_an_invalid_": {
+    "message": " sadrži nevažeći "
+  },
+  "_date_month_greater_than_12": {
+    "message": " datum, mjesec je veći od 12."
+  },
+  "_date_day_greater_than_31": {
+    "message": " datum, dan je veći od 31."
+  },
+  "_date": {
+    "message": " datum"
+  },
+  "_contains_an_incomplete_": {
+    "message": " sadrži nepotpuni "
+  },
+  "_date_missing_month": {
+    "message": " datum, nedostaje mjesec."
+  },
+  "_date_missing_year": {
+    "message": " datum, nedostaje godina."
+  },
+  "_contains_a_": {
+    "message": " sadrži "
+  },
+  "_location_without_a_country": {
+    "message": " lokaciju bez države"
+  },
+  "Fix_All_Case_Issues": {
+    "message": "Popravi sve"
+  },
+  "consistencyCheck": {
+    "message": "Provjera dosljednosti"
+  },
+  "fixed": {
+    "message": "ispravljeno"
+  },
+  "her": {
+    "message": "njezino"
+  },
+  "his": {
+    "message": "njegovo"
+  },
+  "their": {
+    "message": "njihovo"
+  },
+  "mother": {
+    "message": "majka"
+  },
+  "father": {
+    "message": "otac"
+  },
+  "parent": {
+    "message": "roditelj"
+  },
+  "sister": {
+    "message": "sestra"
+  },
+  "brother": {
+    "message": "brat"
+  },
+  "sibling": {
+    "message": "brat/sestra"
+  },
+  "partner": {
+    "message": "partner"
+  },
+  "wife": {
+    "message": "supruga"
+  },
+  "husband": {
+    "message": "suprug"
+  },
+  "File3": {
+    "message": "====================popup.html========================================"
+  },
+  "Discussion": {
+    "message": "Rasprava"
+  },
+  "Information": {
+    "message": "Informacije"
+  },
+  "Leaderboard": {
+    "message": "Ljestvica"
+  },
+  "HistoryLink": {
+    "message": "HistoryLink alati"
+  },
+  "Forest_Density_Calculator": {
+    "message": "Kalkulator gustoće"
+  },
+  "History_Search": {
+    "message": "Povijesno pretraživanje"
+  },
+  "Ancestor_Graph": {
+    "message": "Graf predaka"
+  },
+  "Descendant_Graph": {
+    "message": "Graf potomaka"
+  },
+  "Path_To_User": {
+    "message": "Put do korisnika"
+  },
+  "Configuration": {
+    "message": "Postavke"
+  },
+  "Copy_Preferences": {
+    "message": "Postavke kopiranja"
+  },
+  "Consistency_Checks": {
+    "message": "Provjere dosljednosti"
+  },
+  "Geni_Customization": {
+    "message": "Prilagodba Genija"
+  },
+  "Selection": {
+    "message": "Odabir"
+  },
+  "Simplify_form_by_hiding_unused_fields": {
+    "message": "Pojednostavi obrazac skrivanjem neiskorištenih polja"
+  },
+  "Enable_photo_checkbox_auto_selection": {
+    "message": "Omogući automatski odabir potvrdnog okvira fotografije"
+  },
+  "Reminder_user_responsible": {
+    "message": "Podsjetnik: korisnik je odgovoran za<br>dobivanje svih potrebnih dopuštenja od<br>fotografa pri kopiranju slika."
+  },
+  "Exclude_private_profile_auto_select": {
+    "message": "Isključi profile <private> iz automatskog odabira"
+  },
+  "Est_burial_date_from_death_if_location": {
+    "message": "Procijeni datum ukopa prema datumu smrti ako postoji lokacija"
+  },
+  "This_change_will_take_effect_at_next_use": {
+    "message": "Ova će promjena stupiti na snagu pri sljedećem korištenju."
+  },
+  "Location": {
+    "message": "Lokacija"
+  },
+  "Enable_Google_Geocoding": {
+    "message": "Omogući Google Geocoding"
+  },
+  "API_key": {
+    "message": "API ključ"
+  },
+  "Save": {
+    "message": "Spremi"
+  },
+  "Location_edit_Title": {
+    "message": "Isključeno (zadano): uređivanje lokacije unaprijed odabire samo polja koja su se stvarno razriješila u vrijednost, štiteći bogatije postojeće Geni podatke. Uključeno: unaprijed odabire svako polje, čak i ona koja su se razriješila praznima, tako da ispravak uvijek briše i zastarjelu prethodnu vrijednost."
+  },
+  "Location_edit_pre_selects_all_fields": {
+    "message": "Uređivanje lokacije unaprijed odabire sva polja"
+  },
+  "Parse_locations_Title": {
+    "message": "Eksperimentalno: koristi neautentificirani beta endpoint FamilySearcha bez jamstva podrške - može se promijeniti ili prestati raditi bez prethodne najave."
+  },
+  "Parse_locations_with_FamilySearch_Places": {
+    "message": "Obradi lokacije pomoću FamilySearch Places (eksperimentalno)"
+  },
+  "Burial_locations_Title": {
+    "message": "Mjesta ukopa obično se bilježe pod današnjim nazivom mjesta, a ne povijesnim nazivom u vrijeme smrti - korisno ako biste stvarno posjetili grob. Utječe samo na FamilySearch pretraživanje mjesta ukopa; izvorni datum ukopa i procijenjeni datum ukopa nisu zahvaćeni."
+  },
+  "Use_current_location_name_for_burial": {
+    "message": "Koristi trenutni naziv mjesta za pokop (umjesto povijesnog)"
+  },
+  "Move_cemetery_Title": {
+    "message": "Neki zapisi navode groblje kao dio mjesta smrti umjesto kao zasebno mjesto ukopa. Kada je uključeno, naziv groblja pronađen na početku mjesta smrti automatski se premješta na mjesto ukopa."
+  },
+  "Move_cemetery_info_from_death_to_burial_location": {
+    "message": "Premjesti groblje s mjesta smrti na mjesto pokopa"
+  },
+  "Naming": {
+    "message": "Imena"
+  },
+  "Auto_populate_empty_birth_name_fields": {
+    "message": "Automatski popuni prazna polja imena pri rođenju"
+  },
+  "Auto_fill_married_last_name": {
+    "message": "Automatski popuni prezime nakon vjenčanja"
+  },
+  "Parse_for_middle_names_automatically": {
+    "message": "Automatski prepoznaj srednja imena"
+  },
+  "Auto_adjust_the_names_for_mixed_case": {
+    "message": "Automatski prilagodi velika/mala slova u imenima"
+  },
+  "Force_compound_lastname_to_lowercase": {
+    "message": "Prisili složena prezimena na mala slova"
+  },
+  "Default_children_to_likely_Geni_parent": {
+    "message": "Prema zadanim postavkama poveži djecu s najvjerojatnijim Geni roditeljem"
+  },
+  "Default_deceased_profiles_to_public": {
+    "message": "Prema zadanim postavkama profile preminulih postavi kao javne"
+  },
+  "Add_reference_to_Geni_s_About_section": {
+    "message": "Dodaj izvor u Genijev odjeljak O profilu"
+  },
+  "Display_the_Geni_side_data_by_default": {
+    "message": "Prema zadanim postavkama prikaži podatke sa strane Genija"
+  },
+  "Family_Data": {
+    "message": "Obiteljski podaci"
+  },
+  "Deep_Research_for_full_details_takes_longer": {
+    "message": "Dubinsko istraživanje za potpune detalje (traje dulje)"
+  },
+  "Estimate_birth_years": {
+    "message": "Procijeni godine rođenja/vjenčanja/smrti/pokopa"
+  },
+  "Average_generational_gap_years": {
+    "message": "Prosječni generacijski razmak (godine):"
+  },
+  "Average_spousal_age_gap_years": {
+    "message": "Prosječna razlika u dobi supružnika (godine):"
+  },
+  "Show_birth_death_years_in_dropdowns": {
+    "message": "Prikaži godine rođenja/smrti u padajućim izbornicima"
+  },
+  "Note_Dates_that_contain_Between_Before_and_After___": {
+    "message": "Napomena: datumi koji sadrže „Između“, „Prije“ i „Poslije“ ne uspoređuju se u provjerama dosljednosti. Datumi s oznakom „Oko“ smatraju se točnim datumima."
+  },
+  "Run_consistency_checks_when_viewing_Geni_profiles": {
+    "message": "Pokreni provjere dosljednosti pri pregledavanju Geni profila."
+  },
+  "Consistency_Check_Information": {
+    "message": "Informacije o provjeri dosljednosti"
+  },
+  "Age_difference_between_partners_is_significant": {
+    "message": "Razlika u dobi između partnera je značajna"
+  },
+  "Maiden_name_same_as_husbands_last_name": {
+    "message": "Djevojačko prezime jednako je prezimenu muža"
+  },
+  "Husband_and_wife_death_dates_the_same": {
+    "message": "Datumi smrti muža i žene su jednaki"
+  },
+  "Husband_death_date_same_as_marriage_date": {
+    "message": "Datum smrti muža jednak je datumu vjenčanja"
+  },
+  "Wife_death_date_same_as_marriage_date": {
+    "message": "Datum smrti žene jednak je datumu vjenčanja"
+  },
+  "Born_after_marriage": {
+    "message": "Rođen/a nakon vjenčanja"
+  },
+  "Died_before_marriage": {
+    "message": "Umro/la prije vjenčanja"
+  },
+  "Implausible_marriage_age_too_young": {
+    "message": "Nevjerojatna dob pri vjenčanju: premlada"
+  },
+  "Siblings_ages_too_close_together": {
+    "message": "Dob braće/sestara previše je bliska"
+  },
+  "Born_before_parent_birth": {
+    "message": "Rođen/a prije rođenja roditelja"
+  },
+  "Born_after_parent_death": {
+    "message": "Rođen/a nakon smrti roditelja"
+  },
+  "Death_before_baptism_date": {
+    "message": "Smrt prije datuma krštenja"
+  },
+  "Death_after_burial_date": {
+    "message": "Smrt nakon datuma ukopa"
+  },
+  "Parent_too_young_for_childs_birth": {
+    "message": "Roditelj je bio premlad pri rođenju djeteta"
+  },
+  "Mother_too_old_for_childs_birth": {
+    "message": "Majka je bila prestara pri rođenju djeteta"
+  },
+  "Born_before_parent_marriage": {
+    "message": "Rođen/a prije vjenčanja roditelja"
+  },
+  "Excessive_Age": {
+    "message": "Previsoka dob"
+  },
+  "Born_after_death": {
+    "message": "Rođen/a nakon smrti"
+  },
+  "Name_contains_double_space": {
+    "message": "Ime sadrži dvostruki razmak"
+  },
+  "Name_contains_alias": {
+    "message": "Ime sadrži nadimak"
+  },
+  "Name_contains_improper_use_of_uppercase_lowercase": {
+    "message": "Ime sadrži nepravilnu uporabu velikih/malih slova"
+  },
+  "First_Name_ends_in_suffix_eg___": {
+    "message": "Ime završava sufiksom (npr. 'i','ii','iii','iv','jr','sr')"
+  },
+  "Salutation_or_relationship_in_title_eg___": {
+    "message": "Oslovljavanje ili rodbinski odnos u tituli (npr. 'Mr', 'Mrs')"
+  },
+  "Salutation_or_relationship_in_suffix_eg___": {
+    "message": "Oslovljavanje ili rodbinski odnos u sufiksu (npr. 'Mr', 'Mrs')"
+  },
+  "Relationship_cycle_in_immediate_family": {
+    "message": "Ciklus rodbinskih odnosa u užoj obitelji"
+  },
+  "Check_date_formatting_for_inconsistent_values": {
+    "message": "Provjeri format datuma zbog nedosljednih vrijednosti"
+  },
+  "Check_for_pending_data_conflict_resolution": {
+    "message": "Provjeri postoje li neriješeni sukobi podataka"
+  },
+  "Self_check_profile_for_inconsistent_dates_and_values": {
+    "message": "Automatski provjeri profil zbog nedosljednih datuma i vrijednosti."
+  },
+  "Check_name_fields_for_improper_values": {
+    "message": "Provjeri polja imena zbog neispravnih vrijednosti"
+  },
+  "Check_name_fields_for_living_profiles": {
+    "message": "Isključi profile živih osoba iz brzog ispravka"
+  },
+  "Check_profile_for_pending_data_conflicts": {
+    "message": "Provjeri profil zbog neriješenih sukoba podataka"
+  },
+  "Check_date_values_for_irregular_formatting": {
+    "message": "Provjeri vrijednosti datuma zbog nepravilnog formatiranja"
+  },
+  "Check_when_location_is_missing_a_country": {
+    "message": "Provjeri kada lokaciji nedostaje država"
+  },
+  "Maximum_year_to_be_private": {
+    "message": "Najkasnija godina za privatni profil:"
+  },
+  "Maximum_age": {
+    "message": "Najveća dob:"
+  },
+  "Check_the_dates_of_children_against_their_parents": {
+    "message": "Usporedi datume djece s datumima njihovih roditelja."
+  },
+  "Check_child_is_born_after_parent_marriage": {
+    "message": "Provjeri je li dijete rođeno nakon vjenčanja roditelja"
+  },
+  "Age_the_parent_is_too_young_to_have_a_child": {
+    "message": "Dob ispod koje se roditelj smatra premladim za dijete"
+  },
+  "Age_the_mother_is_too_old_to_have_a_child": {
+    "message": "Dob iznad koje se majka smatra prestarom za dijete"
+  },
+  "Check_the_values_of_partner_spouses_against_each_other": {
+    "message": "Usporedi vrijednosti partnera/supružnika međusobno."
+  },
+  "Identify_possible_maiden_name_copy_issues": {
+    "message": "Prepoznaj moguće probleme pri kopiranju djevojačkog prezimena"
+  },
+  "Age_the_spouse_is_too_young_to_be_married": {
+    "message": "Dob ispod koje se supružnik smatra premladim za brak"
+  },
+  "Maximum_age_difference_between_spouses": {
+    "message": "Najveća razlika u dobi između supružnika"
+  },
+  "Check_siblings_birth_are_over_": {
+    "message": "Provjeri jesu li rođenja braće/sestara međusobno udaljena više od "
+  },
+  "_months_apart_excl_twins": {
+    "message": " mjeseci (osim blizanaca)."
+  },
+  "Display_Add_Biography_button_in_About": {
+    "message": "Prikaži gumb Dodaj biografiju u odjeljku O profilu"
+  },
+  "Requires_a_page_refresh_to_take_effect": {
+    "message": "Potrebno je osvježiti stranicu da bi promjena stupila na snagu"
+  },
+  "Export_Profiles_button_on_Project_Actions": {
+    "message": "Prikaži gumb Izvezi profile u Radnjama projekta"
+  },
+  "Developed_by": {
+    "message": "Razvio"
+  },
+  "Special_Thanks": {
+    "message": "Posebne zahvale:"
+  },
+  "Design": {
+    "message": "Dizajn"
+  },
+  "Testing": {
+    "message": "Testiranje"
+  },
+  "Documentation": {
+    "message": "Dokumentacija"
+  },
+  "Support": {
+    "message": "Podrška"
+  },
+  "Infrastructure": {
+    "message": "Infrastruktura"
+  },
+  "Geni_Curator": {
+    "message": "Geni kustos"
+  },
+  "Programming": {
+    "message": "Programiranje"
+  },
+  "Disclaimer": {
+    "message": "Odricanje od odgovornosti:"
+  },
+  "Disclaimer_text1": {
+    "message": "Ne smijete koristiti ovaj softver u nezakonite svrhe i posebno se slažete da nećete kopirati / objavljivati bilo kakav sadržaj na Geni koji krši autorska prava, koji je klevetnički, nepristojan, uvredljiv, nepriličan ili krši privatnost bilo koje osobe ili na drugi način krši bilo koje uvjete pružanja usluge."
+  },
+  "Disclaimer_text2": {
+    "message": "Odgovorni ste za dobivanje svih potrebnih dopuštenja od autora djela, kao što su biografije ili slike, pri kopiranju genealoškog sadržaja. Ovaj softver distribuira se na temelju „KAKAV JEST“, BEZ JAMSTAVA, UVJETA ILI ODGOVORNOSTI BILO KOJE VRSTE, izričitih ili impliciranih."
+  },
+  "Disclaimer_text3": {
+    "message": "Ovaj softver koristi Geni API, ali njime ne upravlja niti ga sponzorira Geni, Inc."
+  },
+  "Help": {
+    "message": "Pomoć"
+  },
+  "Privacy_Policy": {
+    "message": "Pravila privatnosti"
+  },
+  "Logout": {
+    "message": "Odjava"
+  },
+  "Set": {
+    "message": "Postavi"
+  },
+  "Submit": {
+    "message": "Pošalji"
+  },
+  "Location_Update": {
+    "message": "Ažuriranje lokacije"
+  },
+  "FamilySearch_lookup_year": {
+    "message": "Godina pretraživanja u FamilySearchu:"
+  },
+  "Pick_a_different_Geni_profile": {
+    "message": "Odaberite drugi Geni profil u koji ćete kopirati"
+  },
+  "geoupdate_usingCurrentYearTitle": {
+    "message": "Koristi se trenutna godina umjesto povijesnog datuma, prema postavci „Koristi trenutni naziv mjesta za pokop“."
+  },
+  "Suggest_a_New_Place_FamilySearch": {
+    "message": "Predloži novo mjesto (FamilySearch)"
+  },
+  "Restore_Original_Location": {
+    "message": "Vrati izvornu lokaciju"
+  },
+  "Geni_is_reporting_a_pending_Tree_Match": {
+    "message": "Geni prijavljuje neriješeno podudaranje u stablu"
+  },
+  "Profile_Data": {
+    "message": "Podaci profila"
+  },
+  "Update_Profile": {
+    "message": "Ažuriraj profil"
+  },
+  "Geni_Data": {
+    "message": "Geni podaci"
+  },
+  "Warning_Geni_Data1": {
+    "message": "Korištenje SmartCopyja na ovom web-mjestu je eksperimentalno i možda nije potpuno podržano. Molimo budite oprezni i temeljito pregledajte podatke prije slanja. Prijavite probleme u "
+  },
+  "Warning_Geni_Data2": {
+    "message": "SmartCopy raspravi na Geniju"
+  },
+  "One_pending_Tree_Match": {
+    "message": "Jedno neriješeno podudaranje u stablu"
+  },
+  "Family_Members": {
+    "message": "Članovi obitelji"
+  },
+  "Parents": {
+    "message": "Roditelji"
+  },
+  "expand_all": {
+    "message": "proširi sve"
+  },
+  "Search_Geni_for_Parents": {
+    "message": "Pretraži Geni za roditelje"
+  },
+  "Siblings": {
+    "message": "Braća i sestre"
+  },
+  "Partners": {
+    "message": "Partneri"
+  },
+  "Children": {
+    "message": "Djeca"
+  },
+  "Unknown_Relations": {
+    "message": "Nepoznati odnosi"
+  },
+  "Reading_Family_Data": {
+    "message": "Čitanje obiteljskih podataka"
+  },
+  "Skip_Deep_Research_for_this_run": {
+    "message": "Preskoči dubinsko istraživanje"
+  },
+  "Updating_Geni": {
+    "message": "Ažuriranje Genija"
+  },
+  "Please_log": {
+    "message": "Molimo prijavite se na svoj Geni račun da biste koristili SmartCopy."
+  },
+  "Log_in_with_Geni": {
+    "message": "Prijavite se s Genijem"
+  },
+  "A_login_window_opened": {
+    "message": "Otvorio se prozor za prijavu. Dovršite prijavu tamo, zatim ponovno kliknite ikonu SmartCopyja."
+  },
+  "Add_to_History": {
+    "message": "Dodaj u povijest"
+  },
+  "Show_History": {
+    "message": "Prikaži povijest"
+  },
+  "Clear_History": {
+    "message": "Izbriši povijest"
+  },
+  "File4": {
+    "message": "====================popup.js ========================================"
+  },
+  "switchOn": {
+    "message": "UKLJ."
+  },
+  "switchOff": {
+    "message": "ISKLJ."
+  },
+  "circa": {
+    "message": "oko"
+  },
+  "range": {
+    "message": "raspon"
+  },
+  "day": {
+    "message": "dan"
+  },
+  "month": {
+    "message": "mjesec"
+  },
+  "year": {
+    "message": "godina"
+  },
+  "end_circa": {
+    "message": "kraj oko"
+  },
+  "end_day": {
+    "message": "krajnji dan"
+  },
+  "end_month": {
+    "message": "krajnji mjesec"
+  },
+  "end_year": {
+    "message": "krajnja godina"
+  },
+  "place_name": {
+    "message": "naziv mjesta"
+  },
+  "nicknames": {
+    "message": "nadimci"
+  },
+  "maiden_name": {
+    "message": "djevojačko prezime"
+  },
+  "is_alive": {
+    "message": "je živ"
+  },
+  "Notice___Please_Read": {
+    "message": "Obavijest – molimo pročitajte"
+  },
+  "SmartCopy_will_no_longer_do_geo_location_lookups___": {
+    "message": "SmartCopy više neće automatski obavljati pretraživanja geolokacije zbog troška Googleove usluge. Iako je to loša vijest, Geni je nedavno omogućio pretraživanje geolokacije <i>nakon</i> slanja. Kada se lokacija pošalje putem polja mjesta, Geni će izvršiti upit i popuniti polja lokacije na web-mjestu. Kao alternativu, u postavkama možete navesti vlastiti Google API ključ. I dalje možete ručno popuniti podatke o lokaciji u SmartCopyju klikom na ikonu globusa $globe_icon$, a ako želite onemogućiti Genijevo pretraživanje geolokacije, to možete učiniti u postavkama SmartCopyja.",
+    "placeholders": {
+      "globe_icon": {
+        "content": "$1"
+      }
+    }
+  },
+  "Close": {
+    "message": "Zatvori"
+  },
+  "SmartCopy_does_not_currently_support_parsing": {
+    "message": "SmartCopy trenutačno ne podržava raščlanjivanje ove stranice / web-mjesta / zbirke."
+  },
+  "SmartCopy_was_unable_to_read": {
+    "message": "SmartCopy nije mogao pročitati Genijev odgovor o pristupu računu. Pokušajte ponovno."
+  },
+  "This_profile_is_not_in_the_World_Family_Tree": {
+    "message": "Ovaj profil nije u Svjetskom obiteljskom stablu."
+  },
+  "Limited_Right": {
+    "message": "Ovaj korisnik ima ograničena prava na SmartCopyju."
+  },
+  "Grant_Tree_Building": {
+    "message": "Dodijeli pravo izgradnje stabla"
+  },
+  "Granting_tree_building_rights": {
+    "message": "Dodjeljivanje prava izgradnje stabla dat će ovom korisniku mogućnost dodavanja profila u Geni stablo putem SmartCopyja. Ako primijetite da ne postupaju odgovorno s alatom, možete opozvati prava."
+  },
+  "This_user_has_rights": {
+    "message": "Ovaj korisnik ima pravo izgradnje stabla na SmartCopyju."
+  },
+  "Revoke_Tree_Building": {
+    "message": "Opozovi pravo izgradnje stabla"
+  },
+  "Tree_building_rights_were_granted_by": {
+    "message": "Pravo izgradnje stabla dodijelio je "
+  },
+  "Restore_Tree_Building": {
+    "message": "Vrati pravo izgradnje stabla"
+  },
+  "Tree_building_rights_were_revoked_by": {
+    "message": "Pravo izgradnje stabla opozvao je "
+  },
+  "Continue_to_Research_this_Person": {
+    "message": "Nastavi istraživati ovu osobu"
+  },
+  "Invalid_Profile_Id": {
+    "message": "Nevažeći ID profila - pokušajte ponovno"
+  },
+  "Research_this_Person": {
+    "message": "Istraži ovu osobu"
+  },
+  "Loading___": {
+    "message": "Učitavanje..."
+  },
+  "SmartCopy_is_having_difficulty_reading_the_page": {
+    "message": "SmartCopy ima poteškoća s čitanjem stranice. Pokušajte osvježiti stranicu."
+  },
+  "This_website_is_not_yet_supported_by_SmartCopy": {
+    "message": "SmartCopy još ne podržava ovo web-mjesto."
+  },
+  "The_URL_or_ID_entered_failed_to_resolve": {
+    "message": "Uneseni URL ili ID nije se mogao razriješiti."
+  },
+  "SmartCopy_was_unable_to_retrieve": {
+    "message": "SmartCopy nije mogao dohvatiti podatke o fokusnom profilu/obitelji iz Genija "
+  },
+  "Try_Again": {
+    "message": "Pokušaj ponovno"
+  },
+  "Invalid_Response": {
+    "message": "(nevažeći odgovor)."
+  },
+  "Geni_Message": {
+    "message": "Geni poruka : "
+  },
+  "No_Permissions": {
+    "message": "Geni odgovara da nemate dopuštenja na fokusnom profilu. Profil može biti privatan i nedostupan ili ćete možda morati ponovno autentificirati SmartCopy na Geniju."
+  },
+  "Reauthenticate": {
+    "message": "Možete se ponovno autentificirati tako da "
+  },
+  "Clicking_Here": {
+    "message": "kliknete ovdje"
+  },
+  "Rerunning_SC": {
+    "message": "i ponovno pokrenete SmartCopy."
+  },
+  "Problem_with_the_collection": {
+    "message": "Došlo je do problema sa zbirkom - molimo prijavite s poveznicom na stranicu."
+  },
+  "Use_of_SmartCopy": {
+    "message": "Korištenje SmartCopyja za kopiranje članova obitelji u Geni je upravljano. Možete "
+  },
+  "Request_for_a_Curator": {
+    "message": " zatražiti tu mogućnost od Kustosa"
+  },
+  "SmartCopy_was_unable_to_determine": {
+    "message": "SmartCopy nije mogao odrediti Geni profil koji će se koristiti kao odredište kopiranja."
+  },
+  "Select_the_profile_on_Geni": {
+    "message": "Odaberite profil na Geniju koji odgovara fokusnoj osobi na ovoj stranici."
+  },
+  "Set_Geni_Destination_Profile": {
+    "message": "Postavi Geni odredišni profil"
+  },
+  "Relatives": {
+    "message": "Rođaci"
+  },
+  "SmartCopy": {
+    "message": "SmartCopy"
+  },
+  "History": {
+    "message": "Povijest:"
+  },
+  "Error_injecting_script": {
+    "message": "Došlo je do pogreške pri ubacivanju skripte :"
+  },
+  "Loading_Geni_Relatives": {
+    "message": "Učitavanje Geni rođaka"
+  },
+  "Geni_ID_or_URL": {
+    "message": "Geni ID ili URL"
+  },
+  "Set_Destination": {
+    "message": "Postavi odredište"
+  },
+  "Select_from_History": {
+    "message": "Odaberi iz povijesti"
+  },
+  "Geni_has": {
+    "message": "Geni ima"
+  },
+  "HistoryLink_unreachable_message": {
+    "message": "Nije moguće pristupiti usluzi prijave HistoryLink. Provjerite internetsku vezu i pokušajte ponovno."
+  },
+  "collapse_all": {
+    "message": "sažmi sve"
+  },
+  "Hide_History": {
+    "message": "Sakrij povijest"
+  },
+  "Leaving_Window": {
+    "message": "Napuštanje ovog prozora prije dovršetka može rezultirati nepotpunim kopiranjem podataka"
+  },
+  "Geni_permission_denied_update": {
+    "message": "Geni je odbio dopuštenje - nema dopuštenja za ažuriranje na: "
+  },
+  "Geni_permission_denied_add": {
+    "message": "Geni je odbio dopuštenje - nema dopuštenja za dodavanje na: "
+  },
+  "Skipped_No_Name": {
+    "message": ": preskočeno, nije odabrano ime. Polubrat/polusestra? Prvo sinkronizirajte drugog supružnika zajedničkog roditelja, zatim pokušajte ponovno."
+  },
+  "Add_Photo_Denied": {
+    "message": "Geni je odbio dopuštenje za dodavanje fotografije na: "
+  },
+  "Geni_Tree_Updated": {
+    "message": "Geni stablo ažurirano"
+  },
+  "Reminder_Duplicate": {
+    "message": "Podsjetnik: mogući duplikat"
+  },
+  "View_Profile": {
+    "message": "Prikaži profil"
+  },
+  "Tree_View": {
+    "message": "Prikaz stabla"
+  },
+  "View_Profil": {
+    "message": "Prikaži profil"
+  },
+  "Invalid_ID": {
+    "message": "Nevažeći ID profila - pokušajte ponovno"
+  },
+  "This_update": {
+    "message": "Ovo ažuriranje: "
+  },
+  "Cancel_Change": {
+    "message": "Otkaži promjenu fokusa"
+  },
+  "Change_Focus": {
+    "message": "Promijeni fokusni profil"
+  },
+  "Deep_Research_skipped_for_this_run": {
+    "message": "Preskačem preostala pretraživanja..."
+  },
+  "File5": {
+    "message": "====================research.js========================================"
+  },
+  "Other_Resources": {
+    "message": "Ostali izvori"
+  },
+  "Unable_to_create_research_links_on_this_profile": {
+    "message": "Nije moguće izraditi poveznice za istraživanje na ovom profilu."
+  },
+  "Google_Search": {
+    "message": "Pretraži Google"
+  },
+  "NewsPapers": {
+    "message": "Novine"
+  },
+  "Books": {
+    "message": "Knjige"
+  },
+  "Genealogy": {
+    "message": "Genealogija"
+  },
+  "Obituaries": {
+    "message": "Osmrtnice"
+  },
+  "Genealogies": {
+    "message": "Genealogije"
+  },
+  "MessageBoard": {
+    "message": "Oglasna ploča"
+  },
+  "Geni_Search": {
+    "message": "Pretraži Geni"
+  },
+  "Collections": {
+    "message": "Zbirke"
+  },
+  "Records": {
+    "message": "Zapisi"
+  },
+  "Gravestones": {
+    "message": "Nadgrobni spomenici"
+  },
+  "Publications": {
+    "message": "Publikacije"
+  },
+  "Name_Search": {
+    "message": "Pretraživanje imena"
+  },
+  "All_Collections": {
+    "message": "Sve zbirke"
+  },
+  "Holocaust": {
+    "message": "Holokaust"
+  }
 }

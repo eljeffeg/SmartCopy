@@ -1,22 +1,12 @@
-// Verifies #393 (live-reported, GuyKh): a MyHeritage "profile-" page with a
-// non-English lang= query param (e.g. ?lang=RU) showed only the focus
-// person, with every family member and the death date missing entirely.
-//
-// Root cause: myheritagenew.js matches the Facts section's own labels
-// against hardcoded English strings (factLabel === "marriage to:",
-// "birth of son:", "birth of daughter:", factLabel.startsWith("death"),
-// etc.) to find spouse/child links and birth/death/burial dates. A
-// non-English UI renders those same facts under different label text, so
-// none of these comparisons ever match - silently losing the data, not
-// throwing or warning.
-//
-// Fixed the same way Geneanet's own lang= parameter already was
-// (collections/geneanet.js): prepareUrl() rewrites a non-English lang=
-// value to lang=en before the page ever loads, forcing the English label
-// text these comparisons depend on. Extracts the real prepareUrl()
-// verbatim from the registerCollection({...}) object literal - same
-// brace-counting technique as test_335_ancestry_reload_only_when_url_changes.js,
-// applied to this file's own method instead.
+// #393 and the .co.il report: MyHeritage "profile-" pages used to be forced
+// to English (a lang= param rewritten to lang=en, any country domain
+// rewritten to myheritage.com, both with reload=true) because the parser
+// matched English labels. That lost every name stored only in another
+// language ("Unknown"/"Unbekannt") and made popup.js fetch an empty,
+// client-rendered shell instead of reading the live tab. The parser is now
+// language-agnostic (see test_mh_language_agnostic.js), so prepareUrl must
+// leave the URL alone and never force a reload. Extracts the real
+// prepareUrl() body from myheritagenew.js.
 const fs = require('fs');
 const path = require('path');
 const ROOT = path.join(__dirname, '..');
@@ -70,46 +60,46 @@ function assertEqual(actual, expected, label) {
     else { fail++; console.log('FAIL:', label, '- expected', JSON.stringify(expected), 'got', JSON.stringify(actual)); }
 }
 
-// --- The live-reported case: a Russian lang= param ---
 (function () {
-    const r = runPrepareUrl('https://www.myheritage.com/profile-OYYV64MP6P5HWUZ4DDKGZD5DG4XYQCY-3500612/some-slug?lang=RU');
-    assertEqual(r.url, 'https://www.myheritage.com/profile-OYYV64MP6P5HWUZ4DDKGZD5DG4XYQCY-3500612/some-slug?lang=en',
-        "A Russian lang=RU param is rewritten to lang=en");
-    assertEqual(r.reload, true, "Rewriting the lang param correctly triggers a reload");
+    const r = runPrepareUrl('https://www.myheritage.co.il/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000005/person?perm_id=x');
+    assertEqual(r.url, 'https://www.myheritage.co.il/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000005/person?perm_id=x', 'Hebrew .co.il profile URL is left unchanged');
+    assertEqual(r.reload, false, 'Hebrew .co.il profile URL does not force a background reload');
 })();
 
-// --- Any other non-English language code ---
-(function () {
-    const r = runPrepareUrl('https://www.myheritage.com/profile-ABC-1/slug?lang=DE');
-    assertEqual(r.url, 'https://www.myheritage.com/profile-ABC-1/slug?lang=en', "A German lang=DE param is also rewritten to lang=en");
-})();
-
-// --- A lang= param combined with another query param ---
-(function () {
-    const r = runPrepareUrl('https://www.myheritage.com/profile-ABC-1/slug?lang=FR&foo=bar');
-    assertEqual(r.url, 'https://www.myheritage.com/profile-ABC-1/slug?lang=en&foo=bar',
-        "A lang= param followed by another query param is rewritten without disturbing the rest of the query string");
-})();
-
-// --- Regression: an already-English URL is left alone, no reload forced ---
-(function () {
-    const r = runPrepareUrl('https://www.myheritage.com/profile-ABC-1/slug?lang=en');
-    assertEqual(r.url, 'https://www.myheritage.com/profile-ABC-1/slug?lang=en', "Regression: an already-English lang=en URL is unchanged");
-    assertEqual(r.reload, false, "Regression: no reload is forced when nothing actually needed to change");
-})();
-
-// --- Regression: a URL with no lang= param at all is left alone ---
-(function () {
-    const r = runPrepareUrl('https://www.myheritage.com/profile-ABC-1/slug');
-    assertEqual(r.url, 'https://www.myheritage.com/profile-ABC-1/slug', "Regression: a URL with no lang= param at all is unchanged");
-    assertEqual(r.reload, false, "Regression: no reload is forced when there's no lang= param to rewrite");
-})();
-
-// --- Regression: the existing domain-normalization branch still works ---
 (function () {
     const r = runPrepareUrl('https://www.myheritage.de/profile-ABC-1/slug');
-    assertEqual(r.url, 'https://www.myheritage.com/profile-ABC-1/slug', "Regression: a country-specific domain (myheritage.de) is still normalized to myheritage.com");
-    assertEqual(r.reload, true, "Regression: the domain-normalization branch still forces a reload");
+    assertEqual(r.url, 'https://www.myheritage.de/profile-ABC-1/slug', 'German .de profile URL is left unchanged');
+    assertEqual(r.reload, false, 'German .de profile URL does not force a background reload');
+})();
+
+(function () {
+    const r = runPrepareUrl('https://www.myheritage.com.br/profile-ABC-1/slug');
+    assertEqual(r.url, 'https://www.myheritage.com.br/profile-ABC-1/slug', 'Brazilian .com.br profile URL is left unchanged');
+    assertEqual(r.reload, false, 'Brazilian .com.br profile URL does not force a background reload');
+})();
+
+(function () {
+    const r = runPrepareUrl('https://www.myheritage.com/profile-ABC-1/slug?lang=RU');
+    assertEqual(r.url, 'https://www.myheritage.com/profile-ABC-1/slug?lang=RU', 'lang=RU param is left unchanged');
+    assertEqual(r.reload, false, 'lang=RU param does not force a background reload');
+})();
+
+(function () {
+    const r = runPrepareUrl('https://www.myheritage.com/profile-ABC-1/slug?lang=FR&foo=bar');
+    assertEqual(r.url, 'https://www.myheritage.com/profile-ABC-1/slug?lang=FR&foo=bar', 'lang= followed by another param is left unchanged');
+    assertEqual(r.reload, false, 'lang= followed by another param does not force a background reload');
+})();
+
+(function () {
+    const r = runPrepareUrl('https://www.myheritage.com/profile-ABC-1/slug?lang=en');
+    assertEqual(r.url, 'https://www.myheritage.com/profile-ABC-1/slug?lang=en', 'lang=en param is left unchanged');
+    assertEqual(r.reload, false, 'lang=en param does not force a background reload');
+})();
+
+(function () {
+    const r = runPrepareUrl('https://www.myheritage.com/profile-ABC-1/slug');
+    assertEqual(r.url, 'https://www.myheritage.com/profile-ABC-1/slug', 'plain .com URL is left unchanged');
+    assertEqual(r.reload, false, 'plain .com URL does not force a background reload');
 })();
 
 console.log('\n' + pass + ' passed, ' + fail + ' failed');

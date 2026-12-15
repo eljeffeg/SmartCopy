@@ -1,0 +1,392 @@
+{
+ "source": "myheritage.de profile 1000005 (DE)",
+ "html": "<div id=\"profile-page-root\"><div class=\"person_profile_page\"><div class=\"profile_page_top header_background\"><div class=\"profile_page_header\"><div class=\"container\"><div class=\"person_info\"><div class=\"person_image\"><div class=\"person_photo\"><div class=\"profile_photo_wrapper profile_photo gender_F age_group_A style_circle border person_photo_non_editable\" style=\"--profile-photo-size: 136px; --profile-photo-url: url(&quot;https://sites-cf.mhcache.com/t/0/0/0/test/photo.jpg&quot;);\"><div class=\"profile_photo_element actual_photo\"></div></div></div></div><div class=\"person_details\"><div class=\"person_name\"><div class=\"person_crown_and_name\"><h1 class=\"name\">Unbekannt</h1></div></div><div class=\"main_relationship\"><div class=\"tooltip_wrapper\" tabindex=\"0\"><div class=\"blood_relative\"><span class=\"icon_component svg_blood_relative_icon normal_size\"></span></div></div><div class=\"description relationship_diagram_viewer\" role=\"button\" tabindex=\"0\"><div class=\"tooltip_wrapper\" tabindex=\"0\">Verwandte</div></div></div><div class=\"events\"><div class=\"birth event event--e0MGm\"><div class=\"icon icon--dW52K\"><span class=\"icon_component svg_birth_icon small_size\"></span></div><div class=\"label label--guKmL\">Geboren:</div><div class=\"date\">1882</div></div><div class=\"death event event--PLSHn\"><div class=\"icon icon--YjfN0\"><span class=\"icon_component svg_burial_icon small_size\"></span></div><div class=\"label label--bu7Ws\">Gestorben:</div><div class=\"date\">ca. 1942 (mit 60 Jahren)</div></div></div></div><div class=\"main_actions mobile\"><div class=\"main_action_button\"><div class=\"action_button view_in_tree mobile_row\"><div><div class=\"circle\"></div><div class=\"label\">Im Stammbaum ansehen</div></div></div></div></div></div></div></div><div class=\"profile_page_tabs\"><div class=\"container\"><div class=\"tabs tabs_component tabs_horizontal tabs_flat\"><div class=\"tabs_header\"><div class=\"tab_header_item active\" data-automations=\"tab_header_item_0\"><span class=\"tab_header_item_inner\"><div class=\"tab_content details\"><div class=\"tab_label\">Einzelheiten</div></div></span></div><div class=\"tab_header_item\" data-automations=\"tab_header_item_1\"><span class=\"tab_header_item_inner\"><div class=\"tab_content biography\"><div class=\"tab_label\">Biografie</div></div></span></div><div class=\"tab_header_item\" data-automations=\"tab_header_item_2\"><span class=\"tab_header_item_inner\"><div class=\"tab_content sources\"><div class=\"tab_label\">Quellen</div><div class=\"tab_counter\"><div class=\"total\">3</div></div></div></span></div></div><div class=\"tabs_content tabs_content_details\"></div></div></div></div></div><div class=\"profile_page_body\"><div class=\"container\"><div class=\"profile_page_content details\"><div class=\"content_main\"><div class=\"profile_page_section facts\"><div class=\"section_header\"><div class=\"section_header_top\"><div class=\"section_title\"><h2 class=\"section_name\">Ereignisse</h2></div><div class=\"section_options\"><div class=\"tooltip_wrapper\" tabindex=\"0\"><div class=\"icon_button_container\"><button type=\"button\" class=\"icon_button size_medium shape_circle outline_none variant_gray\" aria-label=\"Filter\"><span class=\"icon_component svg_filter normal_size\"></span></button></div></div></div></div></div><div class=\"section_body editable\"><div class=\"fact\"><div class=\"fact_body list_item\"><div class=\"item_content\"><div class=\"fact_time\"><div class=\"fact_year\">1882</div></div><div class=\"fact_details item_details\"><div class=\"fact_title\"><div class=\"fact_name\">Geburt</div></div><div class=\"fact_property\"><div class=\"fact_date\">1882</div></div></div></div></div></div><div class=\"fact\"><div class=\"fact_body list_item\"><div class=\"item_content\"><div class=\"fact_time empty\"></div><div class=\"fact_details item_details\"><div class=\"fact_title\"><div class=\"fact_name\">Hochzeit mit:</div></div><div class=\"fact_relatives\"><a class=\"fact_relative\" href=\"https://www.myheritage.de/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000006/person\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_M age_group_A style_circle border\" style=\"--profile-photo-size: 24px; --profile-photo-url: url(&quot;https://sites-cf.mhcache.com/t/0/0/0/test/photo.jpg&quot;);\"><div class=\"profile_photo_element actual_photo\"></div></div></div><div class=\"relative_name\">Unbekannt</div></a></div></div></div></div></div><div class=\"fact\"><div class=\"fact_body list_item\"><div class=\"item_content\"><div class=\"fact_time\"><div class=\"fact_year\">1900</div><div class=\"fact_age\">Alter ~18</div></div><div class=\"fact_details item_details relative\"><div class=\"fact_title\"><div class=\"fact_name\">Geburt der Tochter:</div></div><div class=\"fact_relatives\"><a class=\"fact_relative\" href=\"https://www.myheritage.de/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000009/person\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_F age_group_A style_circle border\" style=\"--profile-photo-size: 24px; --profile-photo-url: url(&quot;https://sites-cf.mhcache.com/t/0/0/0/test/photo.jpg&quot;);\"><div class=\"profile_photo_element actual_photo\"></div></div></div><div class=\"relative_name\">Unbekannt</div></a></div><div class=\"fact_property\"><div class=\"fact_date\">22. Sept. 1900</div></div></div></div></div></div><div class=\"fact\"><div class=\"fact_body list_item\"><div class=\"item_content\"><div class=\"fact_time\"><div class=\"fact_year\">1909</div><div class=\"fact_age\">Alter ~27</div></div><div class=\"fact_details item_details relative\"><div class=\"fact_title\"><div class=\"fact_name\">Geburt des Sohnes:</div></div><div class=\"fact_relatives\"><a class=\"fact_relative\" href=\"https://www.myheritage.de/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000010/person\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_M age_group_A style_circle border\" style=\"--profile-photo-size: 24px;\"><div class=\"profile_photo_element svg_silhouette svg_silhouette_M_A\"></div></div></div><div class=\"relative_name\">Unbekannt</div></a></div><div class=\"fact_property\"><div class=\"fact_date\">1909</div></div></div></div></div></div><div class=\"fact\"><div class=\"fact_body list_item\"><div class=\"item_content\"><div class=\"fact_time\"><div class=\"fact_year\">1911</div><div class=\"fact_age\">Alter ~29</div></div><div class=\"fact_details item_details relative\"><div class=\"fact_title\"><div class=\"fact_name\">Geburt des Sohnes:</div></div><div class=\"fact_relatives\"><a class=\"fact_relative\" href=\"https://www.myheritage.de/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000011/person\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_M age_group_A style_circle border\" style=\"--profile-photo-size: 24px;\"><div class=\"profile_photo_element svg_silhouette svg_silhouette_M_A\"></div></div></div><div class=\"relative_name\">Unbekannt</div></a></div><div class=\"fact_property\"><div class=\"fact_date\">1911</div></div></div></div></div></div><div class=\"fact\"><div class=\"fact_body list_item\"><div class=\"item_content\"><div class=\"fact_time\"><div class=\"fact_year\">1918</div><div class=\"fact_age\">Alter ~36</div></div><div class=\"fact_details item_details relative\"><div class=\"fact_title\"><div class=\"fact_name\">Geburt des Sohnes:</div></div><div class=\"fact_relatives\"><a class=\"fact_relative\" href=\"https://www.myheritage.de/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000012/person\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_M age_group_A style_circle border\" style=\"--profile-photo-size: 24px; --profile-photo-url: url(&quot;https://sites-cf.mhcache.com/t/0/0/0/test/photo.jpg&quot;);\"><div class=\"profile_photo_element actual_photo\"></div></div></div><div class=\"relative_name\">Unbekannt</div></a></div><div class=\"fact_property\"><div class=\"fact_date\">25. Dez. 1918</div></div></div></div></div></div><div class=\"fact\"><div class=\"fact_body list_item\"><div class=\"item_content\"><div class=\"fact_time\"><div class=\"fact_year\">1942</div><div class=\"fact_age\">Alter ~60</div></div><div class=\"fact_details item_details relative\"><div class=\"fact_title\"><div class=\"fact_name\">Tod des Ehemann:</div></div><div class=\"fact_relatives\"><a class=\"fact_relative\" href=\"https://www.myheritage.de/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000006/person\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_M age_group_A style_circle border\" style=\"--profile-photo-size: 24px; --profile-photo-url: url(&quot;https://sites-cf.mhcache.com/t/0/0/0/test/photo.jpg&quot;);\"><div class=\"profile_photo_element actual_photo\"></div></div></div><div class=\"relative_name\">Unbekannt</div></a></div><div class=\"fact_property\"><div class=\"fact_date\">ca. 1942</div></div></div></div></div></div><div class=\"fact\"><div class=\"fact_body list_item\"><div class=\"item_content\"><div class=\"fact_time\"><div class=\"fact_year\">1942</div><div class=\"fact_age\">Alter ~60</div></div><div class=\"fact_details item_details\"><div class=\"fact_title\"><div class=\"fact_name\">Tod</div></div><div class=\"fact_property\"><div class=\"fact_date\">ca. 1942</div></div></div></div></div></div></div></div></div><div class=\"content_side\"><div class=\"profile_page_section discoveries record_match confirmed\"><div class=\"section_header\"><div class=\"section_header_top\"><div class=\"section_title\"><h2 class=\"section_name\">Eine gespeicherte Aufzeichnung</h2></div></div></div><div class=\"section_body\"><div class=\"discovery_record record_match confirmed clickable\"><div class=\"selection_indicator\"></div><div class=\"record_content\"><div class=\"record_header\"><div class=\"record_image record_match\"><div class=\"record_image_photo\" style=\"background-image: url(&quot;https://billiongraves.com/api/1.3/media/0/thumbnail&quot;);\"></div></div></div><div class=\"record_details\"><div class=\"record_source\">BillionGraves</div></div></div></div></div></div><div class=\"profile_page_section immediate_family\"><div class=\"section_header\"><div class=\"section_header_top\"><div class=\"section_title\"><h2 class=\"section_name\">Engste Familie</h2></div></div></div><div class=\"section_body\"><div class=\"family_group\"><div class=\"family_relative parent\"><div class=\"relative_info\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_M age_group_A style_circle border\" style=\"--profile-photo-size: 48px;\"><div class=\"profile_photo_element svg_silhouette svg_silhouette_M_A\"></div></div></div><div class=\"relative_details\"><div class=\"relative_name\">Abraham Isaac Cohen</div><div class=\"relative_relationship\">Ihr Vater</div><div class=\"relative_years\">Verstorben</div></div></div><div class=\"relative_arrow\"><span class=\"icon_component svg_arrow_right auto_flip_direction normal_size\"></span></div></div><div class=\"family_relative parent\"><div class=\"relative_info\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_F age_group_A style_circle border\" style=\"--profile-photo-size: 48px;\"><div class=\"profile_photo_element svg_silhouette svg_silhouette_F_A\"></div></div></div><div class=\"relative_details\"><div class=\"relative_name\">Lea Levi</div><div class=\"relative_relationship\">Ihre Mutter</div><div class=\"relative_years\">Verstorben</div></div></div><div class=\"relative_arrow\"><span class=\"icon_component svg_arrow_right auto_flip_direction normal_size\"></span></div></div><div class=\"family_relative sibling\"><div class=\"relative_info\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_M age_group_A style_circle border\" style=\"--profile-photo-size: 48px;\"><div class=\"profile_photo_element svg_silhouette svg_silhouette_M_A\"></div></div></div><div class=\"relative_details\"><div class=\"relative_name\">Unbekannt</div><div class=\"relative_relationship\">Ihr Bruder</div><div class=\"relative_years\">1879 - Verstorben</div></div></div><div class=\"relative_arrow\"><span class=\"icon_component svg_arrow_right auto_flip_direction normal_size\"></span></div></div><div class=\"family_relative sibling\"><div class=\"relative_info\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_F age_group_A style_circle border\" style=\"--profile-photo-size: 48px; --profile-photo-url: url(&quot;https://sites-cf.mhcache.com/t/0/0/0/test/photo.jpg&quot;);\"><div class=\"profile_photo_element actual_photo\"></div></div></div><div class=\"relative_details\"><div class=\"relative_name\">Miriam Cohen</div><div class=\"relative_relationship\">Ihre Schwester</div><div class=\"relative_years\">1885 - 1942</div></div></div><div class=\"relative_arrow\"><span class=\"icon_component svg_arrow_right auto_flip_direction normal_size\"></span></div></div><div class=\"family_relative sibling\"><div class=\"relative_info\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_F age_group_A style_circle border\" style=\"--profile-photo-size: 48px;\"><div class=\"profile_photo_element svg_silhouette svg_silhouette_F_A\"></div></div></div><div class=\"relative_details\"><div class=\"relative_name\">Unbekannt</div><div class=\"relative_relationship\">Ihre Schwester</div><div class=\"relative_years\">1887 - Verstorben</div></div></div><div class=\"relative_arrow\"><span class=\"icon_component svg_arrow_right auto_flip_direction normal_size\"></span></div></div></div><div class=\"family_separator\"></div><div class=\"family_group\"><div class=\"family_relative spouse\"><div class=\"relative_info\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_M age_group_A style_circle border\" style=\"--profile-photo-size: 48px; --profile-photo-url: url(&quot;https://sites-cf.mhcache.com/t/0/0/0/test/photo.jpg&quot;);\"><div class=\"profile_photo_element actual_photo\"></div></div></div><div class=\"relative_details\"><div class=\"relative_name\">Unbekannt</div><div class=\"relative_relationship\">Ihr Ehemann</div><div class=\"relative_years\">1883 - 1942</div></div></div><div class=\"relative_arrow\"><span class=\"icon_component svg_arrow_right auto_flip_direction normal_size\"></span></div></div><div class=\"family_relative child\"><div class=\"relative_info\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_F age_group_A style_circle border\" style=\"--profile-photo-size: 48px; --profile-photo-url: url(&quot;https://sites-cf.mhcache.com/t/0/0/0/test/photo.jpg&quot;);\"><div class=\"profile_photo_element actual_photo\"></div></div></div><div class=\"relative_details\"><div class=\"relative_name\">Unbekannt</div><div class=\"relative_relationship\">Ihre Tochter</div><div class=\"relative_years\">1900 - 1956</div></div></div><div class=\"relative_arrow\"><span class=\"icon_component svg_arrow_right auto_flip_direction normal_size\"></span></div></div><div class=\"family_relative child\"><div class=\"relative_info\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_M age_group_A style_circle border\" style=\"--profile-photo-size: 48px;\"><div class=\"profile_photo_element svg_silhouette svg_silhouette_M_A\"></div></div></div><div class=\"relative_details\"><div class=\"relative_name\">Unbekannt</div><div class=\"relative_relationship\">Ihr Sohn</div><div class=\"relative_years\">1909 - Verstorben</div></div></div><div class=\"relative_arrow\"><span class=\"icon_component svg_arrow_right auto_flip_direction normal_size\"></span></div></div><div class=\"family_relative child\"><div class=\"relative_info\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_M age_group_A style_circle border\" style=\"--profile-photo-size: 48px;\"><div class=\"profile_photo_element svg_silhouette svg_silhouette_M_A\"></div></div></div><div class=\"relative_details\"><div class=\"relative_name\">Unbekannt</div><div class=\"relative_relationship\">Ihr Sohn</div><div class=\"relative_years\">1911 - Verstorben</div></div></div><div class=\"relative_arrow\"><span class=\"icon_component svg_arrow_right auto_flip_direction normal_size\"></span></div></div><div class=\"family_relative child\"><div class=\"relative_info\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_M age_group_A style_circle border\" style=\"--profile-photo-size: 48px; --profile-photo-url: url(&quot;https://sites-cf.mhcache.com/t/0/0/0/test/photo.jpg&quot;);\"><div class=\"profile_photo_element actual_photo\"></div></div></div><div class=\"relative_details\"><div class=\"relative_name\">Unbekannt</div><div class=\"relative_relationship\">Ihr Sohn</div><div class=\"relative_years\">1918 - 1990</div></div></div><div class=\"relative_arrow\"><span class=\"icon_component svg_arrow_right auto_flip_direction normal_size\"></span></div></div></div></div></div></div></div></div></div></div></div>",
+ "facts": [
+  {
+   "id": "event-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000013",
+   "type": "BIRT",
+   "title": "Geburt",
+   "is_family_fact": false,
+   "is_fact_of_relative": false,
+   "date": {
+    "text": "1882",
+    "structured_date": {
+     "type": "exact",
+     "first_date": {
+      "type": "exact",
+      "day": null,
+      "month": null,
+      "year": 1882
+     },
+     "second_date": null
+    }
+   },
+   "year": "1882",
+   "formatted_age": null,
+   "formatted_place": null,
+   "cause_of_death": null,
+   "content": null,
+   "additional_content": null,
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000005"
+   },
+   "relative": null,
+   "spouse": null
+  },
+  {
+   "id": "familyevent-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000004",
+   "type": "MARR",
+   "title": "Hochzeit mit:",
+   "is_family_fact": true,
+   "is_fact_of_relative": false,
+   "date": null,
+   "year": null,
+   "formatted_age": null,
+   "formatted_place": null,
+   "cause_of_death": null,
+   "content": null,
+   "additional_content": null,
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000005"
+   },
+   "relative": null,
+   "spouse": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000006",
+    "name": "Unbekannt",
+    "gender": "M",
+    "age_group": "A",
+    "link_in_profile_page": "https://www.myheritage.de/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000006/person"
+   }
+  },
+  {
+   "id": "event-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000019",
+   "type": "BIRT",
+   "title": "Geburt der Tochter:",
+   "is_family_fact": false,
+   "is_fact_of_relative": true,
+   "date": {
+    "text": "22. Sept. 1900",
+    "structured_date": {
+     "type": "exact",
+     "first_date": {
+      "type": "exact",
+      "day": 22,
+      "month": 9,
+      "year": 1900
+     },
+     "second_date": null
+    }
+   },
+   "year": "1900",
+   "formatted_age": "Alter ~18",
+   "formatted_place": null,
+   "cause_of_death": null,
+   "content": null,
+   "additional_content": null,
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000005"
+   },
+   "relative": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000009",
+    "name": "Unbekannt",
+    "gender": "F",
+    "age_group": "A",
+    "link_in_profile_page": "https://www.myheritage.de/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000009/person"
+   },
+   "spouse": null
+  },
+  {
+   "id": "event-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000016",
+   "type": "BIRT",
+   "title": "Geburt des Sohnes:",
+   "is_family_fact": false,
+   "is_fact_of_relative": true,
+   "date": {
+    "text": "1909",
+    "structured_date": {
+     "type": "exact",
+     "first_date": {
+      "type": "exact",
+      "day": null,
+      "month": null,
+      "year": 1909
+     },
+     "second_date": null
+    }
+   },
+   "year": "1909",
+   "formatted_age": "Alter ~27",
+   "formatted_place": null,
+   "cause_of_death": null,
+   "content": null,
+   "additional_content": null,
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000005"
+   },
+   "relative": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000010",
+    "name": "Unbekannt",
+    "gender": "M",
+    "age_group": "A",
+    "link_in_profile_page": "https://www.myheritage.de/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000010/person"
+   },
+   "spouse": null
+  },
+  {
+   "id": "event-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000017",
+   "type": "BIRT",
+   "title": "Geburt des Sohnes:",
+   "is_family_fact": false,
+   "is_fact_of_relative": true,
+   "date": {
+    "text": "1911",
+    "structured_date": {
+     "type": "exact",
+     "first_date": {
+      "type": "exact",
+      "day": null,
+      "month": null,
+      "year": 1911
+     },
+     "second_date": null
+    }
+   },
+   "year": "1911",
+   "formatted_age": "Alter ~29",
+   "formatted_place": null,
+   "cause_of_death": null,
+   "content": null,
+   "additional_content": null,
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000005"
+   },
+   "relative": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000011",
+    "name": "Unbekannt",
+    "gender": "M",
+    "age_group": "A",
+    "link_in_profile_page": "https://www.myheritage.de/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000011/person"
+   },
+   "spouse": null
+  },
+  {
+   "id": "event-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000018",
+   "type": "BIRT",
+   "title": "Geburt des Sohnes:",
+   "is_family_fact": false,
+   "is_fact_of_relative": true,
+   "date": {
+    "text": "25. Dez. 1918",
+    "structured_date": {
+     "type": "exact",
+     "first_date": {
+      "type": "exact",
+      "day": 25,
+      "month": 12,
+      "year": 1918
+     },
+     "second_date": null
+    }
+   },
+   "year": "1918",
+   "formatted_age": "Alter ~36",
+   "formatted_place": null,
+   "cause_of_death": null,
+   "content": null,
+   "additional_content": null,
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000005"
+   },
+   "relative": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000012",
+    "name": "Unbekannt",
+    "gender": "M",
+    "age_group": "A",
+    "link_in_profile_page": "https://www.myheritage.de/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000012/person"
+   },
+   "spouse": null
+  },
+  {
+   "id": "event-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000014",
+   "type": "DEAT",
+   "title": "Tod des Ehemann:",
+   "is_family_fact": false,
+   "is_fact_of_relative": true,
+   "date": {
+    "text": "ca. 1942",
+    "structured_date": {
+     "type": "circa",
+     "first_date": {
+      "type": "circa",
+      "day": null,
+      "month": null,
+      "year": 1942
+     },
+     "second_date": null
+    }
+   },
+   "year": "1942",
+   "formatted_age": "Alter ~60",
+   "formatted_place": null,
+   "cause_of_death": null,
+   "content": null,
+   "additional_content": null,
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000005"
+   },
+   "relative": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000006",
+    "name": "Unbekannt",
+    "gender": "M",
+    "age_group": "A",
+    "link_in_profile_page": "https://www.myheritage.de/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000006/person"
+   },
+   "spouse": null
+  },
+  {
+   "id": "event-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000015",
+   "type": "DEAT",
+   "title": "Tod",
+   "is_family_fact": false,
+   "is_fact_of_relative": false,
+   "date": {
+    "text": "ca. 1942",
+    "structured_date": {
+     "type": "circa",
+     "first_date": {
+      "type": "circa",
+      "day": null,
+      "month": null,
+      "year": 1942
+     },
+     "second_date": null
+    }
+   },
+   "year": "1942",
+   "formatted_age": "Alter ~60",
+   "formatted_place": null,
+   "cause_of_death": null,
+   "content": null,
+   "additional_content": null,
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000005"
+   },
+   "relative": null,
+   "spouse": null
+  }
+ ],
+ "cards": [
+  {
+   "type": "parent",
+   "familyType": "parent",
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000002",
+    "name": "Abraham Isaac Cohen",
+    "gender": "M",
+    "age_group": "A",
+    "lifespan": "Verstorben",
+    "link_in_profile_page": "https://www.myheritage.de/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000002/person"
+   }
+  },
+  {
+   "type": "parent",
+   "familyType": "parent",
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000003",
+    "name": "Lea Levi",
+    "gender": "F",
+    "age_group": "A",
+    "lifespan": "Verstorben",
+    "link_in_profile_page": "https://www.myheritage.de/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000003/person"
+   }
+  },
+  {
+   "type": "sibling",
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000008",
+    "name": "Unbekannt",
+    "gender": "M",
+    "age_group": "A",
+    "lifespan": "1879 - Verstorben",
+    "link_in_profile_page": "https://www.myheritage.de/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000008/person"
+   }
+  },
+  {
+   "type": "sibling",
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000001",
+    "name": "Miriam Cohen",
+    "gender": "F",
+    "age_group": "A",
+    "lifespan": "1885 - 1942",
+    "link_in_profile_page": "https://www.myheritage.de/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000001/person"
+   }
+  },
+  {
+   "type": "sibling",
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000007",
+    "name": "Unbekannt",
+    "gender": "F",
+    "age_group": "A",
+    "lifespan": "1887 - Verstorben",
+    "link_in_profile_page": "https://www.myheritage.de/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000007/person"
+   }
+  },
+  {
+   "type": "spouse",
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000006",
+    "name": "Unbekannt",
+    "gender": "M",
+    "age_group": "A",
+    "lifespan": "1883 - 1942",
+    "link_in_profile_page": "https://www.myheritage.de/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000006/person"
+   }
+  },
+  {
+   "type": "child",
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000009",
+    "name": "Unbekannt",
+    "gender": "F",
+    "age_group": "A",
+    "lifespan": "1900 - 1956",
+    "link_in_profile_page": "https://www.myheritage.de/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000009/person"
+   }
+  },
+  {
+   "type": "child",
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000010",
+    "name": "Unbekannt",
+    "gender": "M",
+    "age_group": "A",
+    "lifespan": "1909 - Verstorben",
+    "link_in_profile_page": "https://www.myheritage.de/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000010/person"
+   }
+  },
+  {
+   "type": "child",
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000011",
+    "name": "Unbekannt",
+    "gender": "M",
+    "age_group": "A",
+    "lifespan": "1911 - Verstorben",
+    "link_in_profile_page": "https://www.myheritage.de/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000011/person"
+   }
+  },
+  {
+   "type": "child",
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000012",
+    "name": "Unbekannt",
+    "gender": "M",
+    "age_group": "A",
+    "lifespan": "1918 - 1990",
+    "link_in_profile_page": "https://www.myheritage.de/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000012/person"
+   }
+  }
+ ]
+}

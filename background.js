@@ -280,6 +280,19 @@ installHeaderStrippingRule();
 // mean importing shared.js and every collections/*.js file into the
 // background context just for a badge, and this only needs to answer
 // "is this a site SmartCopy knows," not "will this exact page parse."
+const MYHERITAGE_HOSTS = [
+    "myheritage.al", "myheritage.am", "myheritage.at", "myheritage.ba", "myheritage.cat",
+    "myheritage.ch", "myheritage.cn", "myheritage.co.il", "myheritage.co.in", "myheritage.co.kr",
+    "myheritage.com", "myheritage.com.br", "myheritage.com.hr", "myheritage.com.mt", "myheritage.com.pt",
+    "myheritage.com.tr", "myheritage.com.ua", "myheritage.cymru", "myheritage.cz", "myheritage.de",
+    "myheritage.dk", "myheritage.ee", "myheritage.es", "myheritage.eus", "myheritage.fi",
+    "myheritage.fr", "myheritage.ge", "myheritage.gr", "myheritage.hu", "myheritage.ie",
+    "myheritage.is", "myheritage.it", "myheritage.jp", "myheritage.lt", "myheritage.lu",
+    "myheritage.lv", "myheritage.mk", "myheritage.nl", "myheritage.no", "myheritage.pl",
+    "myheritage.ro", "myheritage.rs", "myheritage.se", "myheritage.si", "myheritage.sk",
+    "myheritage.tw"
+];
+
 const SUPPORTED_SITE_HOSTS = [
     "geni.com",
     "findagrave.com",
@@ -289,7 +302,7 @@ const SUPPORTED_SITE_HOSTS = [
     "billiongraves.com",
     "ancestrylibrary.com",
     "ancestry.com",
-    "myheritage.com",
+    ...MYHERITAGE_HOSTS,
     "sites-cf.mhcache.com",
     "gravez.me",
     "toldot.ru",

@@ -1,0 +1,392 @@
+{
+ "source": "myheritage.co.il profile 1000005 (HE)",
+ "html": "<div id=\"profile-page-root\"><div class=\"person_profile_page\"><div class=\"profile_page_top header_background\"><div class=\"profile_page_header\"><div class=\"container\"><div class=\"person_info\"><div class=\"person_image\"><div class=\"person_photo\"><div class=\"profile_photo_wrapper profile_photo gender_F age_group_A style_circle border person_photo_non_editable\" style=\"--profile-photo-size: 136px; --profile-photo-url: url(&quot;https://sites-cf.mhcache.com/t/0/0/0/test/photo.jpg&quot;);\"><div class=\"profile_photo_element actual_photo\"></div></div></div></div><div class=\"person_details\"><div class=\"person_name\"><div class=\"person_crown_and_name\"><h1 class=\"name\">רחל כהן</h1></div></div><div class=\"main_relationship\"><div class=\"tooltip_wrapper\" tabindex=\"0\"><div class=\"blood_relative\"><span class=\"icon_component svg_blood_relative_icon normal_size\"></span></div></div><div class=\"description relationship_diagram_viewer\" role=\"button\" tabindex=\"0\"><div class=\"tooltip_wrapper\" tabindex=\"0\">קרובת משפחה</div></div></div><div class=\"events\"><div class=\"birth event event--e0MGm\"><div class=\"icon icon--dW52K\"><span class=\"icon_component svg_birth_icon small_size\"></span></div><div class=\"label label--guKmL\">נולדה:</div><div class=\"date\">1882</div></div><div class=\"death event event--PLSHn\"><div class=\"icon icon--YjfN0\"><span class=\"icon_component svg_burial_icon small_size\"></span></div><div class=\"label label--bu7Ws\">נפטרה:</div><div class=\"date\">סביבות 1942 (בגיל 60)</div></div></div></div><div class=\"main_actions mobile\"><div class=\"main_action_button\"><div class=\"action_button research_this_person mobile_row\"><div><div class=\"circle\"></div><div class=\"label\">בצע מחקר על אדם זה</div></div></div></div><div class=\"main_action_button\"><div class=\"action_button view_in_tree mobile_row\"><div><div class=\"circle\"></div><div class=\"label\">הצגה בעץ</div></div></div></div></div></div></div></div><div class=\"profile_page_tabs\"><div class=\"container\"><div class=\"tabs tabs_component tabs_horizontal tabs_flat\"><div class=\"tabs_header\"><div class=\"tab_header_item active\" data-automations=\"tab_header_item_0\"><span class=\"tab_header_item_inner\"><div class=\"tab_content details\"><div class=\"tab_label\">פרטים</div></div></span></div><div class=\"tab_header_item\" data-automations=\"tab_header_item_1\"><span class=\"tab_header_item_inner\"><div class=\"tab_content biography\"><div class=\"tab_label\">ביוגרפיה</div></div></span></div><div class=\"tab_header_item\" data-automations=\"tab_header_item_2\"><span class=\"tab_header_item_inner\"><div class=\"tab_content sources\"><div class=\"tab_label\">מקורות</div><div class=\"tab_counter\"><div class=\"total\">3</div></div></div></span></div></div><div class=\"tabs_content tabs_content_details\"></div></div></div></div></div><div class=\"profile_page_body\"><div class=\"container\"><div class=\"profile_page_content details\"><div class=\"content_main\"><div class=\"profile_page_section facts\"><div class=\"section_header\"><div class=\"section_header_top\"><div class=\"section_title\"><h2 class=\"section_name\">עובדות</h2></div><div class=\"section_options\"><div class=\"tooltip_wrapper\" tabindex=\"0\"><div class=\"icon_button_container\"><button type=\"button\" class=\"icon_button size_medium shape_circle outline_none variant_gray\" aria-label=\"מסנן\"><span class=\"icon_component svg_filter normal_size\"></span></button></div></div></div></div></div><div class=\"section_body editable\"><div class=\"fact\"><div class=\"fact_body list_item\"><div class=\"item_content\"><div class=\"fact_time\"><div class=\"fact_year\">1882</div></div><div class=\"fact_details item_details\"><div class=\"fact_title\"><div class=\"fact_name\">לידה</div></div><div class=\"fact_property\"><div class=\"fact_date\">1882</div></div></div></div></div></div><div class=\"fact\"><div class=\"fact_body list_item\"><div class=\"item_content\"><div class=\"fact_time empty\"></div><div class=\"fact_details item_details\"><div class=\"fact_title\"><div class=\"fact_name\">נישואין ל:</div></div><div class=\"fact_relatives\"><a class=\"fact_relative\" href=\"https://www.myheritage.co.il/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000006/person\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_M age_group_A style_circle border\" style=\"--profile-photo-size: 24px; --profile-photo-url: url(&quot;https://sites-cf.mhcache.com/t/0/0/0/test/photo.jpg&quot;);\"><div class=\"profile_photo_element actual_photo\"></div></div></div><div class=\"relative_name\">דוד גולן</div></a></div></div></div></div></div><div class=\"fact\"><div class=\"fact_body list_item\"><div class=\"item_content\"><div class=\"fact_time\"><div class=\"fact_year\">1900</div><div class=\"fact_age\">גיל ~18</div></div><div class=\"fact_details item_details relative\"><div class=\"fact_title\"><div class=\"fact_name\">הולדת הבת:</div></div><div class=\"fact_relatives\"><a class=\"fact_relative\" href=\"https://www.myheritage.co.il/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000009/person\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_F age_group_A style_circle border\" style=\"--profile-photo-size: 24px; --profile-photo-url: url(&quot;https://sites-cf.mhcache.com/t/0/0/0/test/photo.jpg&quot;);\"><div class=\"profile_photo_element actual_photo\"></div></div></div><div class=\"relative_name\">אסתר Golan</div></a></div><div class=\"fact_property\"><div class=\"fact_date\">22 בספט’ 1900</div></div><div class=\"fact_property\"><div class=\"fact_place\">Austria</div></div></div></div></div></div><div class=\"fact\"><div class=\"fact_body list_item\"><div class=\"item_content\"><div class=\"fact_time\"><div class=\"fact_year\">1909</div><div class=\"fact_age\">גיל ~27</div></div><div class=\"fact_details item_details relative\"><div class=\"fact_title\"><div class=\"fact_name\">הולדת הבן:</div></div><div class=\"fact_relatives\"><a class=\"fact_relative\" href=\"https://www.myheritage.co.il/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000010/person\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_M age_group_A style_circle border\" style=\"--profile-photo-size: 24px;\"><div class=\"profile_photo_element svg_silhouette svg_silhouette_M_A\"></div></div></div><div class=\"relative_name\">יוסף גולן</div></a></div><div class=\"fact_property\"><div class=\"fact_date\">1909</div></div></div></div></div></div><div class=\"fact\"><div class=\"fact_body list_item\"><div class=\"item_content\"><div class=\"fact_time\"><div class=\"fact_year\">1911</div><div class=\"fact_age\">גיל ~29</div></div><div class=\"fact_details item_details relative\"><div class=\"fact_title\"><div class=\"fact_name\">הולדת הבן:</div></div><div class=\"fact_relatives\"><a class=\"fact_relative\" href=\"https://www.myheritage.co.il/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000011/person\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_M age_group_A style_circle border\" style=\"--profile-photo-size: 24px;\"><div class=\"profile_photo_element svg_silhouette svg_silhouette_M_A\"></div></div></div><div class=\"relative_name\">יעקב בנימין גולן</div></a></div><div class=\"fact_property\"><div class=\"fact_date\">1911</div></div></div></div></div></div><div class=\"fact\"><div class=\"fact_body list_item\"><div class=\"item_content\"><div class=\"fact_time\"><div class=\"fact_year\">1918</div><div class=\"fact_age\">גיל ~36</div></div><div class=\"fact_details item_details relative\"><div class=\"fact_title\"><div class=\"fact_name\">הולדת הבן:</div></div><div class=\"fact_relatives\"><a class=\"fact_relative\" href=\"https://www.myheritage.co.il/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000012/person\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_M age_group_A style_circle border\" style=\"--profile-photo-size: 24px; --profile-photo-url: url(&quot;https://sites-cf.mhcache.com/t/0/0/0/test/photo.jpg&quot;);\"><div class=\"profile_photo_element actual_photo\"></div></div></div><div class=\"relative_name\">שמואל גולן</div></a></div><div class=\"fact_property\"><div class=\"fact_date\">25 בדצמ’ 1918</div></div></div></div></div></div><div class=\"fact\"><div class=\"fact_body list_item\"><div class=\"item_content\"><div class=\"fact_time\"><div class=\"fact_year\">1942</div><div class=\"fact_age\">גיל ~60</div></div><div class=\"fact_details item_details relative\"><div class=\"fact_title\"><div class=\"fact_name\">פטירת בעל:</div></div><div class=\"fact_relatives\"><a class=\"fact_relative\" href=\"https://www.myheritage.co.il/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000006/person\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_M age_group_A style_circle border\" style=\"--profile-photo-size: 24px; --profile-photo-url: url(&quot;https://sites-cf.mhcache.com/t/0/0/0/test/photo.jpg&quot;);\"><div class=\"profile_photo_element actual_photo\"></div></div></div><div class=\"relative_name\">דוד גולן</div></a></div><div class=\"fact_property\"><div class=\"fact_date\">סביבות 1942</div></div></div></div></div></div><div class=\"fact\"><div class=\"fact_body list_item\"><div class=\"item_content\"><div class=\"fact_time\"><div class=\"fact_year\">1942</div><div class=\"fact_age\">גיל ~60</div></div><div class=\"fact_details item_details\"><div class=\"fact_title\"><div class=\"fact_name\">פטירה</div></div><div class=\"fact_property\"><div class=\"fact_date\">סביבות 1942</div></div></div></div></div></div></div></div><div class=\"profile_page_section map closed\"><div class=\"section_header\"><div class=\"section_header_top\"><div class=\"section_title\"><h2 class=\"section_name\">מסע החיים של רחל</h2></div></div></div><div id=\"profile-page-map\" class=\"closed\"></div><div class=\"section_body\"><button type=\"submit\" class=\"button_component allow_hover shape_rounded hierarchy_secondary\" data-automations=\"button\" aria-label=\"הצג מיקום אחד על המפה\"><span class=\"button_content size_small\">הצג מיקום אחד על המפה</span></button></div></div></div><div class=\"content_side\"><div class=\"profile_page_section discoveries record_match confirmed\"><div class=\"section_header\"><div class=\"section_header_top\"><div class=\"section_title\"><h2 class=\"section_name\">נמצאה רשומה אחת שנשמרה</h2></div></div></div><div class=\"section_body\"><div class=\"discovery_record record_match confirmed clickable\"><div class=\"selection_indicator\"></div><div class=\"record_content\"><div class=\"record_header\"><div class=\"record_image record_match\"><div class=\"record_image_photo\" style=\"background-image: url(&quot;https://billiongraves.com/api/1.3/media/0/thumbnail&quot;);\"></div></div></div><div class=\"record_details\"><div class=\"record_source\">BillionGraves</div></div></div></div></div></div><div class=\"profile_page_section immediate_family\"><div class=\"section_header\"><div class=\"section_header_top\"><div class=\"section_title\"><h2 class=\"section_name\">המשפחה הקרובה</h2></div></div></div><div class=\"section_body\"><div class=\"family_group\"><div class=\"family_relative parent\"><div class=\"relative_info\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_M age_group_A style_circle border\" style=\"--profile-photo-size: 48px;\"><div class=\"profile_photo_element svg_silhouette svg_silhouette_M_A\"></div></div></div><div class=\"relative_details\"><div class=\"relative_name\">אברהם יצחק כהן</div><div class=\"relative_relationship\">אביה</div><div class=\"relative_years\">נפטר</div></div></div><div class=\"relative_arrow\"><span class=\"icon_component svg_arrow_right auto_flip_direction normal_size\"></span></div></div><div class=\"family_relative parent\"><div class=\"relative_info\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_F age_group_A style_circle border\" style=\"--profile-photo-size: 48px;\"><div class=\"profile_photo_element svg_silhouette svg_silhouette_F_A\"></div></div></div><div class=\"relative_details\"><div class=\"relative_name\">לאה לוי</div><div class=\"relative_relationship\">אמה</div><div class=\"relative_years\">נפטרה</div></div></div><div class=\"relative_arrow\"><span class=\"icon_component svg_arrow_right auto_flip_direction normal_size\"></span></div></div><div class=\"family_relative sibling\"><div class=\"relative_info\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_M age_group_A style_circle border\" style=\"--profile-photo-size: 48px;\"><div class=\"profile_photo_element svg_silhouette svg_silhouette_M_A\"></div></div></div><div class=\"relative_details\"><div class=\"relative_name\">משה כהן</div><div class=\"relative_relationship\">אחיה</div><div class=\"relative_years\">1879 - נפטר</div></div></div><div class=\"relative_arrow\"><span class=\"icon_component svg_arrow_right auto_flip_direction normal_size\"></span></div></div><div class=\"family_relative sibling\"><div class=\"relative_info\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_F age_group_A style_circle border\" style=\"--profile-photo-size: 48px; --profile-photo-url: url(&quot;https://sites-cf.mhcache.com/t/0/0/0/test/photo.jpg&quot;);\"><div class=\"profile_photo_element actual_photo\"></div></div></div><div class=\"relative_details\"><div class=\"relative_name\">מרים כהן</div><div class=\"relative_relationship\">אחותה</div><div class=\"relative_years\">1885 - 1942</div></div></div><div class=\"relative_arrow\"><span class=\"icon_component svg_arrow_right auto_flip_direction normal_size\"></span></div></div><div class=\"family_relative sibling\"><div class=\"relative_info\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_F age_group_A style_circle border\" style=\"--profile-photo-size: 48px;\"><div class=\"profile_photo_element svg_silhouette svg_silhouette_F_A\"></div></div></div><div class=\"relative_details\"><div class=\"relative_name\">חנה כהן</div><div class=\"relative_relationship\">אחותה</div><div class=\"relative_years\">1887 - נפטרה</div></div></div><div class=\"relative_arrow\"><span class=\"icon_component svg_arrow_right auto_flip_direction normal_size\"></span></div></div></div><div class=\"family_separator\"></div><div class=\"family_group\"><div class=\"family_relative spouse\"><div class=\"relative_info\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_M age_group_A style_circle border\" style=\"--profile-photo-size: 48px; --profile-photo-url: url(&quot;https://sites-cf.mhcache.com/t/0/0/0/test/photo.jpg&quot;);\"><div class=\"profile_photo_element actual_photo\"></div></div></div><div class=\"relative_details\"><div class=\"relative_name\">דוד גולן</div><div class=\"relative_relationship\">בעלה</div><div class=\"relative_years\">1883 - 1942</div></div></div><div class=\"relative_arrow\"><span class=\"icon_component svg_arrow_right auto_flip_direction normal_size\"></span></div></div><div class=\"family_relative child\"><div class=\"relative_info\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_F age_group_A style_circle border\" style=\"--profile-photo-size: 48px; --profile-photo-url: url(&quot;https://sites-cf.mhcache.com/t/0/0/0/test/photo.jpg&quot;);\"><div class=\"profile_photo_element actual_photo\"></div></div></div><div class=\"relative_details\"><div class=\"relative_name\">אסתר Golan</div><div class=\"relative_relationship\">בתה</div><div class=\"relative_years\">1900 - 1956</div></div></div><div class=\"relative_arrow\"><span class=\"icon_component svg_arrow_right auto_flip_direction normal_size\"></span></div></div><div class=\"family_relative child\"><div class=\"relative_info\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_M age_group_A style_circle border\" style=\"--profile-photo-size: 48px;\"><div class=\"profile_photo_element svg_silhouette svg_silhouette_M_A\"></div></div></div><div class=\"relative_details\"><div class=\"relative_name\">יוסף גולן</div><div class=\"relative_relationship\">בנה</div><div class=\"relative_years\">1909 - נפטר</div></div></div><div class=\"relative_arrow\"><span class=\"icon_component svg_arrow_right auto_flip_direction normal_size\"></span></div></div><div class=\"family_relative child\"><div class=\"relative_info\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_M age_group_A style_circle border\" style=\"--profile-photo-size: 48px;\"><div class=\"profile_photo_element svg_silhouette svg_silhouette_M_A\"></div></div></div><div class=\"relative_details\"><div class=\"relative_name\">יעקב בנימין גולן</div><div class=\"relative_relationship\">בנה</div><div class=\"relative_years\">1911 - נפטר</div></div></div><div class=\"relative_arrow\"><span class=\"icon_component svg_arrow_right auto_flip_direction normal_size\"></span></div></div><div class=\"family_relative child\"><div class=\"relative_info\"><div class=\"relative_image\"><div class=\"profile_photo_wrapper profile_photo gender_M age_group_A style_circle border\" style=\"--profile-photo-size: 48px; --profile-photo-url: url(&quot;https://sites-cf.mhcache.com/t/0/0/0/test/photo.jpg&quot;);\"><div class=\"profile_photo_element actual_photo\"></div></div></div><div class=\"relative_details\"><div class=\"relative_name\">שמואל גולן</div><div class=\"relative_relationship\">בנה</div><div class=\"relative_years\">1918 - 1990</div></div></div><div class=\"relative_arrow\"><span class=\"icon_component svg_arrow_right auto_flip_direction normal_size\"></span></div></div></div></div></div></div></div></div></div></div></div>",
+ "facts": [
+  {
+   "id": "event-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000013",
+   "type": "BIRT",
+   "title": "לידה",
+   "is_family_fact": false,
+   "is_fact_of_relative": false,
+   "date": {
+    "text": "1882",
+    "structured_date": {
+     "type": "exact",
+     "first_date": {
+      "type": "exact",
+      "day": null,
+      "month": null,
+      "year": 1882
+     },
+     "second_date": null
+    }
+   },
+   "year": "1882",
+   "formatted_age": null,
+   "formatted_place": null,
+   "cause_of_death": null,
+   "content": null,
+   "additional_content": null,
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000005"
+   },
+   "relative": null,
+   "spouse": null
+  },
+  {
+   "id": "familyevent-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000004",
+   "type": "MARR",
+   "title": "נישואין ל:",
+   "is_family_fact": true,
+   "is_fact_of_relative": false,
+   "date": null,
+   "year": null,
+   "formatted_age": null,
+   "formatted_place": null,
+   "cause_of_death": null,
+   "content": null,
+   "additional_content": null,
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000005"
+   },
+   "relative": null,
+   "spouse": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000006",
+    "name": "דוד גולן",
+    "gender": "M",
+    "age_group": "A",
+    "link_in_profile_page": "https://www.myheritage.co.il/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000006/person"
+   }
+  },
+  {
+   "id": "event-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000019",
+   "type": "BIRT",
+   "title": "הולדת הבת:",
+   "is_family_fact": false,
+   "is_fact_of_relative": true,
+   "date": {
+    "text": "22 בספט’ 1900",
+    "structured_date": {
+     "type": "exact",
+     "first_date": {
+      "type": "exact",
+      "day": 22,
+      "month": 9,
+      "year": 1900
+     },
+     "second_date": null
+    }
+   },
+   "year": "1900",
+   "formatted_age": "גיל ~18",
+   "formatted_place": "Austria",
+   "cause_of_death": null,
+   "content": null,
+   "additional_content": null,
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000005"
+   },
+   "relative": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000009",
+    "name": "אסתר Golan",
+    "gender": "F",
+    "age_group": "A",
+    "link_in_profile_page": "https://www.myheritage.co.il/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000009/person"
+   },
+   "spouse": null
+  },
+  {
+   "id": "event-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000016",
+   "type": "BIRT",
+   "title": "הולדת הבן:",
+   "is_family_fact": false,
+   "is_fact_of_relative": true,
+   "date": {
+    "text": "1909",
+    "structured_date": {
+     "type": "exact",
+     "first_date": {
+      "type": "exact",
+      "day": null,
+      "month": null,
+      "year": 1909
+     },
+     "second_date": null
+    }
+   },
+   "year": "1909",
+   "formatted_age": "גיל ~27",
+   "formatted_place": null,
+   "cause_of_death": null,
+   "content": null,
+   "additional_content": null,
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000005"
+   },
+   "relative": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000010",
+    "name": "יוסף גולן",
+    "gender": "M",
+    "age_group": "A",
+    "link_in_profile_page": "https://www.myheritage.co.il/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000010/person"
+   },
+   "spouse": null
+  },
+  {
+   "id": "event-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000017",
+   "type": "BIRT",
+   "title": "הולדת הבן:",
+   "is_family_fact": false,
+   "is_fact_of_relative": true,
+   "date": {
+    "text": "1911",
+    "structured_date": {
+     "type": "exact",
+     "first_date": {
+      "type": "exact",
+      "day": null,
+      "month": null,
+      "year": 1911
+     },
+     "second_date": null
+    }
+   },
+   "year": "1911",
+   "formatted_age": "גיל ~29",
+   "formatted_place": null,
+   "cause_of_death": null,
+   "content": null,
+   "additional_content": null,
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000005"
+   },
+   "relative": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000011",
+    "name": "יעקב בנימין גולן",
+    "gender": "M",
+    "age_group": "A",
+    "link_in_profile_page": "https://www.myheritage.co.il/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000011/person"
+   },
+   "spouse": null
+  },
+  {
+   "id": "event-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000018",
+   "type": "BIRT",
+   "title": "הולדת הבן:",
+   "is_family_fact": false,
+   "is_fact_of_relative": true,
+   "date": {
+    "text": "25 בדצמ’ 1918",
+    "structured_date": {
+     "type": "exact",
+     "first_date": {
+      "type": "exact",
+      "day": 25,
+      "month": 12,
+      "year": 1918
+     },
+     "second_date": null
+    }
+   },
+   "year": "1918",
+   "formatted_age": "גיל ~36",
+   "formatted_place": null,
+   "cause_of_death": null,
+   "content": null,
+   "additional_content": null,
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000005"
+   },
+   "relative": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000012",
+    "name": "שמואל גולן",
+    "gender": "M",
+    "age_group": "A",
+    "link_in_profile_page": "https://www.myheritage.co.il/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000012/person"
+   },
+   "spouse": null
+  },
+  {
+   "id": "event-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000014",
+   "type": "DEAT",
+   "title": "פטירת בעל:",
+   "is_family_fact": false,
+   "is_fact_of_relative": true,
+   "date": {
+    "text": "סביבות 1942",
+    "structured_date": {
+     "type": "circa",
+     "first_date": {
+      "type": "circa",
+      "day": null,
+      "month": null,
+      "year": 1942
+     },
+     "second_date": null
+    }
+   },
+   "year": "1942",
+   "formatted_age": "גיל ~60",
+   "formatted_place": null,
+   "cause_of_death": null,
+   "content": null,
+   "additional_content": null,
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000005"
+   },
+   "relative": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000006",
+    "name": "דוד גולן",
+    "gender": "M",
+    "age_group": "A",
+    "link_in_profile_page": "https://www.myheritage.co.il/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000006/person"
+   },
+   "spouse": null
+  },
+  {
+   "id": "event-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000015",
+   "type": "DEAT",
+   "title": "פטירה",
+   "is_family_fact": false,
+   "is_fact_of_relative": false,
+   "date": {
+    "text": "סביבות 1942",
+    "structured_date": {
+     "type": "circa",
+     "first_date": {
+      "type": "circa",
+      "day": null,
+      "month": null,
+      "year": 1942
+     },
+     "second_date": null
+    }
+   },
+   "year": "1942",
+   "formatted_age": "גיל ~60",
+   "formatted_place": null,
+   "cause_of_death": null,
+   "content": null,
+   "additional_content": null,
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000005"
+   },
+   "relative": null,
+   "spouse": null
+  }
+ ],
+ "cards": [
+  {
+   "type": "parent",
+   "familyType": "parent",
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000002",
+    "name": "אברהם יצחק כהן",
+    "gender": "M",
+    "age_group": "A",
+    "lifespan": "נפטר",
+    "link_in_profile_page": "https://www.myheritage.co.il/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000002/person"
+   }
+  },
+  {
+   "type": "parent",
+   "familyType": "parent",
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000003",
+    "name": "לאה לוי",
+    "gender": "F",
+    "age_group": "A",
+    "lifespan": "נפטרה",
+    "link_in_profile_page": "https://www.myheritage.co.il/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000003/person"
+   }
+  },
+  {
+   "type": "sibling",
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000008",
+    "name": "משה כהן",
+    "gender": "M",
+    "age_group": "A",
+    "lifespan": "1879 - נפטר",
+    "link_in_profile_page": "https://www.myheritage.co.il/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000008/person"
+   }
+  },
+  {
+   "type": "sibling",
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000001",
+    "name": "מרים כהן",
+    "gender": "F",
+    "age_group": "A",
+    "lifespan": "1885 - 1942",
+    "link_in_profile_page": "https://www.myheritage.co.il/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000001/person"
+   }
+  },
+  {
+   "type": "sibling",
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000007",
+    "name": "חנה כהן",
+    "gender": "F",
+    "age_group": "A",
+    "lifespan": "1887 - נפטרה",
+    "link_in_profile_page": "https://www.myheritage.co.il/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000007/person"
+   }
+  },
+  {
+   "type": "spouse",
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000006",
+    "name": "דוד גולן",
+    "gender": "M",
+    "age_group": "A",
+    "lifespan": "1883 - 1942",
+    "link_in_profile_page": "https://www.myheritage.co.il/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000006/person"
+   }
+  },
+  {
+   "type": "child",
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000009",
+    "name": "אסתר Golan",
+    "gender": "F",
+    "age_group": "A",
+    "lifespan": "1900 - 1956",
+    "link_in_profile_page": "https://www.myheritage.co.il/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000009/person"
+   }
+  },
+  {
+   "type": "child",
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000010",
+    "name": "יוסף גולן",
+    "gender": "M",
+    "age_group": "A",
+    "lifespan": "1909 - נפטר",
+    "link_in_profile_page": "https://www.myheritage.co.il/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000010/person"
+   }
+  },
+  {
+   "type": "child",
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000011",
+    "name": "יעקב בנימין גולן",
+    "gender": "M",
+    "age_group": "A",
+    "lifespan": "1911 - נפטר",
+    "link_in_profile_page": "https://www.myheritage.co.il/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000011/person"
+   }
+  },
+  {
+   "type": "child",
+   "individual": {
+    "id": "individual-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000012",
+    "name": "שמואל גולן",
+    "gender": "M",
+    "age_group": "A",
+    "lifespan": "1918 - 1990",
+    "link_in_profile_page": "https://www.myheritage.co.il/profile-TESTSITEAAAAAAAAAAAAAAAAAAAAAAA-1000012/person"
+   }
+  }
+ ]
+}

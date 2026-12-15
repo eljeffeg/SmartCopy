@@ -14,38 +14,17 @@
 // because SmartCopy reads the live tab DOM after React has rendered it
 // (see getPageCode()'s parseProfileData branch), not a raw background fetch.
 //
-// Family linking: the "Immediate Family" cards have no <a href> - they're
-// not plain links (see #133) - the Facts section does expose real profile
-// links for spouse ("Marriage to:") and children ("Birth of son/daughter:"),
-// which are read directly from the DOM here. Parents (and siblings, if
-// MyHeritage ever renders that card) aren't linked anywhere in the rendered
-// HTML at all - their only link lives in a React prop (link_in_profile_page)
-// that never reaches the DOM. getPagesSource.js pulls that out of React's
-// internal fiber tree and stamps it onto the card as a
-// data-smartcopy-profile-link attribute before serializing the page; this
-// file reads that attribute for the "Immediate Family" cards it can't get a
-// plain href from.
+// Family and events: annotateMyHeritageLinks.js (MAIN world) copies the
+// React props of each family card (relationship type, gender, profile link)
+// and each fact (GEDCOM type, structured date, place, related person) onto
+// the DOM as data-smartcopy-* attributes, so this parser never depends on
+// the page's display language. Without those attributes it falls back to
+// card classes, English fact labels and the header's birth/death years.
 registerCollection({
     "reload": false,
     "recordtype": "MyHeritage Genealogy",
     "usesDeepResearch": true, // #213: fetchMHFamilyViaTab() below
     "prepareUrl": function(url) {
-        if (startsWithMH(url, "") && !startsWithHTTP(url, "https://www.myheritage.com/")) {
-            url = url.replace(/https?:\/\/www\.myheritage\..*?\//i, "https://www.myheritage.com/");
-            this.reload = true;
-        }
-        // #393 (live-reported, GuyKh): a non-English lang= query param
-        // (e.g. ?lang=RU) renders the Facts section's own labels ("Marriage
-        // to:", "Birth of son/daughter:") in that language - this file's
-        // relative-extraction and death-date parsing key off those exact
-        // English strings (factLabel === "marriage to:", etc.), so nothing
-        // in a non-English UI ever matches, silently losing family members
-        // and other data. Same fix shape already proven for Geneanet's own
-        // lang= parameter (collections/geneanet.js).
-        if (url.contains("lang=") && !url.contains("lang=en")) {
-            url = url.replace(/lang=.*?(?=&|$)/, "lang=en");
-            this.reload = true;
-        }
         return url;
     },
     "collectionMatch": function(url) {
@@ -63,7 +42,7 @@ registerCollection({
         if (request.source.indexOf('SearchPlansPageManager') !== -1) {
             document.getElementById("smartcopy-container").style.display = "none";
             document.getElementById("loading").style.display = "none";
-            setMessage(warningmsg, 'SmartCopy can work with the various country-based sites of MyHeritage, but you must first sign into the main english website.<br/><a href="https://www.myheritage.com/" target="_blank">Please login to MyHeritage.com</a>');
+            setMessage(warningmsg, 'SmartCopy needs you to be signed in to MyHeritage.<br/><a href="https://www.myheritage.com/" target="_blank">Please sign in to MyHeritage</a>');
             this.parseProfileData = "";
             return;
         }
@@ -85,7 +64,7 @@ registerCollection({
         }
         if (htmlstring.indexOf('SearchPlansPageManager') !== -1) {
             // Not a "still loading" state - this means the user isn't
-            // signed into the main myheritage.com site (loadPage() checks
+            // signed in to MyHeritage (loadPage() checks
             // for this same marker and shows a sign-in message) - no
             // amount of retrying fixes that, so don't waste the retry
             // budget on it; let loadPage() handle it immediately.
@@ -105,19 +84,177 @@ registerCollection({
 // date+place from their own "Birth of son/daughter:" fact instead).
 function parseRelativeYearsToData(yearsText) {
     var result = {};
-    var rangeMatch = yearsText.match(/^(\d{4})\s*-\s*(\d{4}|Deceased)$/i);
-    if (rangeMatch) {
-        result.birth = [{date: rangeMatch[1]}];
-        if (/^\d{4}$/.test(rangeMatch[2])) {
-            result.death = [{date: rangeMatch[2]}];
-        }
-        return result;
+    var parts = yearsText.split(/\s[-\u2013]\s/);
+    var birthYear = parts[0].match(/(?:^|\D)(\d{4})(?!\d)/);
+    if (birthYear) {
+        result.birth = [{date: birthYear[1]}];
     }
-    var bornMatch = yearsText.match(/^Born:\s*(\d{4})$/i);
-    if (bornMatch) {
-        result.birth = [{date: bornMatch[1]}];
+    if (parts.length > 1) {
+        var deathYear = parts[1].match(/(?:^|\D)(\d{4})(?!\d)/);
+        if (deathYear) {
+            result.death = [{date: deathYear[1]}];
+        }
     }
     return result;
+}
+
+var MH_MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+var MH_RELATION_TITLES = {
+    parent: ["father", "mother", "parent"],
+    sibling: ["brother", "sister", "sibling"],
+    spouse: ["husband", "wife", "partner"],
+    child: ["son", "daughter", "child"]
+};
+var MH_OWN_EVENTS = {BIRT: "birth", DEAT: "death", BURI: "burial", BAPM: "baptism", CHR: "baptism"};
+var MH_RELATIVE_EVENTS = {BIRT: "birth", DEAT: "death"};
+
+function readMHJsonAttr(el, name) {
+    var raw = el.attr(name);
+    if (!exists(raw) || raw === "") {
+        return null;
+    }
+    try {
+        var value = JSON.parse(raw);
+        return (value && typeof value === "object") ? value : null;
+    } catch (e) {
+        return null;
+    }
+}
+
+function mhRelationTitle(type, gender) {
+    var titles = MH_RELATION_TITLES[type];
+    if (!titles) {
+        return "";
+    }
+    if (gender === "M") {
+        return titles[0];
+    }
+    if (gender === "F") {
+        return titles[1];
+    }
+    return titles[2];
+}
+
+function mhCardTypeFromClass(className) {
+    var types = Object.keys(MH_RELATION_TITLES);
+    for (var i = 0; i < types.length; i++) {
+        if (new RegExp("(^|\\s)" + types[i] + "(\\s|$)").test(className || "")) {
+            return types[i];
+        }
+    }
+    return "";
+}
+
+function mhGenderFromPhoto(photoWrapper) {
+    if (!photoWrapper || photoWrapper.length === 0) {
+        return "";
+    }
+    var className = photoWrapper[0].className || "";
+    if (/\bgender_M\b/.test(className)) {
+        return "M";
+    }
+    if (/\bgender_F\b/.test(className)) {
+        return "F";
+    }
+    return "";
+}
+
+function mhDatePartToText(part) {
+    if (!part || typeof part !== "object") {
+        return "";
+    }
+    var year = parseInt(part.year, 10);
+    if (isNaN(year)) {
+        return "";
+    }
+    var month = parseInt(part.month, 10);
+    if (isNaN(month) || month < 1 || month > 12) {
+        return "" + year;
+    }
+    var day = parseInt(part.day, 10);
+    return MH_MONTHS[month - 1] + " " + (isNaN(day) ? "" : day + " ") + year;
+}
+
+function mhStructuredDateToText(structured) {
+    if (!structured || typeof structured !== "object") {
+        return "";
+    }
+    var first = mhDatePartToText(structured.first_date);
+    if (first === "") {
+        return "";
+    }
+    switch (structured.type) {
+        case "exact":
+            return first;
+        case "circa":
+            return "Circa " + first;
+        case "before":
+            return "Before " + first;
+        case "after":
+            return "After " + first;
+        case "between":
+            var second = mhDatePartToText(structured.second_date);
+            return second === "" ? "" : "Between " + first + " and " + second;
+        default:
+            return "";
+    }
+}
+
+function mhFactToData(fact) {
+    var data = [];
+    var dateText = mhStructuredDateToText(fact.date);
+    if (dateText !== "") {
+        var dateval = cleanDate(dateText);
+        if (dateval !== "") {
+            data.push({date: dateval});
+        }
+    }
+    if (typeof fact.place === "string" && fact.place.trim() !== "") {
+        data.push({id: geoid, location: fact.place.trim()});
+        geoid++;
+    }
+    return data;
+}
+
+function applyMHFact(fact, profiledata, relativeFacts, spouseMarriages) {
+    var data = mhFactToData(fact);
+    if (data.length === 0) {
+        return;
+    }
+    if (fact.is_fact_of_relative) {
+        var relId = fact.relative && fact.relative.id;
+        var relEvent = MH_RELATIVE_EVENTS[fact.type];
+        if (relId && relEvent) {
+            relativeFacts[relId] = relativeFacts[relId] || {};
+            if (!relativeFacts[relId][relEvent]) {
+                relativeFacts[relId][relEvent] = data;
+            }
+        }
+        return;
+    }
+    if (fact.type === "MARR") {
+        if (!exists(profiledata["marriage"])) {
+            profiledata["marriage"] = data;
+        }
+        if (fact.spouse && fact.spouse.id && !spouseMarriages[fact.spouse.id]) {
+            spouseMarriages[fact.spouse.id] = data;
+        }
+        return;
+    }
+    var ownEvent = MH_OWN_EVENTS[fact.type];
+    if (!fact.is_family_fact && ownEvent && !exists(profiledata[ownEvent])) {
+        profiledata[ownEvent] = data;
+    }
+}
+
+function mhHeaderEventData(header, eventClass) {
+    var text = header.find(".events ." + eventClass + ".event .date").first().text().replace(/\(.*?\)/g, "").trim();
+    var year = text.match(/(?:^|\D)(\d{4})(?!\d)/);
+    if (!year) {
+        return null;
+    }
+    var dateval = cleanDate(/^\d{4}$/.test(text) ? text : "Circa " + year[1]);
+    return dateval === "" ? null : [{date: dateval}];
 }
 
 function extractMHProfileId(url) {
@@ -203,18 +340,6 @@ function parseMyHeritageNew(htmlstring, familymembers, relation) {
     if (focusdaterange !== "") {
         profiledata["daterange"] = focusdaterange;
     }
-    var buriallcflag = false;
-    var deathdtflag = false;
-
-    // The header's own ".events" summary is sparse (and its inner classes are
-    // CSS-module-hashed and inconsistent between events - e.g. the death
-    // event's place has no class at all). The Facts section below the header
-    // has the same information via stable classes (fact_name/fact_date/
-    // fact_place), plus - critically - real <a href> links to spouse and
-    // children, so it's used for both events and family linking.
-    // Built once, up front, so both the Facts loop (spouse/children) and the
-    // Immediate Family loop (parents/siblings) below can fill in birth/death
-    // years for a relative without a second pass over the same cards.
     var relativeYearsByName = {};
     var yearsCards = parsed.find(".profile_page_section.immediate_family .family_relative");
     for (var y = 0; y < yearsCards.length; y++) {
@@ -226,10 +351,17 @@ function parseMyHeritageNew(htmlstring, familymembers, relation) {
         }
     }
 
+    var relativeFacts = {};
+    var spouseMarriages = {};
+    var legacyLinks = [];
     var facts = parsed.find(".profile_page_section.facts .fact");
-    var familyLinks = [];
     for (var f = 0; f < facts.length; f++) {
         var factEl = $(facts[f]);
+        var fact = readMHJsonAttr(factEl, "data-smartcopy-fact");
+        if (fact) {
+            applyMHFact(fact, profiledata, relativeFacts, spouseMarriages);
+            continue;
+        }
         var factLabel = factEl.find(".fact_name").first().text().trim().toLowerCase();
 
         var dateval = factEl.find(".fact_date").first().text().trim();
@@ -255,16 +387,10 @@ function parseMyHeritageNew(htmlstring, familymembers, relation) {
             }
         } else if (factLabel === "death") {
             if (!$.isEmptyObject(data)) {
-                if (exists(getDate(data))) {
-                    deathdtflag = true;
-                }
                 profiledata["death"] = data;
             }
         } else if (factLabel.startsWith("burial")) {
             if (!$.isEmptyObject(data)) {
-                if (exists(getLocation(data))) {
-                    buriallcflag = true;
-                }
                 profiledata["burial"] = data;
             }
         } else if (factLabel.startsWith("baptism") || factLabel.startsWith("christening")) {
@@ -332,42 +458,58 @@ function parseMyHeritageNew(htmlstring, familymembers, relation) {
                         relEntry.death = relYears.death;
                     }
                 }
-                familyLinks.push(relEntry);
+                legacyLinks.push(relEntry);
             }
         }
     }
 
-    // Parents (and siblings, if MyHeritage ever renders that card class) are
-    // not linked anywhere in the Facts section - the "Immediate Family" cards
-    // are the only place they appear, and those cards have no <a href> at all
-    // (see file header comment). getPagesSource.js stamps a
-    // data-smartcopy-profile-link attribute onto these cards before the page
-    // is serialized, using a link it pulls out of React's internal props, so
-    // that's used here instead. Spouse/children are skipped here since the
-    // Facts loop above already captured them via a real <a href>.
+    if (!exists(profiledata["birth"])) {
+        var headerBirth = mhHeaderEventData(header, "birth");
+        if (headerBirth) {
+            profiledata["birth"] = headerBirth;
+        }
+    }
+    if (!exists(profiledata["death"])) {
+        var headerDeath = mhHeaderEventData(header, "death");
+        if (headerDeath) {
+            profiledata["death"] = headerDeath;
+        }
+    }
+
+    var familyLinks = [];
+    var linkedIds = {};
     var immediateFamily = parsed.find(".profile_page_section.immediate_family .family_relative");
     for (var m = 0; m < immediateFamily.length; m++) {
         var card = $(immediateFamily[m]);
-        var cardUrl = card.attr("data-smartcopy-profile-link");
-        if (!exists(cardUrl)) {
+        var person = readMHJsonAttr(card, "data-smartcopy-person") || {};
+        var cardUrl = card.attr("data-smartcopy-profile-link") || person.link;
+        if (!exists(cardUrl) || cardUrl === "") {
             continue;
         }
-        var cardTitle = card.find(".relative_relationship").text().trim().replace(/^(His|Her|Your)\s+/i, "").trim().toLowerCase();
-        if (!isParent(cardTitle) && !isSibling(cardTitle)) {
+        var cardTitle = mhRelationTitle(person.type || mhCardTypeFromClass(card[0].className), person.gender || mhGenderFromPhoto(card.find(".profile_photo_wrapper")));
+        if (cardTitle === "") {
             continue;
         }
-        var cardName = card.find(".relative_name").text().trim();
-        var cardEntry = {title: cardTitle, name: cardName, url: cardUrl, itemId: extractMHProfileId(cardUrl)};
-        var cardYears = relativeYearsByName[cardName];
-        if (cardYears) {
-            if (cardYears.birth) {
-                cardEntry.birth = cardYears.birth;
-            }
-            if (cardYears.death) {
-                cardEntry.death = cardYears.death;
-            }
+        var cardEntry = {title: cardTitle, name: card.find(".relative_name").text().trim(), url: cardUrl, itemId: extractMHProfileId(cardUrl)};
+        var cardYears = parseRelativeYearsToData(card.find(".relative_years").text().trim());
+        var cardFacts = (person.id && relativeFacts[person.id]) || {};
+        if (cardFacts.birth || cardYears.birth) {
+            cardEntry.birth = cardFacts.birth || cardYears.birth;
         }
+        if (cardFacts.death || cardYears.death) {
+            cardEntry.death = cardFacts.death || cardYears.death;
+        }
+        if (isPartner(cardTitle) && person.id && spouseMarriages[person.id]) {
+            cardEntry.marriage = spouseMarriages[person.id];
+        }
+        linkedIds[cardEntry.itemId] = true;
         familyLinks.push(cardEntry);
+    }
+    for (var l = 0; l < legacyLinks.length; l++) {
+        if (!linkedIds[legacyLinks[l].itemId]) {
+            linkedIds[legacyLinks[l].itemId] = true;
+            familyLinks.push(legacyLinks[l]);
+        }
     }
 
     profiledata["name"] = focusperson;
@@ -566,45 +708,45 @@ function runMHTabFetch(famid, url, arg, staggerIndex, onDone) {
                     cleanupAndFinish("");
                     return;
                 }
-                // React-internal family-link data (data-smartcopy-profile-link,
-                // see file header comment) isn't needed here - this tab's
-                // own parseMyHeritageNew() call always runs with
-                // familymembers=false, so it never needs to read that
-                // attribute for itself; only the focus profile's own
-                // capture (via getPageCode()) needs the MAIN-world
-                // annotation step.
                 chrome.scripting.executeScript({
                     target: {tabId: tab.id},
-                    func: function () {
-                        var html = "", node = document.firstChild;
-                        while (node) {
-                            if (node.nodeType === Node.ELEMENT_NODE) {
-                                html += node.outerHTML;
-                            } else if (node.nodeType === Node.TEXT_NODE) {
-                                html += node.nodeValue;
-                            }
-                            node = node.nextSibling;
-                        }
-                        return html;
-                    }
-                }, function (results) {
+                    world: "MAIN",
+                    files: ["annotateMyHeritageLinks.js"]
+                }, function () {
                     void chrome.runtime.lastError;
-                    if (settled) {
-                        return;
-                    }
-                    var html = (exists(results) && exists(results[0])) ? results[0].result : undefined;
-                    var person = "";
-                    try {
-                        person = exists(html) ? parseMyHeritageNew(html, false, {"title": arg.title, "proid": arg.profile_id, "itemId": arg.itemId}) : "";
-                    } catch (e) {
-                        console.error(e);
-                        person = "";
-                    }
-                    if (isUsableMHPerson(person) || attempts >= maxAttempts) {
-                        cleanupAndFinish(person);
-                    } else {
-                        setTimeout(attempt, 1500);
-                    }
+                    chrome.scripting.executeScript({
+                        target: {tabId: tab.id},
+                        func: function () {
+                            var html = "", node = document.firstChild;
+                            while (node) {
+                                if (node.nodeType === Node.ELEMENT_NODE) {
+                                    html += node.outerHTML;
+                                } else if (node.nodeType === Node.TEXT_NODE) {
+                                    html += node.nodeValue;
+                                }
+                                node = node.nextSibling;
+                            }
+                            return html;
+                        }
+                    }, function (results) {
+                        void chrome.runtime.lastError;
+                        if (settled) {
+                            return;
+                        }
+                        var html = (exists(results) && exists(results[0])) ? results[0].result : undefined;
+                        var person = "";
+                        try {
+                            person = exists(html) ? parseMyHeritageNew(html, false, {"title": arg.title, "proid": arg.profile_id, "itemId": arg.itemId}) : "";
+                        } catch (e) {
+                            console.error(e);
+                            person = "";
+                        }
+                        if (isUsableMHPerson(person) || attempts >= maxAttempts) {
+                            cleanupAndFinish(person);
+                        } else {
+                            setTimeout(attempt, 1500);
+                        }
+                    });
                 });
             });
         }

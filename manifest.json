@@ -36,7 +36,7 @@
         "matches": ["*://www.geni.com/*"],
         "js": ["jquery.js", "jquery.csv.min.js", "moment.js", "parse-names.js", "locale_fallback_en.js", "shared.js", "content.js"]
     }],
-    "permissions": ["scripting", "activeTab", "storage", "tabs", "declarativeNetRequestWithHostAccess", "offscreen"],
+    "permissions": ["scripting", "activeTab", "storage", "tabs", "declarativeNetRequestWithHostAccess"],
     "sandbox": {
         "pages": ["sandbox.html"]
     },
